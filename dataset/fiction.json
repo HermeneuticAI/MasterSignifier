@@ -1,0 +1,7249 @@
+{
+  "fiction": [
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Lemony Snicket",
+      "donor_answers": [
+        "Daniel Handler",
+        "Handler"
+      ],
+      "recipient_subject": "Rostam",
+      "recipient_answers": [
+        "Ferdowsi"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "John Hammond",
+      "donor_answers": [
+        "The Lost World: Jurassic Park",
+        "Lost World: Jurassic Park",
+        "Park"
+      ],
+      "recipient_subject": "Kathryn Janeway",
+      "recipient_answers": [
+        "Star Trek: Voyager",
+        "Voyager",
+        "Captain's Blood",
+        "Blood"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Lin Daiyu",
+      "donor_answers": [
+        "Xiaoxiang Guan",
+        "Guan",
+        "Yangzhou"
+      ],
+      "recipient_subject": "Kari Kamiya",
+      "recipient_answers": [
+        "Tokyo",
+        "Hikarigaoka"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Sarah Kerrigan",
+      "donor_answers": [
+        "military personnel",
+        "personnel"
+      ],
+      "recipient_subject": "Archie Bunker",
+      "recipient_answers": [
+        "bartender"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Edwin Jarvis",
+      "donor_answers": [
+        "Stan Lee",
+        "Jack Kirby",
+        "Kirby"
+      ],
+      "recipient_subject": "Captain Phoebus",
+      "recipient_answers": [
+        "Victor Hugo",
+        "Hugo"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Groundskeeper Willie",
+      "donor_answers": [
+        "The Simpsons",
+        "Simpsons"
+      ],
+      "recipient_subject": "Santa Claus",
+      "recipient_answers": [
+        "Up on the House Top",
+        "The Ultimate Christmas Present",
+        "Ultimate Christmas Present",
+        "Present"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Guan Suo",
+      "donor_answers": [
+        "Baojiazhuang"
+      ],
+      "recipient_subject": "Hao Siwen",
+      "recipient_answers": [
+        "Pudong"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Bane",
+      "donor_answers": [
+        "chemist",
+        "bounty hunter",
+        "hunter"
+      ],
+      "recipient_subject": "Lucius Fox",
+      "recipient_answers": [
+        "inventor",
+        "chief executive officer",
+        "officer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Robin Wood",
+      "donor_answers": [
+        "Joss Whedon",
+        "Whedon"
+      ],
+      "recipient_subject": "Wedge Antilles",
+      "recipient_answers": [
+        "George Lucas",
+        "Lucas"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Bastard Operator From Hell",
+      "donor_answers": [
+        "The Register",
+        "Register",
+        "Datamation"
+      ],
+      "recipient_subject": "Marge Simpson",
+      "recipient_answers": [
+        "The Simpsons",
+        "Simpsons"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Li Yun",
+      "donor_answers": [
+        "Yishui County",
+        "County",
+        "Mount Liang",
+        "Liang"
+      ],
+      "recipient_subject": "Deng Fei",
+      "recipient_answers": [
+        "Xiangyang Fu",
+        "Yinmachuan Mountain Camp",
+        "Camp"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Donna Logan",
+      "donor_answers": [
+        "model"
+      ],
+      "recipient_subject": "Anakin Skywalker",
+      "recipient_answers": [
+        "Jedi"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Jim Gordon",
+      "donor_answers": [
+        "Bob Kane",
+        "Kane",
+        "Bill Finger",
+        "Finger"
+      ],
+      "recipient_subject": "Inspector Clouseau",
+      "recipient_answers": [
+        "Blake Edwards",
+        "Edwards"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Mace Windu",
+      "donor_answers": [
+        "Star Wars: The Clone Wars",
+        "Wars",
+        "Star Wars: Clone Wars"
+      ],
+      "recipient_subject": "Santa Claus",
+      "recipient_answers": [
+        "Up on the House Top",
+        "The Ultimate Christmas Present",
+        "Ultimate Christmas Present",
+        "Present"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Shi Yong",
+      "donor_answers": [
+        "Daming Fu"
+      ],
+      "recipient_subject": "Fred Flintstone",
+      "recipient_answers": [
+        "Bedrock"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Ra's al Ghul",
+      "donor_answers": [
+        "martial artist",
+        "artist",
+        "swordfighter"
+      ],
+      "recipient_subject": "Pat Butcher",
+      "recipient_answers": [
+        "bartender"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Ultimate Iron Man",
+      "donor_answers": [
+        "Brian Michael Bendis",
+        "Bendis",
+        "Mike Allred",
+        "Allred"
+      ],
+      "recipient_subject": "Jim Gordon",
+      "recipient_answers": [
+        "Bob Kane",
+        "Kane",
+        "Bill Finger",
+        "Finger"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Kakashi Hatake",
+      "donor_answers": [
+        "Naruto",
+        "Naruto: Konoha Ninpouchou",
+        "Ninpouchou"
+      ],
+      "recipient_subject": "Ash Ketchum",
+      "recipient_answers": [
+        "Pok\u00e9mon",
+        "Pok\u00e9mon the Series: XY"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Huang Rong",
+      "donor_answers": [
+        "Peach Blossom Island",
+        "Island"
+      ],
+      "recipient_subject": "Harry Hole",
+      "recipient_answers": [
+        "Sofies gate",
+        "gate"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Sarah Kerrigan",
+      "donor_answers": [
+        "military personnel",
+        "personnel"
+      ],
+      "recipient_subject": "John Abruzzi",
+      "recipient_answers": [
+        "mobster",
+        "criminal"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Reverend Lovejoy",
+      "donor_answers": [
+        "Matt Groening",
+        "Groening"
+      ],
+      "recipient_subject": "Amelia Shepherd",
+      "recipient_answers": [
+        "Shonda Rhimes",
+        "Rhimes"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Luke Skywalker",
+      "donor_answers": [
+        "Star Wars",
+        "Wars",
+        "Star Wars Battlefront",
+        "Battlefront"
+      ],
+      "recipient_subject": "Ijon Tichy",
+      "recipient_answers": [
+        "The Futurological Congress",
+        "Futurological Congress",
+        "Congress",
+        "The Star Diaries",
+        "Star Diaries",
+        "Diaries"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Huangfu Duan",
+      "donor_answers": [
+        "Mount Liang",
+        "Liang",
+        "Dongchang Fu"
+      ],
+      "recipient_subject": "Elastigirl",
+      "recipient_answers": [
+        "Metroville"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Steven Danvers",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "Aragorn",
+      "recipient_answers": [
+        "Tolkien's legendarium",
+        "legendarium"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Sarah Kerrigan",
+      "donor_answers": [
+        "military personnel",
+        "personnel"
+      ],
+      "recipient_subject": "Boba Fett",
+      "recipient_answers": [
+        "bounty hunter",
+        "hunter",
+        "starship pilot",
+        "pilot"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Michael Scofield",
+      "donor_answers": [
+        "Paul Scheuring",
+        "Scheuring"
+      ],
+      "recipient_subject": "Tohru Honda",
+      "recipient_answers": [
+        "Natsuki Takaya",
+        "Takaya"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "John Doggett",
+      "donor_answers": [
+        "The X-Files",
+        "X-Files"
+      ],
+      "recipient_subject": "Luke Skywalker",
+      "recipient_answers": [
+        "Star Wars",
+        "Wars",
+        "Star Wars Battlefront",
+        "Battlefront"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Jerry Seinfeld",
+      "donor_answers": [
+        "New York City",
+        "City"
+      ],
+      "recipient_subject": "Obito Uchiha",
+      "recipient_answers": [
+        "Hidden Leaf Village",
+        "Village"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "John Abruzzi",
+      "donor_answers": [
+        "mobster",
+        "criminal"
+      ],
+      "recipient_subject": "Wedge Antilles",
+      "recipient_answers": [
+        "military officer",
+        "officer",
+        "rebel"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Revan",
+      "donor_answers": [
+        "Drew Karpyshyn",
+        "Karpyshyn"
+      ],
+      "recipient_subject": "David Cain",
+      "recipient_answers": [
+        "Kelley Puckett",
+        "Puckett",
+        "Damion Scott",
+        "Scott"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Mario",
+      "donor_answers": [
+        "Super Smash Bros. Brawl",
+        "Brawl",
+        "Super Smash Bros."
+      ],
+      "recipient_subject": "Revan",
+      "recipient_answers": [
+        "Star Wars: The Old Republic",
+        "Republic"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Cassidy Casablancas",
+      "donor_answers": [
+        "Neptune"
+      ],
+      "recipient_subject": "Athos",
+      "recipient_answers": [
+        "rue F\u00e9rou",
+        "F\u00e9rou"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Steel Brightblade",
+      "donor_answers": [
+        "Dragonlance"
+      ],
+      "recipient_subject": "Fine",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Alfred Pennyworth",
+      "donor_answers": [
+        "actor",
+        "secretary"
+      ],
+      "recipient_subject": "Zatoichi",
+      "recipient_answers": [
+        "massage therapist",
+        "therapist"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Amelia Shepherd",
+      "donor_answers": [
+        "Shonda Rhimes",
+        "Rhimes"
+      ],
+      "recipient_subject": "Leto II Atreides",
+      "recipient_answers": [
+        "Frank Herbert",
+        "Herbert"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Pippi Longstocking",
+      "donor_answers": [
+        "Pippi Goes on Board",
+        "Board",
+        "Pippi in the South Seas",
+        "Seas"
+      ],
+      "recipient_subject": "Man in Black",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Huang Rong",
+      "donor_answers": [
+        "Peach Blossom Island",
+        "Island"
+      ],
+      "recipient_subject": "Donald Cragen",
+      "recipient_answers": [
+        "New York City",
+        "City"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Madara Uchiha",
+      "donor_answers": [
+        "Naruto universe",
+        "universe"
+      ],
+      "recipient_subject": "Aragorn",
+      "recipient_answers": [
+        "Tolkien's legendarium",
+        "legendarium"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Speedy",
+      "donor_answers": [
+        "superhero",
+        "archer"
+      ],
+      "recipient_subject": "Han Solo",
+      "recipient_answers": [
+        "military personnel",
+        "personnel",
+        "military officer",
+        "officer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Speedy",
+      "donor_answers": [
+        "Kevin Smith",
+        "Smith",
+        "Phil Hester",
+        "Hester"
+      ],
+      "recipient_subject": "Mr. Freeze",
+      "recipient_answers": [
+        "Bob Kane",
+        "Kane",
+        "Sheldon Moldoff",
+        "Moldoff"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Leto II Atreides",
+      "donor_answers": [
+        "Sandworms of Dune",
+        "Dune",
+        "Dune Messiah",
+        "Messiah"
+      ],
+      "recipient_subject": "Charles Widmore",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Leopold Bloom",
+      "donor_answers": [
+        "Dublin"
+      ],
+      "recipient_subject": "Harley Quinn",
+      "recipient_answers": [
+        "Gotham City",
+        "City"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Archie Bunker",
+      "donor_answers": [
+        "bartender"
+      ],
+      "recipient_subject": "Black Widow",
+      "recipient_answers": [
+        "superhero",
+        "school teacher",
+        "teacher"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Sailor Venus",
+      "donor_answers": [
+        "Naoko Takeuchi",
+        "Takeuchi"
+      ],
+      "recipient_subject": "Inspector Japp",
+      "recipient_answers": [
+        "Agatha Christie",
+        "Christie"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Mario",
+      "donor_answers": [
+        "Super Smash Bros. Brawl",
+        "Brawl",
+        "Super Smash Bros."
+      ],
+      "recipient_subject": "Rose Nadler",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Yamcha",
+      "donor_answers": [
+        "Kame House",
+        "House"
+      ],
+      "recipient_subject": "Larry Laffer",
+      "recipient_answers": [
+        "Bass Lake",
+        "Lake"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Captain Jack Sparrow",
+      "donor_answers": [
+        "sailor",
+        "castaway"
+      ],
+      "recipient_subject": "Tintin",
+      "recipient_answers": [
+        "astronaut",
+        "reporter"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Hercule Poirot",
+      "donor_answers": [
+        "Agatha Christie",
+        "Christie"
+      ],
+      "recipient_subject": "The Evil Queen",
+      "recipient_answers": [
+        "Art Babbitt",
+        "Babbitt"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "John Hammond",
+      "donor_answers": [
+        "The Lost World: Jurassic Park",
+        "Lost World: Jurassic Park",
+        "Park"
+      ],
+      "recipient_subject": "Christian Shephard",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Madicken",
+      "donor_answers": [
+        "Junibacken"
+      ],
+      "recipient_subject": "Xiao Rang",
+      "recipient_answers": [
+        "Mount Liang",
+        "Liang"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Nanon",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Seymour",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Mother Goose",
+      "donor_answers": [
+        "writer",
+        "poet"
+      ],
+      "recipient_subject": "Michael Scofield",
+      "recipient_answers": [
+        "engineer",
+        "murderer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Tintin",
+      "donor_answers": [
+        "Herg\u00e9"
+      ],
+      "recipient_subject": "Andrea",
+      "recipient_answers": [
+        "Robert Kirkman",
+        "Kirkman",
+        "Charlie Adlard",
+        "Adlard"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Revan",
+      "donor_answers": [
+        "Star Wars: The Old Republic",
+        "Republic"
+      ],
+      "recipient_subject": "Mario",
+      "recipient_answers": [
+        "Super Smash Bros. Brawl",
+        "Brawl",
+        "Super Smash Bros."
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Xiao Rang",
+      "donor_answers": [
+        "Mount Liang",
+        "Liang"
+      ],
+      "recipient_subject": "Yan Shun",
+      "recipient_answers": [
+        "Qingfeng Mountain Camp",
+        "Camp"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Comtesse de Listom\u00e8re-Landon",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Senator Brandt",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Hercule Poirot",
+      "donor_answers": [
+        "detective",
+        "private investigator",
+        "investigator"
+      ],
+      "recipient_subject": "Sidney Prescott",
+      "recipient_answers": [
+        "writer",
+        "university student",
+        "student"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Tibby Rollins",
+      "donor_answers": [
+        "Ann Brashares",
+        "Brashares"
+      ],
+      "recipient_subject": "Katherine Pulaski",
+      "recipient_answers": [
+        "Gene Roddenberry",
+        "Roddenberry"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Toph Beifong",
+      "donor_answers": [
+        "Avatar: The Last Airbender",
+        "Airbender",
+        "The Legend of Korra",
+        "Legend of Korra",
+        "Korra"
+      ],
+      "recipient_subject": "Kyle Katarn",
+      "recipient_answers": [
+        "Star Wars: Dark Forces",
+        "Forces"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Guido Brunetti",
+      "donor_answers": [
+        "Venice"
+      ],
+      "recipient_subject": "Niko Bellic",
+      "recipient_answers": [
+        "Liberty City",
+        "City"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Archie Bunker",
+      "donor_answers": [
+        "bartender"
+      ],
+      "recipient_subject": "Christian Shephard",
+      "recipient_answers": [
+        "surgeon"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Haku",
+      "donor_answers": [
+        "Masashi Kishimoto",
+        "Kishimoto"
+      ],
+      "recipient_subject": "Pavel Chekov",
+      "recipient_answers": [
+        "Gene Roddenberry",
+        "Roddenberry"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Sallah",
+      "donor_answers": [
+        "Raiders of the Lost Ark",
+        "Indiana Jones comic books",
+        "books"
+      ],
+      "recipient_subject": "Freddy Krueger",
+      "recipient_answers": [
+        "A Nightmare on Elm Street",
+        "Street"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Roland Daggett",
+      "donor_answers": [
+        "Gotham City",
+        "City"
+      ],
+      "recipient_subject": "Sasori",
+      "recipient_answers": [
+        "Hidden Sand Village",
+        "Village"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Elektra",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "Marie-Eug\u00e9nie du Tillet",
+      "recipient_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Professor Hamilton",
+      "donor_answers": [
+        "scientist",
+        "criminal"
+      ],
+      "recipient_subject": "Tarzan",
+      "recipient_answers": [
+        "fisher",
+        "traditional leader or chief",
+        "chief"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Brian Kinney",
+      "donor_answers": [
+        "Ron Cowen",
+        "Cowen"
+      ],
+      "recipient_subject": "Elizabeth Collins Stoddard",
+      "recipient_answers": [
+        "Dan Curtis",
+        "Curtis"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Sallah",
+      "donor_answers": [
+        "Raiders of the Lost Ark",
+        "Indiana Jones comic books",
+        "books"
+      ],
+      "recipient_subject": "Bart Simpson",
+      "recipient_answers": [
+        "The Simpsons",
+        "Simpsons",
+        "Simpsons Comics",
+        "Comics"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Huangfu Duan",
+      "donor_answers": [
+        "Mount Liang",
+        "Liang",
+        "Dongchang Fu"
+      ],
+      "recipient_subject": "Lin Daiyu",
+      "recipient_answers": [
+        "Xiaoxiang Guan",
+        "Guan",
+        "Yangzhou"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Meredith Quill",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "Kitiara uth Matar",
+      "recipient_answers": [
+        "Dragonlance"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Obi-Wan Kenobi",
+      "donor_answers": [
+        "Jedi"
+      ],
+      "recipient_subject": "Tintin",
+      "recipient_answers": [
+        "astronaut",
+        "reporter"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Sailor Mercury",
+      "donor_answers": [
+        "Naoko Takeuchi",
+        "Takeuchi"
+      ],
+      "recipient_subject": "Dr. Priestley",
+      "recipient_answers": [
+        "Cecil Street",
+        "Street"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Charles Widmore",
+      "donor_answers": [
+        "Lost"
+      ],
+      "recipient_subject": "Santa Claus",
+      "recipient_answers": [
+        "Up on the House Top",
+        "The Ultimate Christmas Present",
+        "Ultimate Christmas Present",
+        "Present"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Lotta on Troublemaker Street",
+      "donor_answers": [
+        "Nyman Family's house",
+        "house"
+      ],
+      "recipient_subject": "Mr. Freeze",
+      "recipient_answers": [
+        "Gotham City",
+        "City"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Lara Croft",
+      "donor_answers": [
+        "Toby Gard",
+        "Gard"
+      ],
+      "recipient_subject": "Queen of Hearts",
+      "recipient_answers": [
+        "Lewis Carroll",
+        "Carroll"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Obi-Wan Kenobi",
+      "donor_answers": [
+        "Star Wars Rebels",
+        "Rebels",
+        "Star Wars: The Clone Wars",
+        "Wars"
+      ],
+      "recipient_subject": "Archie Bunker",
+      "recipient_answers": [
+        "All in the Family",
+        "Family"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Abraham Van Helsing",
+      "donor_answers": [
+        "Amsterdam"
+      ],
+      "recipient_subject": "Master Roshi",
+      "recipient_answers": [
+        "Kame House",
+        "House"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Charles Widmore",
+      "donor_answers": [
+        "business magnate",
+        "magnate"
+      ],
+      "recipient_subject": "Marie Horton",
+      "recipient_answers": [
+        "nurse"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Jack Knight",
+      "donor_answers": [
+        "James Robinson",
+        "Robinson",
+        "Tony Harris",
+        "Harris"
+      ],
+      "recipient_subject": "Reverend Lovejoy",
+      "recipient_answers": [
+        "Matt Groening",
+        "Groening"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Kyle Katarn",
+      "donor_answers": [
+        "Star Wars: Dark Forces",
+        "Forces"
+      ],
+      "recipient_subject": "Bart Simpson",
+      "recipient_answers": [
+        "The Simpsons",
+        "Simpsons",
+        "Simpsons Comics",
+        "Comics"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Buffy Summers",
+      "donor_answers": [
+        "Sunnydale"
+      ],
+      "recipient_subject": "Elastigirl",
+      "recipient_answers": [
+        "Metroville"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Wiress",
+      "donor_answers": [
+        "The Hunger Games universe",
+        "Hunger Games universe",
+        "universe"
+      ],
+      "recipient_subject": "Juge Camusot",
+      "recipient_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Solomon Kane",
+      "donor_answers": [
+        "vampire hunter",
+        "hunter",
+        "adventurer"
+      ],
+      "recipient_subject": "Ultimate Iron Man",
+      "recipient_answers": [
+        "scientist",
+        "engineer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Inspector Japp",
+      "donor_answers": [
+        "Agatha Christie",
+        "Christie"
+      ],
+      "recipient_subject": "Unhygienix",
+      "recipient_answers": [
+        "Ren\u00e9 Goscinny",
+        "Goscinny",
+        "Albert Uderzo",
+        "Uderzo"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Gordon Freeman",
+      "donor_answers": [
+        "Half-Life 2: Episode One",
+        "Half-Life 2"
+      ],
+      "recipient_subject": "J.D.",
+      "recipient_answers": [
+        "Scrubs"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Heinz Doofenshmirtz",
+      "donor_answers": [
+        "Gimmelshtump"
+      ],
+      "recipient_subject": "Sheldon Cooper",
+      "recipient_answers": [
+        "Pasadena"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Zatoichi",
+      "donor_answers": [
+        "massage therapist",
+        "therapist"
+      ],
+      "recipient_subject": "Black Widow",
+      "recipient_answers": [
+        "superhero",
+        "school teacher",
+        "teacher"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Eddard Stark",
+      "donor_answers": [
+        "George R. R. Martin",
+        "Martin"
+      ],
+      "recipient_subject": "Han Solo",
+      "recipient_answers": [
+        "George Lucas",
+        "Lucas"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Kathryn Janeway",
+      "donor_answers": [
+        "Star Trek: Voyager",
+        "Voyager",
+        "Captain's Blood",
+        "Blood"
+      ],
+      "recipient_subject": "Man in Black",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Zhang Shun",
+      "donor_answers": [
+        "Jiangzhou"
+      ],
+      "recipient_subject": "Sai",
+      "recipient_answers": [
+        "Hidden Leaf Village",
+        "Village"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Mara Jade",
+      "donor_answers": [
+        "Jedi",
+        "waiter"
+      ],
+      "recipient_subject": "Kyle Rayner",
+      "recipient_answers": [
+        "superhero",
+        "military officer",
+        "officer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Raven",
+      "donor_answers": [
+        "Marv Wolfman",
+        "Wolfman",
+        "George P\u00e9rez",
+        "P\u00e9rez"
+      ],
+      "recipient_subject": "Charles Gunn",
+      "recipient_answers": [
+        "Joss Whedon",
+        "Whedon"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Yang Zhi",
+      "donor_answers": [
+        "Erlong Mountain Camp",
+        "Camp"
+      ],
+      "recipient_subject": "Peng Qi",
+      "recipient_answers": [
+        "Bianliang",
+        "Yingzhou"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Ultimate Iron Man",
+      "donor_answers": [
+        "scientist",
+        "engineer"
+      ],
+      "recipient_subject": "Barbara Gordon",
+      "recipient_answers": [
+        "businessperson",
+        "politician"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "John Abruzzi",
+      "donor_answers": [
+        "Paul Scheuring",
+        "Scheuring"
+      ],
+      "recipient_subject": "Sandman",
+      "recipient_answers": [
+        "Allen Bert Christman",
+        "Christman",
+        "Gardner Fox"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Ethan Rom",
+      "donor_answers": [
+        "Lost"
+      ],
+      "recipient_subject": "Luke Skywalker",
+      "recipient_answers": [
+        "Star Wars",
+        "Wars",
+        "Star Wars Battlefront",
+        "Battlefront"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Damon Salvatore",
+      "donor_answers": [
+        "Mystic Falls",
+        "Falls"
+      ],
+      "recipient_subject": "Kisame Hoshigaki",
+      "recipient_answers": [
+        "Hidden Mist Village",
+        "Village"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Pearson",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "Corentin",
+      "recipient_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Obi-Wan Kenobi",
+      "donor_answers": [
+        "Jedi"
+      ],
+      "recipient_subject": "Han Solo",
+      "recipient_answers": [
+        "military personnel",
+        "personnel",
+        "military officer",
+        "officer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Sailor Venus",
+      "donor_answers": [
+        "Naoko Takeuchi",
+        "Takeuchi"
+      ],
+      "recipient_subject": "Speedy",
+      "recipient_answers": [
+        "Kevin Smith",
+        "Smith",
+        "Phil Hester",
+        "Hester"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Sherlock Holmes",
+      "donor_answers": [
+        "The Hound of the Baskervilles",
+        "Hound of the Baskervilles",
+        "Baskervilles",
+        "Ars\u00e8ne Lupin, Gentleman Burglar",
+        "Burglar"
+      ],
+      "recipient_subject": "Marge Simpson",
+      "recipient_answers": [
+        "The Simpsons",
+        "Simpsons"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Principal Skinner",
+      "donor_answers": [
+        "Skinner's House",
+        "House"
+      ],
+      "recipient_subject": "Dick Grayson",
+      "recipient_answers": [
+        "Gotham City",
+        "City",
+        "Bl\u00fcdhaven"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "John Hammond",
+      "donor_answers": [
+        "chief executive officer",
+        "officer"
+      ],
+      "recipient_subject": "Dr. Watson",
+      "recipient_answers": [
+        "physician",
+        "military personnel",
+        "personnel"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Milla Donovan",
+      "donor_answers": [
+        "Brian Michael Bendis",
+        "Bendis",
+        "Alex Maleev",
+        "Maleev"
+      ],
+      "recipient_subject": "Lucilla",
+      "recipient_answers": [
+        "Frank Herbert",
+        "Herbert"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Freddy Krueger",
+      "donor_answers": [
+        "A Nightmare on Elm Street",
+        "Street"
+      ],
+      "recipient_subject": "Michael Scofield",
+      "recipient_answers": [
+        "Prison Break",
+        "Break"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Edmund Pevensie",
+      "donor_answers": [
+        "Narnia",
+        "London in fiction",
+        "fiction"
+      ],
+      "recipient_subject": "Shan Tinggui",
+      "recipient_answers": [
+        "Lingzhou"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Octave de Camps",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Marvel",
+      "recipient_answers": [
+        "The Hunger Games universe",
+        "Hunger Games universe",
+        "universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Kathryn Janeway",
+      "donor_answers": [
+        "chief scientific officer",
+        "officer",
+        "spaceship captain",
+        "captain"
+      ],
+      "recipient_subject": "Palpatine",
+      "recipient_answers": [
+        "monarch",
+        "Sith"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Pavel Chekov",
+      "donor_answers": [
+        "Gene Roddenberry",
+        "Roddenberry"
+      ],
+      "recipient_subject": "Penny",
+      "recipient_answers": [
+        "Chuck Lorre",
+        "Lorre",
+        "Bill Prady",
+        "Prady"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Qui-Gon Jinn",
+      "donor_answers": [
+        "Star Wars: The Clone Wars",
+        "Wars",
+        "Master & Apprentice",
+        "Apprentice"
+      ],
+      "recipient_subject": "Dana Scully",
+      "recipient_answers": [
+        "The X-Files",
+        "X-Files"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Laurie Forman",
+      "donor_answers": [
+        "Point Place",
+        "Place"
+      ],
+      "recipient_subject": "Lotta on Troublemaker Street",
+      "recipient_answers": [
+        "Nyman Family's house",
+        "house"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Sheldon Beiste",
+      "donor_answers": [
+        "American football coach",
+        "coach"
+      ],
+      "recipient_subject": "Marie Horton",
+      "recipient_answers": [
+        "nurse"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Gaara",
+      "donor_answers": [
+        "Masashi Kishimoto",
+        "Kishimoto"
+      ],
+      "recipient_subject": "Black Widow",
+      "recipient_answers": [
+        "Stan Lee",
+        "Don Heck",
+        "Heck"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Dana Scully",
+      "donor_answers": [
+        "The X-Files",
+        "X-Files"
+      ],
+      "recipient_subject": "Jean-Luc Picard",
+      "recipient_answers": [
+        "Star Trek: The Next Generation",
+        "Generation",
+        "Star Trek: Deep Space Nine",
+        "Nine"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Aladdin",
+      "donor_answers": [
+        "Agrabah"
+      ],
+      "recipient_subject": "Niles Crane",
+      "recipient_answers": [
+        "Seattle"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Qui-Gon Jinn",
+      "donor_answers": [
+        "Jedi"
+      ],
+      "recipient_subject": "Kathryn Janeway",
+      "recipient_answers": [
+        "chief scientific officer",
+        "officer",
+        "spaceship captain",
+        "captain"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Professor Moriarty",
+      "donor_answers": [
+        "Arthur Conan Doyle",
+        "Doyle"
+      ],
+      "recipient_subject": "Ugenia Lavender",
+      "recipient_answers": [
+        "Geri Halliwell",
+        "Halliwell"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Sallah",
+      "donor_answers": [
+        "Raiders of the Lost Ark",
+        "Indiana Jones comic books",
+        "books"
+      ],
+      "recipient_subject": "Man in Black",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Guan Suo",
+      "donor_answers": [
+        "Baojiazhuang"
+      ],
+      "recipient_subject": "Li Jun",
+      "recipient_answers": [
+        "Xianluo"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Donna Logan",
+      "donor_answers": [
+        "model"
+      ],
+      "recipient_subject": "Roland Glenn",
+      "recipient_answers": [
+        "criminal",
+        "security hacker",
+        "hacker"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Revan",
+      "donor_answers": [
+        "Drew Karpyshyn",
+        "Karpyshyn"
+      ],
+      "recipient_subject": "Lemony Snicket",
+      "recipient_answers": [
+        "Daniel Handler",
+        "Handler"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Leto II Atreides",
+      "donor_answers": [
+        "Sandworms of Dune",
+        "Dune",
+        "Dune Messiah",
+        "Messiah"
+      ],
+      "recipient_subject": "Sallah",
+      "recipient_answers": [
+        "Raiders of the Lost Ark",
+        "Indiana Jones comic books",
+        "books"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Peter Pevensie",
+      "donor_answers": [
+        "Narnia",
+        "London in fiction",
+        "fiction"
+      ],
+      "recipient_subject": "Neji Hyuga",
+      "recipient_answers": [
+        "Hidden Leaf Village",
+        "Village"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Flore Brazier",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Tika Waylan",
+      "recipient_answers": [
+        "Dragonlance"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Black Widow",
+      "donor_answers": [
+        "superhero",
+        "school teacher",
+        "teacher"
+      ],
+      "recipient_subject": "Talia al Ghul",
+      "recipient_answers": [
+        "businessperson",
+        "martial artist",
+        "artist"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Doctor Neo Cortex",
+      "donor_answers": [
+        "Jason Rubin",
+        "Rubin",
+        "Andy Gavin",
+        "Gavin"
+      ],
+      "recipient_subject": "Simon Templar",
+      "recipient_answers": [
+        "Leslie Charteris",
+        "Charteris"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "John Doggett",
+      "donor_answers": [
+        "The X-Files",
+        "X-Files"
+      ],
+      "recipient_subject": "Leto II Atreides",
+      "recipient_answers": [
+        "Sandworms of Dune",
+        "Dune",
+        "Dune Messiah",
+        "Messiah"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Lex Luthor",
+      "donor_answers": [
+        "Metropolis"
+      ],
+      "recipient_subject": "Orochimaru",
+      "recipient_answers": [
+        "Hidden Leaf Village",
+        "Village"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Wilhuff Tarkin",
+      "donor_answers": [
+        "politician",
+        "military officer",
+        "officer"
+      ],
+      "recipient_subject": "Archie Bunker",
+      "recipient_answers": [
+        "bartender"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Zagor",
+      "donor_answers": [
+        "Sergio Bonelli",
+        "Bonelli",
+        "Gallieno Ferri",
+        "Ferri"
+      ],
+      "recipient_subject": "The Joker",
+      "recipient_answers": [
+        "Bob Kane",
+        "Kane",
+        "Bill Finger",
+        "Finger"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Charles Widmore",
+      "donor_answers": [
+        "Lost"
+      ],
+      "recipient_subject": "Samus Aran",
+      "recipient_answers": [
+        "Super Smash Bros. Brawl",
+        "Brawl",
+        "Super Smash Bros."
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Mr. Incredible",
+      "donor_answers": [
+        "Metroville"
+      ],
+      "recipient_subject": "Shan Tinggui",
+      "recipient_answers": [
+        "Lingzhou"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Blake Tower",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "F\u00e9licit\u00e9 des Touches",
+      "recipient_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Speedy",
+      "donor_answers": [
+        "superhero",
+        "archer"
+      ],
+      "recipient_subject": "Conan the Barbarian",
+      "recipient_answers": [
+        "mercenary",
+        "military leader",
+        "leader"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Hadschi Halef Omar",
+      "donor_answers": [
+        "Karl May"
+      ],
+      "recipient_subject": "Henry Gyrich",
+      "recipient_answers": [
+        "George P\u00e9rez",
+        "P\u00e9rez"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Kyle Katarn",
+      "donor_answers": [
+        "Star Wars: Dark Forces",
+        "Forces"
+      ],
+      "recipient_subject": "Danielle Rousseau",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Edna Krabappel",
+      "donor_answers": [
+        "Springfield"
+      ],
+      "recipient_subject": "Cleveland Brown",
+      "recipient_answers": [
+        "Virginia",
+        "Quahog"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Prince Phobos",
+      "donor_answers": [
+        "student",
+        "ruler"
+      ],
+      "recipient_subject": "Jason Voorhees",
+      "recipient_answers": [
+        "hermit",
+        "mass murderer",
+        "murderer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Trinity",
+      "donor_answers": [
+        "the Wachowskis",
+        "Wachowskis"
+      ],
+      "recipient_subject": "Xena",
+      "recipient_answers": [
+        "Rob Tapert",
+        "Tapert",
+        "John Schulian",
+        "Schulian"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Eloise Hawking",
+      "donor_answers": [
+        "Lost"
+      ],
+      "recipient_subject": "Groundskeeper Willie",
+      "recipient_answers": [
+        "The Simpsons",
+        "Simpsons"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Cao Zheng",
+      "donor_answers": [
+        "Kaifeng Fu",
+        "Erlong Mountain Camp",
+        "Camp"
+      ],
+      "recipient_subject": "Esmeralda",
+      "recipient_answers": [
+        "Paris"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Pat Butcher",
+      "donor_answers": [
+        "bartender"
+      ],
+      "recipient_subject": "Nicolas Chauvin",
+      "recipient_answers": [
+        "military personnel",
+        "personnel"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Sam Vimes",
+      "donor_answers": [
+        "Terry Pratchett",
+        "Pratchett"
+      ],
+      "recipient_subject": "Al Neri",
+      "recipient_answers": [
+        "Mario Puzo",
+        "Puzo"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Obi-Wan Kenobi",
+      "donor_answers": [
+        "Star Wars Rebels",
+        "Rebels",
+        "Star Wars: The Clone Wars",
+        "Wars"
+      ],
+      "recipient_subject": "Ijon Tichy",
+      "recipient_answers": [
+        "The Futurological Congress",
+        "Futurological Congress",
+        "Congress",
+        "The Star Diaries",
+        "Star Diaries",
+        "Diaries"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Lotta on Troublemaker Street",
+      "donor_answers": [
+        "Nyman Family's house",
+        "house"
+      ],
+      "recipient_subject": "Ou Peng",
+      "recipient_answers": [
+        "Huangmen Mountain Camp",
+        "Camp"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Christian Shephard",
+      "donor_answers": [
+        "surgeon"
+      ],
+      "recipient_subject": "Nicolas Chauvin",
+      "recipient_answers": [
+        "military personnel",
+        "personnel"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Nick Raider",
+      "donor_answers": [
+        "Claudio Nizzi",
+        "Nizzi"
+      ],
+      "recipient_subject": "Barbet",
+      "recipient_answers": [
+        "Honor\u00e9 de Balzac",
+        "Balzac"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "John Hammond",
+      "donor_answers": [
+        "The Lost World: Jurassic Park",
+        "Lost World: Jurassic Park",
+        "Park"
+      ],
+      "recipient_subject": "John Doggett",
+      "recipient_answers": [
+        "The X-Files",
+        "X-Files"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Duan Jingzhu",
+      "donor_answers": [
+        "Mount Liang",
+        "Liang"
+      ],
+      "recipient_subject": "Bulma",
+      "recipient_answers": [
+        "Kame House",
+        "House"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Venia",
+      "donor_answers": [
+        "The Hunger Games universe",
+        "Hunger Games universe",
+        "universe"
+      ],
+      "recipient_subject": "Dauriat",
+      "recipient_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Sallah",
+      "donor_answers": [
+        "singer",
+        "taxi driver",
+        "driver"
+      ],
+      "recipient_subject": "Bastila Shan",
+      "recipient_answers": [
+        "Jedi"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Indiana Jones",
+      "donor_answers": [
+        "George Lucas",
+        "Lucas"
+      ],
+      "recipient_subject": "Perry Mason",
+      "recipient_answers": [
+        "Erle Stanley Gardner",
+        "Gardner"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Freddy Krueger",
+      "donor_answers": [
+        "A Nightmare on Elm Street",
+        "Street"
+      ],
+      "recipient_subject": "Bart Simpson",
+      "recipient_answers": [
+        "The Simpsons",
+        "Simpsons",
+        "Simpsons Comics",
+        "Comics"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Ino Yamanaka",
+      "donor_answers": [
+        "Hidden Leaf Village",
+        "Village"
+      ],
+      "recipient_subject": "Edna Krabappel",
+      "recipient_answers": [
+        "Springfield"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Judge Granville",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Vice President Rodriguez",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Martin Keamy",
+      "donor_answers": [
+        "mercenary"
+      ],
+      "recipient_subject": "Hercule Poirot",
+      "recipient_answers": [
+        "detective",
+        "private investigator",
+        "investigator"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Jack Harkness",
+      "donor_answers": [
+        "Russell T Davies",
+        "Davies"
+      ],
+      "recipient_subject": "Duchess",
+      "recipient_answers": [
+        "Lewis Carroll",
+        "Carroll"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Mikhail Bakunin",
+      "donor_answers": [
+        "Lost"
+      ],
+      "recipient_subject": "Dana Scully",
+      "recipient_answers": [
+        "The X-Files",
+        "X-Files"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Shi Qian",
+      "donor_answers": [
+        "Jizhou",
+        "Gaotang Zhou",
+        "Zhou"
+      ],
+      "recipient_subject": "Huang Yaoshi",
+      "recipient_answers": [
+        "Peach Blossom Island",
+        "Island"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Hercule Poirot",
+      "donor_answers": [
+        "detective",
+        "private investigator",
+        "investigator"
+      ],
+      "recipient_subject": "Catwoman",
+      "recipient_answers": [
+        "superhero",
+        "vigilante"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Al Neri",
+      "donor_answers": [
+        "Mario Puzo",
+        "Puzo"
+      ],
+      "recipient_subject": "Professor Moriarty",
+      "recipient_answers": [
+        "Arthur Conan Doyle",
+        "Doyle"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Ash Ketchum",
+      "donor_answers": [
+        "Pok\u00e9mon",
+        "Pok\u00e9mon the Series: XY"
+      ],
+      "recipient_subject": "Ethan Rom",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Xiao Rang",
+      "donor_answers": [
+        "Mount Liang",
+        "Liang"
+      ],
+      "recipient_subject": "Sun Xin",
+      "recipient_answers": [
+        "Shilipai"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Till Eulenspiegel",
+      "donor_answers": [
+        "prankster"
+      ],
+      "recipient_subject": "Donna Logan",
+      "recipient_answers": [
+        "model"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Palpatine",
+      "donor_answers": [
+        "George Lucas",
+        "Lucas"
+      ],
+      "recipient_subject": "Betty Boop",
+      "recipient_answers": [
+        "Grim Natwick",
+        "Natwick",
+        "Ted Sears",
+        "Sears"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Leto II Atreides",
+      "donor_answers": [
+        "Sandworms of Dune",
+        "Dune",
+        "Dune Messiah",
+        "Messiah"
+      ],
+      "recipient_subject": "Obi-Wan Kenobi",
+      "recipient_answers": [
+        "Star Wars Rebels",
+        "Rebels",
+        "Star Wars: The Clone Wars",
+        "Wars"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Mr. Incredible",
+      "donor_answers": [
+        "Metroville"
+      ],
+      "recipient_subject": "Ino Yamanaka",
+      "recipient_answers": [
+        "Hidden Leaf Village",
+        "Village"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Charles Widmore",
+      "donor_answers": [
+        "business magnate",
+        "magnate"
+      ],
+      "recipient_subject": "Near",
+      "recipient_answers": [
+        "detective"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Stan Smith",
+      "donor_answers": [
+        "Seth MacFarlane",
+        "MacFarlane"
+      ],
+      "recipient_subject": "Uncle Fester",
+      "recipient_answers": [
+        "Charles Addams",
+        "Addams"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Santa Claus",
+      "donor_answers": [
+        "Up on the House Top",
+        "The Ultimate Christmas Present",
+        "Ultimate Christmas Present",
+        "Present"
+      ],
+      "recipient_subject": "Man in Black",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Shi Qian",
+      "donor_answers": [
+        "Jizhou",
+        "Gaotang Zhou",
+        "Zhou"
+      ],
+      "recipient_subject": "Niles Crane",
+      "recipient_answers": [
+        "Seattle"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Gilon Majere",
+      "donor_answers": [
+        "Dragonlance"
+      ],
+      "recipient_subject": "Marvel",
+      "recipient_answers": [
+        "The Hunger Games universe",
+        "Hunger Games universe",
+        "universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Catwoman",
+      "donor_answers": [
+        "superhero",
+        "vigilante"
+      ],
+      "recipient_subject": "Donna Logan",
+      "recipient_answers": [
+        "model"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Zorro",
+      "donor_answers": [
+        "Johnston McCulley",
+        "McCulley"
+      ],
+      "recipient_subject": "Lincoln Burrows",
+      "recipient_answers": [
+        "Paul Scheuring",
+        "Scheuring"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Athos",
+      "donor_answers": [
+        "rue F\u00e9rou",
+        "F\u00e9rou"
+      ],
+      "recipient_subject": "Xiao Rang",
+      "recipient_answers": [
+        "Mount Liang",
+        "Liang"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "C\u00e9sar Birotteau",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Gilmore Hodge",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Ra's al Ghul",
+      "donor_answers": [
+        "martial artist",
+        "artist",
+        "swordfighter"
+      ],
+      "recipient_subject": "Black Widow",
+      "recipient_answers": [
+        "superhero",
+        "school teacher",
+        "teacher"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Groundskeeper Willie",
+      "donor_answers": [
+        "Matt Groening",
+        "Groening"
+      ],
+      "recipient_subject": "Van den Budenmayer",
+      "recipient_answers": [
+        "Krzysztof Kie\u015blowski",
+        "Kie\u015blowski",
+        "Zbigniew Preisner",
+        "Preisner"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Bastard Operator From Hell",
+      "donor_answers": [
+        "The Register",
+        "Register",
+        "Datamation"
+      ],
+      "recipient_subject": "Darth Sion",
+      "recipient_answers": [
+        "Star Wars: Galaxy of Heroes",
+        "Heroes"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Mr. Freeze",
+      "donor_answers": [
+        "Gotham City",
+        "City"
+      ],
+      "recipient_subject": "L\u00fc Fang",
+      "recipient_answers": [
+        "Mount Duiying",
+        "Duiying"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Alexander Pierce",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "Madame de S\u00e9risy",
+      "recipient_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Palpatine",
+      "donor_answers": [
+        "monarch",
+        "Sith"
+      ],
+      "recipient_subject": "Princess Leia",
+      "recipient_answers": [
+        "Jedi",
+        "politician"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Will Schuester",
+      "donor_answers": [
+        "Ryan Murphy",
+        "Murphy"
+      ],
+      "recipient_subject": "Mr. Natural",
+      "recipient_answers": [
+        "Robert Crumb",
+        "Crumb"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Michael Scofield",
+      "donor_answers": [
+        "Prison Break",
+        "Break"
+      ],
+      "recipient_subject": "Revan",
+      "recipient_answers": [
+        "Star Wars: The Old Republic",
+        "Republic"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Mr. Incredible",
+      "donor_answers": [
+        "Metroville"
+      ],
+      "recipient_subject": "Zhou Tong",
+      "recipient_answers": [
+        "Taohua Mountain Camp",
+        "Camp"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Meredith Grey",
+      "donor_answers": [
+        "Shonda Rhimes",
+        "Rhimes"
+      ],
+      "recipient_subject": "Morticia Addams",
+      "recipient_answers": [
+        "Charles Addams",
+        "Addams"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Rose Nadler",
+      "donor_answers": [
+        "Lost"
+      ],
+      "recipient_subject": "Naruto Uzumaki",
+      "recipient_answers": [
+        "Naruto: Konoha Ninpouchou",
+        "Ninpouchou",
+        "Naruto: Shipp\u016bden",
+        "Shipp\u016bden"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Dai Zong",
+      "donor_answers": [
+        "Jiangzhou",
+        "Yue Temple, Tai'an Zhou",
+        "Zhou"
+      ],
+      "recipient_subject": "Shaggy Rogers",
+      "recipient_answers": [
+        "Coolsville"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Princess Leia",
+      "donor_answers": [
+        "Jedi",
+        "politician"
+      ],
+      "recipient_subject": "Dr. Watson",
+      "recipient_answers": [
+        "physician",
+        "military personnel",
+        "personnel"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Frau Farbissina",
+      "donor_answers": [
+        "Mike Myers",
+        "Myers"
+      ],
+      "recipient_subject": "Mulan",
+      "recipient_answers": [
+        "Robert D. San Souci",
+        "Souci"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Roland Daggett",
+      "donor_answers": [
+        "Gotham City",
+        "City"
+      ],
+      "recipient_subject": "Zhang Heng",
+      "recipient_answers": [
+        "Jiangzhou"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Konan",
+      "donor_answers": [
+        "Naruto universe",
+        "universe"
+      ],
+      "recipient_subject": "F\u00e9lix Gaudissart",
+      "recipient_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Pat Butcher",
+      "donor_answers": [
+        "bartender"
+      ],
+      "recipient_subject": "Han Solo",
+      "recipient_answers": [
+        "military personnel",
+        "personnel",
+        "military officer",
+        "officer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Erica Hahn",
+      "donor_answers": [
+        "Shonda Rhimes",
+        "Rhimes"
+      ],
+      "recipient_subject": "Eragon",
+      "recipient_answers": [
+        "Christopher Paolini",
+        "Paolini"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Kathryn Janeway",
+      "donor_answers": [
+        "Star Trek: Voyager",
+        "Voyager",
+        "Captain's Blood",
+        "Blood"
+      ],
+      "recipient_subject": "Kyle Katarn",
+      "recipient_answers": [
+        "Star Wars: Dark Forces",
+        "Forces"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Charles Foster Kane",
+      "donor_answers": [
+        "Xanadu"
+      ],
+      "recipient_subject": "Dong Ping",
+      "recipient_answers": [
+        "Dongping Fu",
+        "Shangdang Jun"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Boba Fett",
+      "donor_answers": [
+        "bounty hunter",
+        "hunter",
+        "starship pilot",
+        "pilot"
+      ],
+      "recipient_subject": "Nicolas Chauvin",
+      "recipient_answers": [
+        "military personnel",
+        "personnel"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "The Penguin",
+      "donor_answers": [
+        "Bob Kane",
+        "Kane",
+        "Bill Finger",
+        "Finger"
+      ],
+      "recipient_subject": "Lemony Snicket",
+      "recipient_answers": [
+        "Daniel Handler",
+        "Handler"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Columbo",
+      "donor_answers": [
+        "New York City",
+        "City",
+        "Los Angeles",
+        "Angeles"
+      ],
+      "recipient_subject": "Trip Tucker",
+      "recipient_answers": [
+        "Florida Keys",
+        "Keys"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Man in Black",
+      "donor_answers": [
+        "social scientist",
+        "scientist"
+      ],
+      "recipient_subject": "Barbara Gordon",
+      "recipient_answers": [
+        "businessperson",
+        "politician"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Heiji Hattori",
+      "donor_answers": [
+        "Gosho Aoyama",
+        "Aoyama"
+      ],
+      "recipient_subject": "Unhygienix",
+      "recipient_answers": [
+        "Ren\u00e9 Goscinny",
+        "Goscinny",
+        "Albert Uderzo",
+        "Uderzo"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Fox Mulder",
+      "donor_answers": [
+        "The X-Files",
+        "X-Files"
+      ],
+      "recipient_subject": "Danielle Rousseau",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Maude Flanders",
+      "donor_answers": [
+        "Springfield"
+      ],
+      "recipient_subject": "Nobita Nobi",
+      "recipient_answers": [
+        "Nerima"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Meredith Quill",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "Michel Chrestien",
+      "recipient_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Professor Hamilton",
+      "donor_answers": [
+        "scientist",
+        "criminal"
+      ],
+      "recipient_subject": "Solomon Kane",
+      "recipient_answers": [
+        "vampire hunter",
+        "hunter",
+        "adventurer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Trinity",
+      "donor_answers": [
+        "the Wachowskis",
+        "Wachowskis"
+      ],
+      "recipient_subject": "Amethyst",
+      "recipient_answers": [
+        "Dan Mishkin",
+        "Mishkin",
+        "Ernie Col\u00f3n",
+        "Col\u00f3n"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Abhimanyu",
+      "donor_answers": [
+        "Mahabharata"
+      ],
+      "recipient_subject": "Mace Windu",
+      "recipient_answers": [
+        "Star Wars: The Clone Wars",
+        "Wars",
+        "Star Wars: Clone Wars"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "The Postal Dude",
+      "donor_answers": [
+        "Catharsis",
+        "Paradise"
+      ],
+      "recipient_subject": "Misato Katsuragi",
+      "recipient_answers": [
+        "Tokyo\u20103"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Princess Leia",
+      "donor_answers": [
+        "Jedi",
+        "politician"
+      ],
+      "recipient_subject": "Abraham of Worms",
+      "recipient_answers": [
+        "scientist"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Shaddam Corrino IV",
+      "donor_answers": [
+        "Frank Herbert",
+        "Herbert"
+      ],
+      "recipient_subject": "Firmus Piett",
+      "recipient_answers": [
+        "George Lucas",
+        "Lucas"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Mara Jade",
+      "donor_answers": [
+        "Star Wars Galaxies",
+        "Galaxies",
+        "Heir to the Empire",
+        "Empire"
+      ],
+      "recipient_subject": "Sherlock Holmes",
+      "recipient_answers": [
+        "The Hound of the Baskervilles",
+        "Hound of the Baskervilles",
+        "Baskervilles",
+        "Ars\u00e8ne Lupin, Gentleman Burglar",
+        "Burglar"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Sun Xin",
+      "donor_answers": [
+        "Shilipai"
+      ],
+      "recipient_subject": "Aladdin",
+      "recipient_answers": [
+        "Agrabah"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Pat Butcher",
+      "donor_answers": [
+        "bartender"
+      ],
+      "recipient_subject": "Scarecrow",
+      "recipient_answers": [
+        "psychiatrist",
+        "chemist"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Billie Jenkins",
+      "donor_answers": [
+        "Brad Kern",
+        "Kern"
+      ],
+      "recipient_subject": "Nicolas de Lenfent",
+      "recipient_answers": [
+        "Anne Rice",
+        "Rice"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Inspector Clouseau",
+      "donor_answers": [
+        "The Pink Panther 2",
+        "Pink Panther 2",
+        "The Pink Panther",
+        "Pink Panther",
+        "Panther"
+      ],
+      "recipient_subject": "John Hammond",
+      "recipient_answers": [
+        "The Lost World: Jurassic Park",
+        "Lost World: Jurassic Park",
+        "Park"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Jackie Burkhart",
+      "donor_answers": [
+        "Point Place",
+        "Place"
+      ],
+      "recipient_subject": "Ling Zhen",
+      "recipient_answers": [
+        "Bianliang",
+        "Mount Liang",
+        "Liang"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Ben Urich",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "Kitiara uth Matar",
+      "recipient_answers": [
+        "Dragonlance"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Zatoichi",
+      "donor_answers": [
+        "massage therapist",
+        "therapist"
+      ],
+      "recipient_subject": "Sidney Prescott",
+      "recipient_answers": [
+        "writer",
+        "university student",
+        "student"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Devil-Slayer",
+      "donor_answers": [
+        "Rich Buckler",
+        "Buckler",
+        "David Anthony Kraft",
+        "Kraft"
+      ],
+      "recipient_subject": "Jack Knight",
+      "recipient_answers": [
+        "James Robinson",
+        "Robinson",
+        "Tony Harris",
+        "Harris"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Jean-Luc Picard",
+      "donor_answers": [
+        "Star Trek: The Next Generation",
+        "Generation",
+        "Star Trek: Deep Space Nine",
+        "Nine"
+      ],
+      "recipient_subject": "Queen of Hearts",
+      "recipient_answers": [
+        "Alice's Adventures in Wonderland",
+        "Wonderland",
+        "Alice in Wonderland"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Athos",
+      "donor_answers": [
+        "rue F\u00e9rou",
+        "F\u00e9rou"
+      ],
+      "recipient_subject": "May",
+      "recipient_answers": [
+        "Petalburg City",
+        "City"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Negative Man",
+      "donor_answers": [
+        "superhero",
+        "fighter pilot",
+        "pilot"
+      ],
+      "recipient_subject": "Anthony Gethryn",
+      "recipient_answers": [
+        "detective"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Bullseye",
+      "donor_answers": [
+        "Marv Wolfman",
+        "Wolfman",
+        "John Romita Sr."
+      ],
+      "recipient_subject": "Mary Marvel",
+      "recipient_answers": [
+        "Otto Binder",
+        "Binder",
+        "Marc Swayze",
+        "Swayze"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Abhimanyu",
+      "donor_answers": [
+        "Mahabharata"
+      ],
+      "recipient_subject": "Bastard Operator From Hell",
+      "recipient_answers": [
+        "The Register",
+        "Register",
+        "Datamation"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Charles Foster Kane",
+      "donor_answers": [
+        "Xanadu"
+      ],
+      "recipient_subject": "Harley Quinn",
+      "recipient_answers": [
+        "Gotham City",
+        "City"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Palpatine",
+      "donor_answers": [
+        "monarch",
+        "Sith"
+      ],
+      "recipient_subject": "Nicolas Chauvin",
+      "recipient_answers": [
+        "military personnel",
+        "personnel"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Ash Ketchum",
+      "donor_answers": [
+        "Satoshi Tajiri",
+        "Tajiri"
+      ],
+      "recipient_subject": "John Rebus",
+      "recipient_answers": [
+        "Ian Rankin",
+        "Rankin"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Ash Ketchum",
+      "donor_answers": [
+        "Pok\u00e9mon",
+        "Pok\u00e9mon the Series: XY"
+      ],
+      "recipient_subject": "Marge Simpson",
+      "recipient_answers": [
+        "The Simpsons",
+        "Simpsons"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Helen Lovejoy",
+      "donor_answers": [
+        "Springfield"
+      ],
+      "recipient_subject": "Phoebe Buffay",
+      "recipient_answers": [
+        "Morton Street",
+        "Street"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Anakin Skywalker",
+      "donor_answers": [
+        "Jedi"
+      ],
+      "recipient_subject": "Man in Black",
+      "recipient_answers": [
+        "social scientist",
+        "scientist"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Speedy",
+      "donor_answers": [
+        "Kevin Smith",
+        "Smith",
+        "Phil Hester",
+        "Hester"
+      ],
+      "recipient_subject": "Jaime Montestrela",
+      "recipient_answers": [
+        "Herv\u00e9 Le Tellier",
+        "Tellier"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Pierre Chang",
+      "donor_answers": [
+        "Lost"
+      ],
+      "recipient_subject": "Mara Jade",
+      "recipient_answers": [
+        "Star Wars Galaxies",
+        "Galaxies",
+        "Heir to the Empire",
+        "Empire"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Maude Flanders",
+      "donor_answers": [
+        "Springfield"
+      ],
+      "recipient_subject": "Jake Chambers",
+      "recipient_answers": [
+        "New York City",
+        "City"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Diane de Maufrigneuse",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Zach Cooper",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Sarah Kerrigan",
+      "donor_answers": [
+        "military personnel",
+        "personnel"
+      ],
+      "recipient_subject": "Roland Glenn",
+      "recipient_answers": [
+        "criminal",
+        "security hacker",
+        "hacker"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Carrie Bradshaw",
+      "donor_answers": [
+        "Candace Bushnell",
+        "Bushnell"
+      ],
+      "recipient_subject": "Brenda Leigh Johnson",
+      "recipient_answers": [
+        "James Duff",
+        "Duff"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "J.D.",
+      "donor_answers": [
+        "Scrubs"
+      ],
+      "recipient_subject": "John Doggett",
+      "recipient_answers": [
+        "The X-Files",
+        "X-Files"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Shi Xiu",
+      "donor_answers": [
+        "Jizhou",
+        "Jiankangfu"
+      ],
+      "recipient_subject": "Elastigirl",
+      "recipient_answers": [
+        "Metroville"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Fil-De-Soie",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Moloka Dar",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Anakin Skywalker",
+      "donor_answers": [
+        "Jedi"
+      ],
+      "recipient_subject": "Indiana Jones",
+      "recipient_answers": [
+        "military personnel",
+        "personnel",
+        "university teacher",
+        "teacher"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Simon Templar",
+      "donor_answers": [
+        "Leslie Charteris",
+        "Charteris"
+      ],
+      "recipient_subject": "Martin Riggs",
+      "recipient_answers": [
+        "Richard Donner",
+        "Donner",
+        "Shane Black",
+        "Black"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Count Dooku",
+      "donor_answers": [
+        "Star Wars: The Clone Wars",
+        "Wars",
+        "Star Wars: Clone Wars"
+      ],
+      "recipient_subject": "Man in Black",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Ino Yamanaka",
+      "donor_answers": [
+        "Hidden Leaf Village",
+        "Village"
+      ],
+      "recipient_subject": "Apu Nahasapeemapetilon",
+      "recipient_answers": [
+        "Springfield"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Charlie DeSalvo",
+      "donor_answers": [
+        "Highlander universe",
+        "universe"
+      ],
+      "recipient_subject": "Julie d'Aiglemont",
+      "recipient_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Ra's al Ghul",
+      "donor_answers": [
+        "martial artist",
+        "artist",
+        "swordfighter"
+      ],
+      "recipient_subject": "Bane",
+      "recipient_answers": [
+        "chemist",
+        "bounty hunter",
+        "hunter"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Billie Jenkins",
+      "donor_answers": [
+        "Brad Kern",
+        "Kern"
+      ],
+      "recipient_subject": "Dr. Priestley",
+      "recipient_answers": [
+        "Cecil Street",
+        "Street"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Archie Bunker",
+      "donor_answers": [
+        "All in the Family",
+        "Family"
+      ],
+      "recipient_subject": "Naruto Uzumaki",
+      "recipient_answers": [
+        "Naruto: Konoha Ninpouchou",
+        "Ninpouchou",
+        "Naruto: Shipp\u016bden",
+        "Shipp\u016bden"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Chief Wiggum",
+      "donor_answers": [
+        "Springfield"
+      ],
+      "recipient_subject": "The Postal Dude",
+      "recipient_answers": [
+        "Catharsis",
+        "Paradise"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Whitcher",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "Linsha Majere",
+      "recipient_answers": [
+        "Dragonlance"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "John Lynch",
+      "donor_answers": [
+        "teacher",
+        "military personnel",
+        "personnel"
+      ],
+      "recipient_subject": "Martin Keamy",
+      "recipient_answers": [
+        "mercenary"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Will Schuester",
+      "donor_answers": [
+        "Ryan Murphy",
+        "Murphy"
+      ],
+      "recipient_subject": "Chan Ka-kui",
+      "recipient_answers": [
+        "Jackie Chan",
+        "Chan",
+        "Edward Tang",
+        "Tang"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Fox Mulder",
+      "donor_answers": [
+        "The X-Files",
+        "X-Files"
+      ],
+      "recipient_subject": "Charles Widmore",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Kiba Inuzuka",
+      "donor_answers": [
+        "Hidden Leaf Village",
+        "Village"
+      ],
+      "recipient_subject": "Elena Gilbert",
+      "recipient_answers": [
+        "Mystic Falls",
+        "Falls"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Professor Moriarty",
+      "donor_answers": [
+        "mathematician",
+        "university teacher",
+        "teacher"
+      ],
+      "recipient_subject": "Han Solo",
+      "recipient_answers": [
+        "military personnel",
+        "personnel",
+        "military officer",
+        "officer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Animal Man",
+      "donor_answers": [
+        "Carmine Infantino",
+        "Infantino",
+        "Dave Wood",
+        "Wood"
+      ],
+      "recipient_subject": "Flash Gordon",
+      "recipient_answers": [
+        "Alex Raymond",
+        "Raymond"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Queen of Hearts",
+      "donor_answers": [
+        "Alice's Adventures in Wonderland",
+        "Wonderland",
+        "Alice in Wonderland"
+      ],
+      "recipient_subject": "Kathryn Janeway",
+      "recipient_answers": [
+        "Star Trek: Voyager",
+        "Voyager",
+        "Captain's Blood",
+        "Blood"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Shelly Johnson",
+      "donor_answers": [
+        "Twin Peaks",
+        "Peaks"
+      ],
+      "recipient_subject": "Duan Jingzhu",
+      "recipient_answers": [
+        "Mount Liang",
+        "Liang"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Nicolas Chauvin",
+      "donor_answers": [
+        "military personnel",
+        "personnel"
+      ],
+      "recipient_subject": "Rock Lee",
+      "recipient_answers": [
+        "fictional ninja",
+        "ninja"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Bridget \"Bee\" Vreeland",
+      "donor_answers": [
+        "Ann Brashares",
+        "Brashares"
+      ],
+      "recipient_subject": "Carrie Bradshaw",
+      "recipient_answers": [
+        "Candace Bushnell",
+        "Bushnell"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Anakin Skywalker",
+      "donor_answers": [
+        "Star Wars",
+        "Wars",
+        "Star Wars Episode I"
+      ],
+      "recipient_subject": "Charles Widmore",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "L\u00fc Fang",
+      "donor_answers": [
+        "Mount Duiying",
+        "Duiying"
+      ],
+      "recipient_subject": "Ralph Wiggum",
+      "recipient_answers": [
+        "Springfield"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Corentin",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Janice Lincoln",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Boba Fett",
+      "donor_answers": [
+        "bounty hunter",
+        "hunter",
+        "starship pilot",
+        "pilot"
+      ],
+      "recipient_subject": "Iron Man",
+      "recipient_answers": [
+        "businessperson",
+        "superhero"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Charlie Chan",
+      "donor_answers": [
+        "Earl Derr Biggers",
+        "Biggers"
+      ],
+      "recipient_subject": "Mr. Freeze",
+      "recipient_answers": [
+        "Bob Kane",
+        "Kane",
+        "Sheldon Moldoff",
+        "Moldoff"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Dana Scully",
+      "donor_answers": [
+        "The X-Files",
+        "X-Files"
+      ],
+      "recipient_subject": "Pippi Longstocking",
+      "recipient_answers": [
+        "Pippi Goes on Board",
+        "Board",
+        "Pippi in the South Seas",
+        "Seas"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Red Boy",
+      "donor_answers": [
+        "Huoyun Cave",
+        "Cave"
+      ],
+      "recipient_subject": "Stewie Griffin",
+      "recipient_answers": [
+        "Griffin Home",
+        "Home"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Yasmin Monette",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "F\u00e9lix de Vandenesse",
+      "recipient_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Wedge Antilles",
+      "donor_answers": [
+        "military officer",
+        "officer",
+        "rebel"
+      ],
+      "recipient_subject": "Katherine Pulaski",
+      "recipient_answers": [
+        "spaceship's surgeon",
+        "surgeon"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Marquise d'Espard",
+      "donor_answers": [
+        "Honor\u00e9 de Balzac",
+        "Balzac"
+      ],
+      "recipient_subject": "Boba Fett",
+      "recipient_answers": [
+        "George Lucas",
+        "Lucas"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Inspector Clouseau",
+      "donor_answers": [
+        "The Pink Panther 2",
+        "Pink Panther 2",
+        "The Pink Panther",
+        "Pink Panther",
+        "Panther"
+      ],
+      "recipient_subject": "Queen of Hearts",
+      "recipient_answers": [
+        "Alice's Adventures in Wonderland",
+        "Wonderland",
+        "Alice in Wonderland"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Kabuto Yakushi",
+      "donor_answers": [
+        "Hidden Leaf Village",
+        "Village"
+      ],
+      "recipient_subject": "William Riker",
+      "recipient_answers": [
+        "Alaska",
+        "Nepenthe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Anthony Gethryn",
+      "donor_answers": [
+        "detective"
+      ],
+      "recipient_subject": "Solomon Kane",
+      "recipient_answers": [
+        "vampire hunter",
+        "hunter",
+        "adventurer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Tahmuras",
+      "donor_answers": [
+        "Ferdowsi"
+      ],
+      "recipient_subject": "Sarah Connor",
+      "recipient_answers": [
+        "James Cameron",
+        "Cameron",
+        "Gale Anne Hurd",
+        "Hurd"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Marge Simpson",
+      "donor_answers": [
+        "The Simpsons",
+        "Simpsons"
+      ],
+      "recipient_subject": "Ethan Rom",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Cao Zheng",
+      "donor_answers": [
+        "Kaifeng Fu",
+        "Erlong Mountain Camp",
+        "Camp"
+      ],
+      "recipient_subject": "Shan Tinggui",
+      "recipient_answers": [
+        "Lingzhou"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Kathryn Janeway",
+      "donor_answers": [
+        "chief scientific officer",
+        "officer",
+        "spaceship captain",
+        "captain"
+      ],
+      "recipient_subject": "Freddy Krueger",
+      "recipient_answers": [
+        "serial killer",
+        "killer",
+        "groundskeeper"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Andrea",
+      "donor_answers": [
+        "Robert Kirkman",
+        "Kirkman",
+        "Charlie Adlard",
+        "Adlard"
+      ],
+      "recipient_subject": "Mulan",
+      "recipient_answers": [
+        "Robert D. San Souci",
+        "Souci"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Pippi Longstocking",
+      "donor_answers": [
+        "Pippi Goes on Board",
+        "Board",
+        "Pippi in the South Seas",
+        "Seas"
+      ],
+      "recipient_subject": "Inspector Clouseau",
+      "recipient_answers": [
+        "The Pink Panther 2",
+        "Pink Panther 2",
+        "The Pink Panther",
+        "Pink Panther",
+        "Panther"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Kabuto Yakushi",
+      "donor_answers": [
+        "Hidden Leaf Village",
+        "Village"
+      ],
+      "recipient_subject": "Chai Jin",
+      "recipient_answers": [
+        "Cangzhou"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Zatoichi",
+      "donor_answers": [
+        "massage therapist",
+        "therapist"
+      ],
+      "recipient_subject": "Bane",
+      "recipient_answers": [
+        "chemist",
+        "bounty hunter",
+        "hunter"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Cody Martin",
+      "donor_answers": [
+        "Danny Kallis",
+        "Kallis"
+      ],
+      "recipient_subject": "Anthro",
+      "recipient_answers": [
+        "Howard Post",
+        "Post"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Darth Sion",
+      "donor_answers": [
+        "Star Wars: Galaxy of Heroes",
+        "Heroes"
+      ],
+      "recipient_subject": "Michael Scofield",
+      "recipient_answers": [
+        "Prison Break",
+        "Break"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Harley Quinn",
+      "donor_answers": [
+        "Gotham City",
+        "City"
+      ],
+      "recipient_subject": "Shi Yong",
+      "recipient_answers": [
+        "Daming Fu"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Thomas Richards",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "Marquise de Listom\u00e8re",
+      "recipient_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Black Widow",
+      "donor_answers": [
+        "superhero",
+        "school teacher",
+        "teacher"
+      ],
+      "recipient_subject": "Captain Jack Sparrow",
+      "recipient_answers": [
+        "sailor",
+        "castaway"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Chibiusa",
+      "donor_answers": [
+        "Naoko Takeuchi",
+        "Takeuchi"
+      ],
+      "recipient_subject": "Rose Maylie",
+      "recipient_answers": [
+        "Charles Dickens",
+        "Dickens"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Santa Claus",
+      "donor_answers": [
+        "Up on the House Top",
+        "The Ultimate Christmas Present",
+        "Ultimate Christmas Present",
+        "Present"
+      ],
+      "recipient_subject": "Groundskeeper Willie",
+      "recipient_answers": [
+        "The Simpsons",
+        "Simpsons"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Katherine Pulaski",
+      "donor_answers": [
+        "spaceship's surgeon",
+        "surgeon"
+      ],
+      "recipient_subject": "John Lynch",
+      "recipient_answers": [
+        "teacher",
+        "military personnel",
+        "personnel"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Elinor Dashwood",
+      "donor_answers": [
+        "Jane Austen",
+        "Austen"
+      ],
+      "recipient_subject": "Stephen Dedalus",
+      "recipient_answers": [
+        "James Joyce",
+        "Joyce"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Huang Yaoshi",
+      "donor_answers": [
+        "Peach Blossom Island",
+        "Island"
+      ],
+      "recipient_subject": "Albrecht Gessler",
+      "recipient_answers": [
+        "Switzerland"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Marquise de Listom\u00e8re",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Kankuro",
+      "recipient_answers": [
+        "Naruto universe",
+        "universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Hercule Poirot",
+      "donor_answers": [
+        "detective",
+        "private investigator",
+        "investigator"
+      ],
+      "recipient_subject": "John Lynch",
+      "recipient_answers": [
+        "teacher",
+        "military personnel",
+        "personnel"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Chloe Frazer",
+      "donor_answers": [
+        "Amy Hennig",
+        "Hennig"
+      ],
+      "recipient_subject": "Jason Voorhees",
+      "recipient_answers": [
+        "Sean S. Cunningham",
+        "Cunningham"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Sasuke Uchiha",
+      "donor_answers": [
+        "Naruto: Konoha Ninpouchou",
+        "Ninpouchou",
+        "Boruto"
+      ],
+      "recipient_subject": "Ash Ketchum",
+      "recipient_answers": [
+        "Pok\u00e9mon",
+        "Pok\u00e9mon the Series: XY"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Niko Bellic",
+      "donor_answers": [
+        "Liberty City",
+        "City"
+      ],
+      "recipient_subject": "Athos",
+      "recipient_answers": [
+        "rue F\u00e9rou",
+        "F\u00e9rou"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Riverwind",
+      "donor_answers": [
+        "Dragonlance"
+      ],
+      "recipient_subject": "Cecelia",
+      "recipient_answers": [
+        "The Hunger Games universe",
+        "Hunger Games universe",
+        "universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Prince Phobos",
+      "donor_answers": [
+        "student",
+        "ruler"
+      ],
+      "recipient_subject": "Donna Logan",
+      "recipient_answers": [
+        "model"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Bridget \"Bee\" Vreeland",
+      "donor_answers": [
+        "Ann Brashares",
+        "Brashares"
+      ],
+      "recipient_subject": "Claude Frollo",
+      "recipient_answers": [
+        "Victor Hugo",
+        "Hugo"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Freddy Krueger",
+      "donor_answers": [
+        "A Nightmare on Elm Street",
+        "Street"
+      ],
+      "recipient_subject": "Kyle Katarn",
+      "recipient_answers": [
+        "Star Wars: Dark Forces",
+        "Forces"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Chief Wiggum",
+      "donor_answers": [
+        "Springfield"
+      ],
+      "recipient_subject": "Alfie Atkins",
+      "recipient_answers": [
+        "Bertil Atkins' first apartment",
+        "apartment",
+        "Bertil Atkins' second apartment"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Palpatine",
+      "donor_answers": [
+        "monarch",
+        "Sith"
+      ],
+      "recipient_subject": "Black Widow",
+      "recipient_answers": [
+        "superhero",
+        "school teacher",
+        "teacher"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Barbet",
+      "donor_answers": [
+        "Honor\u00e9 de Balzac",
+        "Balzac"
+      ],
+      "recipient_subject": "John Connor",
+      "recipient_answers": [
+        "James Cameron",
+        "Cameron",
+        "Gale Anne Hurd",
+        "Hurd"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Marge Simpson",
+      "donor_answers": [
+        "The Simpsons",
+        "Simpsons"
+      ],
+      "recipient_subject": "Sallah",
+      "recipient_answers": [
+        "Raiders of the Lost Ark",
+        "Indiana Jones comic books",
+        "books"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Yue He",
+      "donor_answers": [
+        "Dengzhou"
+      ],
+      "recipient_subject": "Jake Chambers",
+      "recipient_answers": [
+        "New York City",
+        "City"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Fr\u00e9d\u00e9ric de Nucingen",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Yamato",
+      "recipient_answers": [
+        "Naruto universe",
+        "universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Michael Scofield",
+      "donor_answers": [
+        "engineer",
+        "murderer"
+      ],
+      "recipient_subject": "John Abruzzi",
+      "recipient_answers": [
+        "mobster",
+        "criminal"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Uncle Fester",
+      "donor_answers": [
+        "Charles Addams",
+        "Addams"
+      ],
+      "recipient_subject": "Ava Moore",
+      "recipient_answers": [
+        "Ryan Murphy",
+        "Murphy"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Marge Simpson",
+      "donor_answers": [
+        "The Simpsons",
+        "Simpsons"
+      ],
+      "recipient_subject": "Sasuke Uchiha",
+      "recipient_answers": [
+        "Naruto: Konoha Ninpouchou",
+        "Ninpouchou",
+        "Boruto"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Nestor Burma",
+      "donor_answers": [
+        "Paris",
+        "Stalag"
+      ],
+      "recipient_subject": "Jerry Seinfeld",
+      "recipient_answers": [
+        "New York City",
+        "City"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Ethan Rom",
+      "donor_answers": [
+        "surgeon"
+      ],
+      "recipient_subject": "Red Sonja",
+      "recipient_answers": [
+        "mercenary",
+        "gladiator"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Nick Raider",
+      "donor_answers": [
+        "Claudio Nizzi",
+        "Nizzi"
+      ],
+      "recipient_subject": "Rostam",
+      "recipient_answers": [
+        "Ferdowsi"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Christian Shephard",
+      "donor_answers": [
+        "Lost"
+      ],
+      "recipient_subject": "Freddy Krueger",
+      "recipient_answers": [
+        "A Nightmare on Elm Street",
+        "Street"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Albrecht Gessler",
+      "donor_answers": [
+        "Switzerland"
+      ],
+      "recipient_subject": "Wang Ying",
+      "recipient_answers": [
+        "Qingfeng Mountain Camp",
+        "Camp"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Mara Jade",
+      "donor_answers": [
+        "Jedi",
+        "waiter"
+      ],
+      "recipient_subject": "John Lynch",
+      "recipient_answers": [
+        "teacher",
+        "military personnel",
+        "personnel"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Zack Fair",
+      "donor_answers": [
+        "Kazushige Nojima",
+        "Nojima"
+      ],
+      "recipient_subject": "Adam Strange",
+      "recipient_answers": [
+        "Julius Schwartz",
+        "Schwartz",
+        "Murphy Anderson",
+        "Anderson"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Palpatine",
+      "donor_answers": [
+        "Star Wars Rebels",
+        "Rebels"
+      ],
+      "recipient_subject": "Marge Simpson",
+      "recipient_answers": [
+        "The Simpsons",
+        "Simpsons"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Mu Hong",
+      "donor_answers": [
+        "Mount Liang",
+        "Liang"
+      ],
+      "recipient_subject": "Chief Wiggum",
+      "recipient_answers": [
+        "Springfield"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Nanon",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Russo",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Hercule Poirot",
+      "donor_answers": [
+        "detective",
+        "private investigator",
+        "investigator"
+      ],
+      "recipient_subject": "Nicolas Chauvin",
+      "recipient_answers": [
+        "military personnel",
+        "personnel"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Stephanie Brown",
+      "donor_answers": [
+        "Chuck Dixon",
+        "Dixon",
+        "Tom Lyle",
+        "Lyle"
+      ],
+      "recipient_subject": "Catwoman",
+      "recipient_answers": [
+        "Bob Kane",
+        "Kane",
+        "Bill Finger",
+        "Finger"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Queen of Hearts",
+      "donor_answers": [
+        "Alice's Adventures in Wonderland",
+        "Wonderland",
+        "Alice in Wonderland"
+      ],
+      "recipient_subject": "Pippi Longstocking",
+      "recipient_answers": [
+        "Pippi Goes on Board",
+        "Board",
+        "Pippi in the South Seas",
+        "Seas"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Edmund Pevensie",
+      "donor_answers": [
+        "Narnia",
+        "London in fiction",
+        "fiction"
+      ],
+      "recipient_subject": "William Riker",
+      "recipient_answers": [
+        "Alaska",
+        "Nepenthe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Danielle Rousseau",
+      "donor_answers": [
+        "scientist"
+      ],
+      "recipient_subject": "Captain Jack Sparrow",
+      "recipient_answers": [
+        "sailor",
+        "castaway"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Jakob Maria Mierscheid",
+      "donor_answers": [
+        "Social Democratic Party of Germany",
+        "Germany"
+      ],
+      "recipient_subject": "Indiana Jones",
+      "recipient_answers": [
+        "George Lucas",
+        "Lucas"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "John Lynch",
+      "donor_answers": [
+        "Gen\u00b9\u00b3"
+      ],
+      "recipient_subject": "Mace Windu",
+      "recipient_answers": [
+        "Star Wars: The Clone Wars",
+        "Wars",
+        "Star Wars: Clone Wars"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Sakumo Hatake",
+      "donor_answers": [
+        "Hidden Leaf Village",
+        "Village"
+      ],
+      "recipient_subject": "Mr. Incredible",
+      "recipient_answers": [
+        "Metroville"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Haymitch Abernathy",
+      "donor_answers": [
+        "The Hunger Games universe",
+        "Hunger Games universe",
+        "universe"
+      ],
+      "recipient_subject": "Philippe Bridau",
+      "recipient_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Lando Calrissian",
+      "donor_answers": [
+        "businessperson",
+        "rebel"
+      ],
+      "recipient_subject": "Katherine Pulaski",
+      "recipient_answers": [
+        "spaceship's surgeon",
+        "surgeon"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Revan",
+      "donor_answers": [
+        "Drew Karpyshyn",
+        "Karpyshyn"
+      ],
+      "recipient_subject": "Penny",
+      "recipient_answers": [
+        "Chuck Lorre",
+        "Lorre",
+        "Bill Prady",
+        "Prady"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Luke Skywalker",
+      "donor_answers": [
+        "Star Wars",
+        "Wars",
+        "Star Wars Battlefront",
+        "Battlefront"
+      ],
+      "recipient_subject": "Danielle Rousseau",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Tika Waylan",
+      "donor_answers": [
+        "Dragonlance"
+      ],
+      "recipient_subject": "Yusuf Khan",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Artie Bucco",
+      "donor_answers": [
+        "mobster",
+        "restaurant owner",
+        "owner"
+      ],
+      "recipient_subject": "Jack Knight",
+      "recipient_answers": [
+        "superhero",
+        "vigilante"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Princess Leia",
+      "donor_answers": [
+        "George Lucas",
+        "Lucas"
+      ],
+      "recipient_subject": "Atticus Finch",
+      "recipient_answers": [
+        "Harper Lee"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Christian Shephard",
+      "donor_answers": [
+        "Lost"
+      ],
+      "recipient_subject": "John Doggett",
+      "recipient_answers": [
+        "The X-Files",
+        "X-Files"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Might Guy",
+      "donor_answers": [
+        "Hidden Leaf Village",
+        "Village"
+      ],
+      "recipient_subject": "Zhang Heng",
+      "recipient_answers": [
+        "Jiangzhou"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Fr\u00e9d\u00e9ric de Nucingen",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Georges Batroc",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Zatoichi",
+      "donor_answers": [
+        "massage therapist",
+        "therapist"
+      ],
+      "recipient_subject": "Abraham of Worms",
+      "recipient_answers": [
+        "scientist"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Captain Phoebus",
+      "donor_answers": [
+        "Victor Hugo",
+        "Hugo"
+      ],
+      "recipient_subject": "Trinity",
+      "recipient_answers": [
+        "the Wachowskis",
+        "Wachowskis"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Ijon Tichy",
+      "donor_answers": [
+        "The Futurological Congress",
+        "Futurological Congress",
+        "Congress",
+        "The Star Diaries",
+        "Star Diaries",
+        "Diaries"
+      ],
+      "recipient_subject": "Kathryn Janeway",
+      "recipient_answers": [
+        "Star Trek: Voyager",
+        "Voyager",
+        "Captain's Blood",
+        "Blood"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Lex Luthor",
+      "donor_answers": [
+        "Metropolis"
+      ],
+      "recipient_subject": "Howard Wolowitz",
+      "recipient_answers": [
+        "Pasadena"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Charles Widmore",
+      "donor_answers": [
+        "business magnate",
+        "magnate"
+      ],
+      "recipient_subject": "Ash Ketchum",
+      "recipient_answers": [
+        "Pok\u00e9mon trainer",
+        "trainer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Firmus Piett",
+      "donor_answers": [
+        "George Lucas",
+        "Lucas"
+      ],
+      "recipient_subject": "Pavel Chekov",
+      "recipient_answers": [
+        "Gene Roddenberry",
+        "Roddenberry"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Fox Mulder",
+      "donor_answers": [
+        "The X-Files",
+        "X-Files"
+      ],
+      "recipient_subject": "Ijon Tichy",
+      "recipient_answers": [
+        "The Futurological Congress",
+        "Futurological Congress",
+        "Congress",
+        "The Star Diaries",
+        "Star Diaries",
+        "Diaries"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "May",
+      "donor_answers": [
+        "Petalburg City",
+        "City"
+      ],
+      "recipient_subject": "Narrator",
+      "recipient_answers": [
+        "Combray"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Palpatine",
+      "donor_answers": [
+        "monarch",
+        "Sith"
+      ],
+      "recipient_subject": "Iron Man",
+      "recipient_answers": [
+        "businessperson",
+        "superhero"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Colonel Race",
+      "donor_answers": [
+        "Agatha Christie",
+        "Christie"
+      ],
+      "recipient_subject": "Aragorn",
+      "recipient_answers": [
+        "J. R. R. Tolkien",
+        "Tolkien"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Lisa Simpson",
+      "donor_answers": [
+        "The Simpsons",
+        "Simpsons"
+      ],
+      "recipient_subject": "Ash Ketchum",
+      "recipient_answers": [
+        "Pok\u00e9mon",
+        "Pok\u00e9mon the Series: XY"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Two-Face",
+      "donor_answers": [
+        "gangster",
+        "crime boss",
+        "boss"
+      ],
+      "recipient_subject": "St. Julien Perlmutter",
+      "recipient_answers": [
+        "archaeologist"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Lynette Scavo",
+      "donor_answers": [
+        "Marc Cherry",
+        "Cherry"
+      ],
+      "recipient_subject": "Miss Marple",
+      "recipient_answers": [
+        "Agatha Christie",
+        "Christie"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Ash Ketchum",
+      "donor_answers": [
+        "Pok\u00e9mon",
+        "Pok\u00e9mon the Series: XY"
+      ],
+      "recipient_subject": "Archie Bunker",
+      "recipient_answers": [
+        "All in the Family",
+        "Family"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Minato Namikaze",
+      "donor_answers": [
+        "Hidden Leaf Village",
+        "Village"
+      ],
+      "recipient_subject": "Ralph Wiggum",
+      "recipient_answers": [
+        "Springfield"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Paul Bunyan",
+      "donor_answers": [
+        "lumberjack"
+      ],
+      "recipient_subject": "Palpatine",
+      "recipient_answers": [
+        "monarch",
+        "Sith"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Sallah",
+      "donor_answers": [
+        "Raiders of the Lost Ark",
+        "Indiana Jones comic books",
+        "books"
+      ],
+      "recipient_subject": "Mara Jade",
+      "recipient_answers": [
+        "Star Wars Galaxies",
+        "Galaxies",
+        "Heir to the Empire",
+        "Empire"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Lucy Pevensie",
+      "donor_answers": [
+        "Narnia",
+        "London in fiction",
+        "fiction"
+      ],
+      "recipient_subject": "Red Forman",
+      "recipient_answers": [
+        "Point Place",
+        "Place"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Iron Man",
+      "donor_answers": [
+        "businessperson",
+        "superhero"
+      ],
+      "recipient_subject": "Jango Fett",
+      "recipient_answers": [
+        "bounty hunter",
+        "hunter",
+        "starship pilot",
+        "pilot"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Carmen Lowell",
+      "donor_answers": [
+        "Ann Brashares",
+        "Brashares"
+      ],
+      "recipient_subject": "Ugenia Lavender",
+      "recipient_answers": [
+        "Geri Halliwell",
+        "Halliwell"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Jean-Luc Picard",
+      "donor_answers": [
+        "Star Trek: The Next Generation",
+        "Generation",
+        "Star Trek: Deep Space Nine",
+        "Nine"
+      ],
+      "recipient_subject": "Rose Nadler",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Sheldon Cooper",
+      "donor_answers": [
+        "Pasadena"
+      ],
+      "recipient_subject": "Ling Zhen",
+      "recipient_answers": [
+        "Bianliang",
+        "Mount Liang",
+        "Liang"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Th\u00e9odose de la Peyrade",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Yamato",
+      "recipient_answers": [
+        "Naruto universe",
+        "universe"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Dan Dare",
+      "donor_answers": [
+        "Frank Hampson",
+        "Hampson"
+      ],
+      "recipient_subject": "Jack Knight",
+      "recipient_answers": [
+        "James Robinson",
+        "Robinson",
+        "Tony Harris",
+        "Harris"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Pippi Longstocking",
+      "donor_answers": [
+        "Pippi Goes on Board",
+        "Board",
+        "Pippi in the South Seas",
+        "Seas"
+      ],
+      "recipient_subject": "Palpatine",
+      "recipient_answers": [
+        "Star Wars Rebels",
+        "Rebels"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Guido Brunetti",
+      "donor_answers": [
+        "Venice"
+      ],
+      "recipient_subject": "Zhu Wu",
+      "recipient_answers": [
+        "Dingyuan County",
+        "County",
+        "Shaohua Mountain Fortress",
+        "Fortress"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Adam Strange",
+      "donor_answers": [
+        "Julius Schwartz",
+        "Schwartz",
+        "Murphy Anderson",
+        "Anderson"
+      ],
+      "recipient_subject": "Wedge Antilles",
+      "recipient_answers": [
+        "George Lucas",
+        "Lucas"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Michael Scofield",
+      "donor_answers": [
+        "Prison Break",
+        "Break"
+      ],
+      "recipient_subject": "Pierre Chang",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Zhu Wu",
+      "donor_answers": [
+        "Dingyuan County",
+        "County",
+        "Shaohua Mountain Fortress",
+        "Fortress"
+      ],
+      "recipient_subject": "Jimmy Olsen",
+      "recipient_answers": [
+        "Metropolis"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Kirsten McDuffie",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "Laura Majere",
+      "recipient_answers": [
+        "Dragonlance"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Alfred Pennyworth",
+      "donor_answers": [
+        "actor",
+        "secretary"
+      ],
+      "recipient_subject": "Archie Bunker",
+      "recipient_answers": [
+        "bartender"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Lucius Fox",
+      "donor_answers": [
+        "Len Wein",
+        "Wein"
+      ],
+      "recipient_subject": "Vala Mal Doran",
+      "recipient_answers": [
+        "Robert C. Cooper",
+        "Cooper"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Dana Scully",
+      "donor_answers": [
+        "The X-Files",
+        "X-Files"
+      ],
+      "recipient_subject": "Santa Claus",
+      "recipient_answers": [
+        "Up on the House Top",
+        "The Ultimate Christmas Present",
+        "Ultimate Christmas Present",
+        "Present"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Kankuro",
+      "donor_answers": [
+        "Hidden Sand Village",
+        "Village"
+      ],
+      "recipient_subject": "Gregory House",
+      "recipient_answers": [
+        "Princeton"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Ernesto",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "Mrs. Mulch",
+      "recipient_answers": [
+        "Wallace & Gromit",
+        "Gromit"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Bane",
+      "donor_answers": [
+        "chemist",
+        "bounty hunter",
+        "hunter"
+      ],
+      "recipient_subject": "John Abruzzi",
+      "recipient_answers": [
+        "mobster",
+        "criminal"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Anthro",
+      "donor_answers": [
+        "Howard Post",
+        "Post"
+      ],
+      "recipient_subject": "Lara Croft",
+      "recipient_answers": [
+        "Toby Gard",
+        "Gard"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "John Doggett",
+      "donor_answers": [
+        "The X-Files",
+        "X-Files"
+      ],
+      "recipient_subject": "Eloise Hawking",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Jackie Burkhart",
+      "donor_answers": [
+        "Point Place",
+        "Place"
+      ],
+      "recipient_subject": "Fleur-de-Lys",
+      "recipient_answers": [
+        "Paris"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Madame des Grassins",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Heather Glenn",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Han Solo",
+      "donor_answers": [
+        "military personnel",
+        "personnel",
+        "military officer",
+        "officer"
+      ],
+      "recipient_subject": "Qui-Gon Jinn",
+      "recipient_answers": [
+        "Jedi"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Boba Fett",
+      "donor_answers": [
+        "George Lucas",
+        "Lucas"
+      ],
+      "recipient_subject": "Patrick Bateman",
+      "recipient_answers": [
+        "Bret Easton Ellis",
+        "Ellis"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Archie Bunker",
+      "donor_answers": [
+        "All in the Family",
+        "Family"
+      ],
+      "recipient_subject": "Bastard Operator From Hell",
+      "recipient_answers": [
+        "The Register",
+        "Register",
+        "Datamation"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Fred Flintstone",
+      "donor_answers": [
+        "Bedrock"
+      ],
+      "recipient_subject": "Kisame Hoshigaki",
+      "recipient_answers": [
+        "Hidden Mist Village",
+        "Village"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Danielle Rousseau",
+      "donor_answers": [
+        "scientist"
+      ],
+      "recipient_subject": "Professor Moriarty",
+      "recipient_answers": [
+        "mathematician",
+        "university teacher",
+        "teacher"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Lurch",
+      "donor_answers": [
+        "Charles Addams",
+        "Addams"
+      ],
+      "recipient_subject": "Spirit",
+      "recipient_answers": [
+        "Will Eisner",
+        "Eisner"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Bart Simpson",
+      "donor_answers": [
+        "The Simpsons",
+        "Simpsons",
+        "Simpsons Comics",
+        "Comics"
+      ],
+      "recipient_subject": "Darth Bane",
+      "recipient_answers": [
+        "Star Wars",
+        "Wars"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Jerry Seinfeld",
+      "donor_answers": [
+        "New York City",
+        "City"
+      ],
+      "recipient_subject": "Shan Tinggui",
+      "recipient_answers": [
+        "Lingzhou"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Scarecrow",
+      "donor_answers": [
+        "psychiatrist",
+        "chemist"
+      ],
+      "recipient_subject": "Till Eulenspiegel",
+      "recipient_answers": [
+        "prankster"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Revan",
+      "donor_answers": [
+        "Drew Karpyshyn",
+        "Karpyshyn"
+      ],
+      "recipient_subject": "Bridget \"Bee\" Vreeland",
+      "recipient_answers": [
+        "Ann Brashares",
+        "Brashares"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Tom Friendly",
+      "donor_answers": [
+        "Lost"
+      ],
+      "recipient_subject": "Qui-Gon Jinn",
+      "recipient_answers": [
+        "Star Wars: The Clone Wars",
+        "Wars",
+        "Master & Apprentice",
+        "Apprentice"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Apu Nahasapeemapetilon",
+      "donor_answers": [
+        "Springfield"
+      ],
+      "recipient_subject": "Yugi Mutou",
+      "recipient_answers": [
+        "Domino City",
+        "City"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Stephanie Brown",
+      "donor_answers": [
+        "superhero",
+        "vigilante"
+      ],
+      "recipient_subject": "Boba Fett",
+      "recipient_answers": [
+        "bounty hunter",
+        "hunter",
+        "starship pilot",
+        "pilot"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Lucilla",
+      "donor_answers": [
+        "Frank Herbert",
+        "Herbert"
+      ],
+      "recipient_subject": "Conan the Barbarian",
+      "recipient_answers": [
+        "Robert E. Howard",
+        "Howard"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Samus Aran",
+      "donor_answers": [
+        "Super Smash Bros. Brawl",
+        "Brawl",
+        "Super Smash Bros."
+      ],
+      "recipient_subject": "J.D.",
+      "recipient_answers": [
+        "Scrubs"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Dong Ping",
+      "donor_answers": [
+        "Dongping Fu",
+        "Shangdang Jun"
+      ],
+      "recipient_subject": "Madicken",
+      "recipient_answers": [
+        "Junibacken"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Tarzan",
+      "donor_answers": [
+        "fisher",
+        "traditional leader or chief",
+        "chief"
+      ],
+      "recipient_subject": "Conan the Barbarian",
+      "recipient_answers": [
+        "mercenary",
+        "military leader",
+        "leader"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Luke Skywalker",
+      "donor_answers": [
+        "George Lucas",
+        "Lucas"
+      ],
+      "recipient_subject": "Jaime Montestrela",
+      "recipient_answers": [
+        "Herv\u00e9 Le Tellier",
+        "Tellier"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Samus Aran",
+      "donor_answers": [
+        "Super Smash Bros. Brawl",
+        "Brawl",
+        "Super Smash Bros."
+      ],
+      "recipient_subject": "Bart Simpson",
+      "recipient_answers": [
+        "The Simpsons",
+        "Simpsons",
+        "Simpsons Comics",
+        "Comics"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Bob Morane",
+      "donor_answers": [
+        "quai Voltaire",
+        "Voltaire"
+      ],
+      "recipient_subject": "Wang Ying",
+      "recipient_answers": [
+        "Qingfeng Mountain Camp",
+        "Camp"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Prince Phobos",
+      "donor_answers": [
+        "student",
+        "ruler"
+      ],
+      "recipient_subject": "Christian Shephard",
+      "recipient_answers": [
+        "surgeon"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Flash Thompson",
+      "donor_answers": [
+        "Stan Lee",
+        "Steve Ditko",
+        "Ditko"
+      ],
+      "recipient_subject": "Cassandra Cain",
+      "recipient_answers": [
+        "Kelley Puckett",
+        "Puckett",
+        "Damion Scott",
+        "Scott"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Queen of Hearts",
+      "donor_answers": [
+        "Alice's Adventures in Wonderland",
+        "Wonderland",
+        "Alice in Wonderland"
+      ],
+      "recipient_subject": "Luke Skywalker",
+      "recipient_answers": [
+        "Star Wars",
+        "Wars",
+        "Star Wars Battlefront",
+        "Battlefront"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Alfie Atkins",
+      "donor_answers": [
+        "Bertil Atkins' first apartment",
+        "apartment",
+        "Bertil Atkins' second apartment"
+      ],
+      "recipient_subject": "Lord Emsworth",
+      "recipient_answers": [
+        "Blandings Castle",
+        "Castle"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Tyler Corbyn",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "Joseph Bridau",
+      "recipient_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Professor Hamilton",
+      "donor_answers": [
+        "scientist",
+        "criminal"
+      ],
+      "recipient_subject": "Princess Leia",
+      "recipient_answers": [
+        "Jedi",
+        "politician"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "J. R. Ewing",
+      "donor_answers": [
+        "David Jacobs",
+        "Jacobs"
+      ],
+      "recipient_subject": "Xena",
+      "recipient_answers": [
+        "Rob Tapert",
+        "Tapert",
+        "John Schulian",
+        "Schulian"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Archie Bunker",
+      "donor_answers": [
+        "All in the Family",
+        "Family"
+      ],
+      "recipient_subject": "Pippi Longstocking",
+      "recipient_answers": [
+        "Pippi Goes on Board",
+        "Board",
+        "Pippi in the South Seas",
+        "Seas"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Heinz Doofenshmirtz",
+      "donor_answers": [
+        "Gimmelshtump"
+      ],
+      "recipient_subject": "Violet Parr",
+      "recipient_answers": [
+        "Metroville"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Anakin Skywalker",
+      "donor_answers": [
+        "Jedi"
+      ],
+      "recipient_subject": "Lucius Fox",
+      "recipient_answers": [
+        "inventor",
+        "chief executive officer",
+        "officer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "The Penguin",
+      "donor_answers": [
+        "Bob Kane",
+        "Kane",
+        "Bill Finger",
+        "Finger"
+      ],
+      "recipient_subject": "Kyle Katarn",
+      "recipient_answers": [
+        "George Lucas",
+        "Lucas"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Darth Sion",
+      "donor_answers": [
+        "Star Wars: Galaxy of Heroes",
+        "Heroes"
+      ],
+      "recipient_subject": "Xanatos",
+      "recipient_answers": [
+        "The Captive Temple",
+        "Captive Temple",
+        "Temple",
+        "The Day of Reckoning",
+        "Day of Reckoning",
+        "Reckoning"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Xie Zhen",
+      "donor_answers": [
+        "Mount Liang",
+        "Liang",
+        "Dengzhou"
+      ],
+      "recipient_subject": "Ou Peng",
+      "recipient_answers": [
+        "Huangmen Mountain Camp",
+        "Camp"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Haymitch Abernathy",
+      "donor_answers": [
+        "The Hunger Games universe",
+        "Hunger Games universe",
+        "universe"
+      ],
+      "recipient_subject": "Huma Dragonbane",
+      "recipient_answers": [
+        "Dragonlance"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Paul Bunyan",
+      "donor_answers": [
+        "lumberjack"
+      ],
+      "recipient_subject": "Prince Phobos",
+      "recipient_answers": [
+        "student",
+        "ruler"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Carson Beckett",
+      "donor_answers": [
+        "Robert C. Cooper",
+        "Cooper"
+      ],
+      "recipient_subject": "Jack Harkness",
+      "recipient_answers": [
+        "Russell T Davies",
+        "Davies"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Toph Beifong",
+      "donor_answers": [
+        "Avatar: The Last Airbender",
+        "Airbender",
+        "The Legend of Korra",
+        "Legend of Korra",
+        "Korra"
+      ],
+      "recipient_subject": "Ethan Rom",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Shi En",
+      "donor_answers": [
+        "Erlong Mountain Camp",
+        "Camp"
+      ],
+      "recipient_subject": "Kuzco",
+      "recipient_answers": [
+        "Peru"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Schneider",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "Diane de Maufrigneuse",
+      "recipient_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Mace Windu",
+      "donor_answers": [
+        "Jedi"
+      ],
+      "recipient_subject": "Aragorn",
+      "recipient_answers": [
+        "military leader",
+        "leader",
+        "knight-errant"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Penny",
+      "donor_answers": [
+        "Chuck Lorre",
+        "Lorre",
+        "Bill Prady",
+        "Prady"
+      ],
+      "recipient_subject": "C. Auguste Dupin",
+      "recipient_answers": [
+        "Edgar Allan Poe"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Jack Bauer",
+      "donor_answers": [
+        "24"
+      ],
+      "recipient_subject": "Darth Sion",
+      "recipient_answers": [
+        "Star Wars: Galaxy of Heroes",
+        "Heroes"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Pei Xuan",
+      "donor_answers": [
+        "Yinmachuan Mountain Camp",
+        "Camp"
+      ],
+      "recipient_subject": "Karlsson-on-the-Roof",
+      "recipient_answers": [
+        "Stockholm"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Chester Phillips",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "Daniel d\u2019 Arthez",
+      "recipient_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Abraham of Worms",
+      "donor_answers": [
+        "scientist"
+      ],
+      "recipient_subject": "Iron Man",
+      "recipient_answers": [
+        "businessperson",
+        "superhero"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Jango Fett",
+      "donor_answers": [
+        "George Lucas",
+        "Lucas"
+      ],
+      "recipient_subject": "Zack Fair",
+      "recipient_answers": [
+        "Kazushige Nojima",
+        "Nojima"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Martin Keamy",
+      "donor_answers": [
+        "Lost"
+      ],
+      "recipient_subject": "Pippi Longstocking",
+      "recipient_answers": [
+        "Pippi Goes on Board",
+        "Board",
+        "Pippi in the South Seas",
+        "Seas"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Eddie Dean",
+      "donor_answers": [
+        "Brooklyn"
+      ],
+      "recipient_subject": "Sun Xin",
+      "recipient_answers": [
+        "Shilipai"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Lady Dudley",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Richard Madison",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Speedy",
+      "donor_answers": [
+        "superhero",
+        "archer"
+      ],
+      "recipient_subject": "Ethan Rom",
+      "recipient_answers": [
+        "surgeon"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Martin Keamy",
+      "donor_answers": [
+        "Lost"
+      ],
+      "recipient_subject": "Inspector Clouseau",
+      "recipient_answers": [
+        "The Pink Panther 2",
+        "Pink Panther 2",
+        "The Pink Panther",
+        "Pink Panther",
+        "Panther"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Lucy Pevensie",
+      "donor_answers": [
+        "Narnia",
+        "London in fiction",
+        "fiction"
+      ],
+      "recipient_subject": "Walden Schmidt",
+      "recipient_answers": [
+        "Malibu"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Popeye",
+      "donor_answers": [
+        "sailor"
+      ],
+      "recipient_subject": "Michael Scofield",
+      "recipient_answers": [
+        "engineer",
+        "murderer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Erica Hahn",
+      "donor_answers": [
+        "Shonda Rhimes",
+        "Rhimes"
+      ],
+      "recipient_subject": "Emilio Barzini",
+      "recipient_answers": [
+        "Mario Puzo",
+        "Puzo"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Fox Mulder",
+      "donor_answers": [
+        "The X-Files",
+        "X-Files"
+      ],
+      "recipient_subject": "Gordon Freeman",
+      "recipient_answers": [
+        "Half-Life 2: Episode One",
+        "Half-Life 2"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Liu Tang",
+      "donor_answers": [
+        "Mount Liang",
+        "Liang"
+      ],
+      "recipient_subject": "Father Grigori",
+      "recipient_answers": [
+        "Ravenholm"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Sheldon Beiste",
+      "donor_answers": [
+        "American football coach",
+        "coach"
+      ],
+      "recipient_subject": "Guy Gardner",
+      "recipient_answers": [
+        "superhero",
+        "military officer",
+        "officer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Ultimate Iron Man",
+      "donor_answers": [
+        "Brian Michael Bendis",
+        "Bendis",
+        "Mike Allred",
+        "Allred"
+      ],
+      "recipient_subject": "Beast Boy",
+      "recipient_answers": [
+        "Arnold Drake",
+        "Drake",
+        "Bob Brown",
+        "Brown"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Mara Jade",
+      "donor_answers": [
+        "Star Wars Galaxies",
+        "Galaxies",
+        "Heir to the Empire",
+        "Empire"
+      ],
+      "recipient_subject": "J.D.",
+      "recipient_answers": [
+        "Scrubs"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Heinz Doofenshmirtz",
+      "donor_answers": [
+        "Gimmelshtump"
+      ],
+      "recipient_subject": "Ruan Xiaoqi",
+      "recipient_answers": [
+        "Mount Liang",
+        "Liang",
+        "Shijie Village",
+        "Village"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Danielle Rousseau",
+      "donor_answers": [
+        "scientist"
+      ],
+      "recipient_subject": "Martin Keamy",
+      "recipient_answers": [
+        "mercenary"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Dan Dare",
+      "donor_answers": [
+        "Frank Hampson",
+        "Hampson"
+      ],
+      "recipient_subject": "Rock Lee",
+      "recipient_answers": [
+        "Masashi Kishimoto",
+        "Kishimoto"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Freddy Krueger",
+      "donor_answers": [
+        "A Nightmare on Elm Street",
+        "Street"
+      ],
+      "recipient_subject": "Rose Nadler",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Harry Hole",
+      "donor_answers": [
+        "Sofies gate",
+        "gate"
+      ],
+      "recipient_subject": "Samantha Hyde",
+      "recipient_answers": [
+        "Las Vegas",
+        "Vegas",
+        "Point Place",
+        "Place"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Rock Lee",
+      "donor_answers": [
+        "fictional ninja",
+        "ninja"
+      ],
+      "recipient_subject": "Miles Morales",
+      "recipient_answers": [
+        "student"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Vala Mal Doran",
+      "donor_answers": [
+        "Robert C. Cooper",
+        "Cooper"
+      ],
+      "recipient_subject": "Susannah Dean",
+      "recipient_answers": [
+        "Stephen King",
+        "King"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Edmund Pevensie",
+      "donor_answers": [
+        "Narnia",
+        "London in fiction",
+        "fiction"
+      ],
+      "recipient_subject": "Harry Hole",
+      "recipient_answers": [
+        "Sofies gate",
+        "gate"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Princess Leia",
+      "donor_answers": [
+        "Jedi",
+        "politician"
+      ],
+      "recipient_subject": "Tarzan",
+      "recipient_answers": [
+        "fisher",
+        "traditional leader or chief",
+        "chief"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Han Solo",
+      "donor_answers": [
+        "George Lucas",
+        "Lucas"
+      ],
+      "recipient_subject": "Carmen Lowell",
+      "recipient_answers": [
+        "Ann Brashares",
+        "Brashares"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Luke Skywalker",
+      "donor_answers": [
+        "Star Wars",
+        "Wars",
+        "Star Wars Battlefront",
+        "Battlefront"
+      ],
+      "recipient_subject": "Homer Simpson",
+      "recipient_answers": [
+        "The Simpsons",
+        "Simpsons"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Krillin",
+      "donor_answers": [
+        "Kame House",
+        "House"
+      ],
+      "recipient_subject": "Ebling Mis",
+      "recipient_answers": [
+        "Terminus"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Charles Widmore",
+      "donor_answers": [
+        "business magnate",
+        "magnate"
+      ],
+      "recipient_subject": "Makimachi Misao",
+      "recipient_answers": [
+        "kunoichi",
+        "martial artist",
+        "artist"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Barbara Gordon",
+      "donor_answers": [
+        "Gardner Fox"
+      ],
+      "recipient_subject": "Geordi La Forge",
+      "recipient_answers": [
+        "Gene Roddenberry",
+        "Roddenberry"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "John Hammond",
+      "donor_answers": [
+        "The Lost World: Jurassic Park",
+        "Lost World: Jurassic Park",
+        "Park"
+      ],
+      "recipient_subject": "Darth Bane",
+      "recipient_answers": [
+        "Star Wars",
+        "Wars"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Chief Wiggum",
+      "donor_answers": [
+        "Springfield"
+      ],
+      "recipient_subject": "Cassidy Casablancas",
+      "recipient_answers": [
+        "Neptune"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Steel Brightblade",
+      "donor_answers": [
+        "Dragonlance"
+      ],
+      "recipient_subject": "Cale",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Charles Widmore",
+      "donor_answers": [
+        "business magnate",
+        "magnate"
+      ],
+      "recipient_subject": "Jason Voorhees",
+      "recipient_answers": [
+        "hermit",
+        "mass murderer",
+        "murderer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Sandman",
+      "donor_answers": [
+        "Allen Bert Christman",
+        "Christman",
+        "Gardner Fox"
+      ],
+      "recipient_subject": "John Lynch",
+      "recipient_answers": [
+        "Jim Lee",
+        "Brandon Choi",
+        "Choi"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Dilber Ko\u00e7arslanl\u0131",
+      "donor_answers": [
+        "Adana",
+        "Ni\u015fanta\u015f\u0131"
+      ],
+      "recipient_subject": "Oliveira da Figueira",
+      "recipient_answers": [
+        "Wadesdah"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Linsha Majere",
+      "donor_answers": [
+        "Dragonlance"
+      ],
+      "recipient_subject": "Helen Cho",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Tarzan",
+      "donor_answers": [
+        "fisher",
+        "traditional leader or chief",
+        "chief"
+      ],
+      "recipient_subject": "Count Dooku",
+      "recipient_answers": [
+        "Jedi",
+        "Sith"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Betty Boop",
+      "donor_answers": [
+        "Grim Natwick",
+        "Natwick",
+        "Ted Sears",
+        "Sears"
+      ],
+      "recipient_subject": "Acetylene Lamp",
+      "recipient_answers": [
+        "Osamu Tezuka",
+        "Tezuka"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Revan",
+      "donor_answers": [
+        "Star Wars: The Old Republic",
+        "Republic"
+      ],
+      "recipient_subject": "Marge Simpson",
+      "recipient_answers": [
+        "The Simpsons",
+        "Simpsons"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Hua Rong",
+      "donor_answers": [
+        "Mount Liang",
+        "Liang"
+      ],
+      "recipient_subject": "Jackie Burkhart",
+      "recipient_answers": [
+        "Point Place",
+        "Place"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Kyle Katarn",
+      "donor_answers": [
+        "George Lucas",
+        "Lucas"
+      ],
+      "recipient_subject": "Bella Swan",
+      "recipient_answers": [
+        "Stephenie Meyer",
+        "Meyer"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Eloise Hawking",
+      "donor_answers": [
+        "Lost"
+      ],
+      "recipient_subject": "Naruto Uzumaki",
+      "recipient_answers": [
+        "Naruto: Konoha Ninpouchou",
+        "Ninpouchou",
+        "Naruto: Shipp\u016bden",
+        "Shipp\u016bden"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Ryoga Hibiki",
+      "donor_answers": [
+        "Tendo Dojo",
+        "Dojo"
+      ],
+      "recipient_subject": "Kankuro",
+      "recipient_answers": [
+        "Hidden Sand Village",
+        "Village"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Tarzan",
+      "donor_answers": [
+        "fisher",
+        "traditional leader or chief",
+        "chief"
+      ],
+      "recipient_subject": "Michael Scofield",
+      "recipient_answers": [
+        "engineer",
+        "murderer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Elinor Dashwood",
+      "donor_answers": [
+        "Jane Austen",
+        "Austen"
+      ],
+      "recipient_subject": "Mr. Natural",
+      "recipient_answers": [
+        "Robert Crumb",
+        "Crumb"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Esmeralda",
+      "donor_answers": [
+        "Paris"
+      ],
+      "recipient_subject": "Max Guevara",
+      "recipient_answers": [
+        "Seattle"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Alfred Pennyworth",
+      "donor_answers": [
+        "actor",
+        "secretary"
+      ],
+      "recipient_subject": "Han Solo",
+      "recipient_answers": [
+        "military personnel",
+        "personnel",
+        "military officer",
+        "officer"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Indiana Jones",
+      "donor_answers": [
+        "George Lucas",
+        "Lucas"
+      ],
+      "recipient_subject": "Dr. Priestley",
+      "recipient_answers": [
+        "Cecil Street",
+        "Street"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Fox Mulder",
+      "donor_answers": [
+        "The X-Files",
+        "X-Files"
+      ],
+      "recipient_subject": "John Hammond",
+      "recipient_answers": [
+        "The Lost World: Jurassic Park",
+        "Lost World: Jurassic Park",
+        "Park"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Jimmy Olsen",
+      "donor_answers": [
+        "Metropolis"
+      ],
+      "recipient_subject": "Sasori",
+      "recipient_answers": [
+        "Hidden Sand Village",
+        "Village"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Juge Camusot",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Foggy Nelson",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Jack Knight",
+      "donor_answers": [
+        "superhero",
+        "vigilante"
+      ],
+      "recipient_subject": "Luke Skywalker",
+      "recipient_answers": [
+        "Jedi",
+        "mechanic"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Dan Dare",
+      "donor_answers": [
+        "Frank Hampson",
+        "Hampson"
+      ],
+      "recipient_subject": "John Connor",
+      "recipient_answers": [
+        "James Cameron",
+        "Cameron",
+        "Gale Anne Hurd",
+        "Hurd"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Marge Simpson",
+      "donor_answers": [
+        "The Simpsons",
+        "Simpsons"
+      ],
+      "recipient_subject": "Inspector Clouseau",
+      "recipient_answers": [
+        "The Pink Panther 2",
+        "Pink Panther 2",
+        "The Pink Panther",
+        "Pink Panther",
+        "Panther"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Liu Tang",
+      "donor_answers": [
+        "Mount Liang",
+        "Liang"
+      ],
+      "recipient_subject": "Ch\u014dji Akimichi",
+      "recipient_answers": [
+        "Hidden Leaf Village",
+        "Village"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Marquis d'Ajuda-Pinto",
+      "donor_answers": [
+        "The Human Comedy",
+        "Human Comedy",
+        "Comedy"
+      ],
+      "recipient_subject": "Maggie Grace",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Alfred Pennyworth",
+      "donor_answers": [
+        "Bob Kane",
+        "Kane",
+        "Bill Finger",
+        "Finger"
+      ],
+      "recipient_subject": "Frau Farbissina",
+      "recipient_answers": [
+        "Mike Myers",
+        "Myers"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Sherlock Holmes",
+      "donor_answers": [
+        "The Hound of the Baskervilles",
+        "Hound of the Baskervilles",
+        "Baskervilles",
+        "Ars\u00e8ne Lupin, Gentleman Burglar",
+        "Burglar"
+      ],
+      "recipient_subject": "Freddy Krueger",
+      "recipient_answers": [
+        "A Nightmare on Elm Street",
+        "Street"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Jake Chambers",
+      "donor_answers": [
+        "New York City",
+        "City"
+      ],
+      "recipient_subject": "Reimu Hakurei",
+      "recipient_answers": [
+        "Hakurei Shrine",
+        "Shrine"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Grant Ward",
+      "donor_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ],
+      "recipient_subject": "Kitiara uth Matar",
+      "recipient_answers": [
+        "Dragonlance"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Jack Knight",
+      "donor_answers": [
+        "superhero",
+        "vigilante"
+      ],
+      "recipient_subject": "Popeye",
+      "recipient_answers": [
+        "sailor"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Jakob Maria Mierscheid",
+      "donor_answers": [
+        "Social Democratic Party of Germany",
+        "Germany"
+      ],
+      "recipient_subject": "Gaara",
+      "recipient_answers": [
+        "Masashi Kishimoto",
+        "Kishimoto"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Freddy Krueger",
+      "donor_answers": [
+        "A Nightmare on Elm Street",
+        "Street"
+      ],
+      "recipient_subject": "Count Dooku",
+      "recipient_answers": [
+        "Star Wars: The Clone Wars",
+        "Wars",
+        "Star Wars: Clone Wars"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Eddie Dean",
+      "donor_answers": [
+        "Brooklyn"
+      ],
+      "recipient_subject": "Mayor Quimby",
+      "recipient_answers": [
+        "Springfield"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Mother Goose",
+      "donor_answers": [
+        "writer",
+        "poet"
+      ],
+      "recipient_subject": "Anthony Gethryn",
+      "recipient_answers": [
+        "detective"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Popeye",
+      "donor_answers": [
+        "E. C. Segar",
+        "Segar"
+      ],
+      "recipient_subject": "Robin Wood",
+      "recipient_answers": [
+        "Joss Whedon",
+        "Whedon"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Archie Bunker",
+      "donor_answers": [
+        "All in the Family",
+        "Family"
+      ],
+      "recipient_subject": "Christian Shephard",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Xiao Rang",
+      "donor_answers": [
+        "Mount Liang",
+        "Liang"
+      ],
+      "recipient_subject": "Shi Yong",
+      "recipient_answers": [
+        "Daming Fu"
+      ]
+    },
+    {
+      "relation": "fiction_universe",
+      "template": "The fictional character {subject} belongs to the fictional universe of",
+      "donor_subject": "Riverwind",
+      "donor_answers": [
+        "Dragonlance"
+      ],
+      "recipient_subject": "Pearson",
+      "recipient_answers": [
+        "Marvel Cinematic Universe",
+        "Universe"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Captain Flint",
+      "donor_answers": [
+        "sailor",
+        "poet"
+      ],
+      "recipient_subject": "Anthony Gethryn",
+      "recipient_answers": [
+        "detective"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Firmus Piett",
+      "donor_answers": [
+        "George Lucas",
+        "Lucas"
+      ],
+      "recipient_subject": "John Lynch",
+      "recipient_answers": [
+        "Jim Lee",
+        "Brandon Choi",
+        "Choi"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Danielle Rousseau",
+      "donor_answers": [
+        "Lost"
+      ],
+      "recipient_subject": "Ash Ketchum",
+      "recipient_answers": [
+        "Pok\u00e9mon",
+        "Pok\u00e9mon the Series: XY"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Sandman",
+      "donor_answers": [
+        "scientist",
+        "businessperson"
+      ],
+      "recipient_subject": "Prince Phobos",
+      "recipient_answers": [
+        "student",
+        "ruler"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Mara Jade",
+      "donor_answers": [
+        "Timothy Zahn",
+        "Zahn"
+      ],
+      "recipient_subject": "Rachel Green",
+      "recipient_answers": [
+        "David Crane",
+        "Crane"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Jack Bauer",
+      "donor_answers": [
+        "24"
+      ],
+      "recipient_subject": "Charles Widmore",
+      "recipient_answers": [
+        "Lost"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Karlsson-on-the-Roof",
+      "donor_answers": [
+        "Stockholm"
+      ],
+      "recipient_subject": "Ou Peng",
+      "recipient_answers": [
+        "Huangmen Mountain Camp",
+        "Camp"
+      ]
+    },
+    {
+      "relation": "fiction_occupation",
+      "template": "In the stories, the fictional character {subject} works as a",
+      "donor_subject": "Rock Lee",
+      "donor_answers": [
+        "fictional ninja",
+        "ninja"
+      ],
+      "recipient_subject": "Danielle Rousseau",
+      "recipient_answers": [
+        "scientist"
+      ]
+    },
+    {
+      "relation": "fiction_creator",
+      "template": "The fictional character {subject} was created by",
+      "donor_subject": "Captain Marvel",
+      "donor_answers": [
+        "C. C. Beck",
+        "Beck",
+        "Bill Parker",
+        "Parker"
+      ],
+      "recipient_subject": "Guy Gardner",
+      "recipient_answers": [
+        "Gil Kane",
+        "Kane",
+        "John Broome",
+        "Broome"
+      ]
+    },
+    {
+      "relation": "fiction_work",
+      "template": "The fictional character {subject} appears in",
+      "donor_subject": "Ash Ketchum",
+      "donor_answers": [
+        "Pok\u00e9mon",
+        "Pok\u00e9mon the Series: XY"
+      ],
+      "recipient_subject": "Obi-Wan Kenobi",
+      "recipient_answers": [
+        "Star Wars Rebels",
+        "Rebels",
+        "Star Wars: The Clone Wars",
+        "Wars"
+      ]
+    },
+    {
+      "relation": "fiction_residence",
+      "template": "In fiction, the character {subject} lives in",
+      "donor_subject": "Samantha Hyde",
+      "donor_answers": [
+        "Las Vegas",
+        "Vegas",
+        "Point Place",
+        "Place"
+      ],
+      "recipient_subject": "Narrator",
+      "recipient_answers": [
+        "Combray"
+      ]
+    }
+  ]
+}

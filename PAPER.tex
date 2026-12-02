@@ -1,0 +1,309 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{microtype}
+\setlength{\emergencystretch}{3em}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!50!black,
+  citecolor=blue!50!black,
+  urlcolor=blue!50!black
+}
+
+\title{Master Signifiers in Latent Space:\\Cross-Model Procrustes Alignment as a Shared Symbolic Field}
+\author{Marc Heimann}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+In \emph{Plato's Key}, Hazy Research demonstrated that independently trained base language models can interchange internal hidden-state representations via a rigid rotation and uniform scale, interpreting this as evidence for the \emph{Platonic Representation Hypothesis}, that is, convergence toward a shared model of empirical reality. Adopting a computational hermeneutic rather than a predictive or benchmark framing, I do not seek to optimize task performance; instead, I adopt their method to describe the latent semantic field and critique the Platonic description of it. I propose a competing structuralist interpretation: language models converge not on transcendent Platonic Forms, but on a shared linguistic and Symbolic field (\emph{le Symbolique}), organized by differential signifier relations and primary symbolic oppositions (\emph{points de capiton}), regardless of empirical truth value. Probing 15 cross-family directed model pairs across 8 open-weight origins (seven base models plus post-trained synthetic-data Phi-4, 7B to 14.7B parameters), I compare empirical CounterFact recall against 400 symbolic master signifiers and pairs of difference (\emph{the father}, \emph{the devil}, \emph{heaven/hell}), using a separate mythology-and-fiction corpus for reverse calibration. Rotations calibrated exclusively on mundane empirical facts transfer symbolic master signifiers with high strict accuracy, reaching 94.0\% (95.0\% of the within-model ceiling) on \texttt{Gemma-2-9B $\to$ Llama-3.1-8B} and 60.0\% on \texttt{Phi-4 $\to$ Llama-3.1-8B}, against 1.0\%--5.0\% controls. Reverse calibration on 59--157 mythology and fiction facts transfers iconic master signifiers (9.0\%--38.0\% overall), outperforming empirical calibration on weak or asymmetric pairs, while zero-shot master signifiers exceed empirical retention in 7 of 15 pairs overall (5 of 13 above floor).
+\end{abstract}
+
+\noindent\emph{Keywords:} Computational hermeneutics; Master signifiers; Procrustes alignment; Large language models; Structuralism; Simondon
+
+\section{Introduction}
+
+Since Huh et al.\ (2024) introduced the \emph{Platonic Representation Hypothesis} (PRH), representational convergence across neural networks has frequently been framed as convergence toward a shared model of reality. One recent publication, \emph{Plato's Key} (Cheng, Liu, Yau, \& R\'e, 2026), sharpened this claim from geometric similarity to functional interchangeability: a single rigid rotation and global scaling factor, fit on fewer than 5,000 shared facts, lets one frozen language model use another model's internal representation of a subject to flip factual recall (for instance, transplanting a rotated representation of \emph{``France''} into \emph{``Germany''} causes the recipient model to complete the capital as \emph{``Paris''} instead of \emph{``Berlin''}).
+
+Philosophically, however, invoking Plato here inverts the allegory of the Cave: base language models, trained via next-token prediction over overlapping crawls of human text, do not have unmediated access to transcendent Forms (\emph{eid\=e}), because they are modeling a generalization of the consensus geometry of human discourse. That means, in a classic Platonic perspective, what aligns here are the shadows. Now, the implicit assumption here is of course not a raw Platonism, but an import of a reference-referent conceptual framing of language. The Platonic idea then is reduced to a statistical approximation, where statistical repetition of patterns aligns with a referent. The disconnect emerges from a conceptual framing that is often inherited from a logic-based understanding of language in computer science. Because computer science is built upon a logocentric approach to language, it tends to assume that even architecturally structuralist systems like transformers (Heimann \& H\"ubener, 2025; Heimann, 2026) must adhere to the priority of an extralinguistic form or fixed referent over the signifier (Saussure, 1916/1983; Derrida, 1967/1976). This assumption manifests directly in the Platonic thesis here.
+
+While Cheng et al.'s (2026) ingenious method reproduces cleanly, aligning the question to a different understanding of the language object produces a very different picture. If the shared geometry truly reflects a primarily reference-structured language, real-world facts should anchor the space, while non-empirical symbolic dualities should align comparatively poorly or noisily. Conversely, if the shared geometry reflects a shared linguistic and Symbolic field (Saussure, 1916/1983; Lacan, 1957/2006), then culturally entrenched archetypal structures should not only share the same orthogonal structure, they should leave an equally strong or stronger structural imprint, since these are organizing structures (master signifiers) rather than contingent facts.
+
+What this study finds is the latter. Central master signifiers like \emph{the father} or \emph{the devil} surpass real-world facts in raw cross-model transfer across most model pairs, and exceed in-distribution empirical facts in normalized retention in 7 of 15 pairs overall (5 of the 13 pairs where empirical retention is not near floor), demonstrating transferability well beyond their original frame. Moreover, consistent with Cheng et al.\ (2026), these structures do not appear uniformly across the network, but emerge in specific intermediate layer pairs selected via CounterFact validation sweeps before upper-layer decoding. Empirically, this gives weight to the Lacanian concept of the Master Signifier as a structural principle of organization that is independent of individual speakers (such as these models), operating instead as a cultural attractor of patterns prior to the functioning of the speaking subject, or rather, language speaking the subject, as Heidegger (1959/1971) framed it (\emph{``Die Sprache spricht''}, and most notably \emph{``Der Mensch spricht nur, indem er der Sprache entspricht''}, which applies to the LLM as well). Notably, this does not invalidate the existing research on the Platonic hypothesis, but shifts the perspective to one that does not rely on a metaphysical assumption of a referent-reference system in language.
+
+\section{Method: Computational Hermeneutics and Corpus}
+
+To examine whether cross-model alignment reflects shared empirical reality or a shared symbolic grammar, I adopt a computational hermeneutic approach rather than a predictive benchmark: I am not building a forecasting system or optimizing downstream accuracy, but using the functional key-swapping protocol of \emph{Plato's Key} (Cheng et al., 2026) as an interpretive probe to describe the latent field and critique its Platonic reading. The method treats a language model's internal activation vector at the final token of a subject (e.g., \emph{Sherlock Holmes} or \emph{the father}) as a geometric coordinate encoding that signifier's relational position. Using a small set of paired prompts, I compute a rigid rotation and uniform scaling, known as an orthogonal Procrustes transformation (implemented via thin SVD when hidden dimensions differ, yielding a semi-orthogonal map that preserves distances and angles on the aligned subspace), mapping the internal coordinate system of a ``donor'' model onto that of a ``recipient'' model. If transplanting a rotated vector from Model A into Model B causes Model B to complete a relational prompt using Model A's subject attributes, the two models share an interchangeable relational structure. This notably aligns already with a Lacanian description of signifiers, since it is not the token, the word as seen in the secondary process of sensible language, that is at issue here, but rather the relational object of the primary process (Heimann, 2026).
+
+\subsection{Alignment Map and Experimental Controls}
+Formally, given $N$ shared training concepts with donor states $Z_A$ and recipient states $Z_B$, extracted at the final token of each subject in intermediate layers $(\ell_A, \ell_B)$, I center both sets around their means $(\mu_A, \mu_B)$ and solve the closed-form thin-SVD orthogonal Procrustes problem:
+\begin{equation}
+\tilde{Z}_B \tilde{Z}_A^\top = U \Sigma V^\top, \qquad R = U V^\top, \qquad s = \frac{\|\tilde{Z}_B\|_F}{\|\tilde{Z}_A\|_F}, \qquad \hat{z}_B = \mu_B + s R (z_A - \mu_A).
+\end{equation}
+(When donor width exceeds recipient width, $d_A > d_B$, $R \in \mathbb{R}^{d_B \times d_A}$ orthogonally projects out the unaligned $(d_A - d_B)$-dimensional nullspace while preserving distances and angles on the aligned $d_B$-dimensional subspace.) For each model pair, $(\ell_A, \ell_B)$ is chosen by sweeping 0-indexed candidate block indices from $\mathrm{round}(0.16 \cdot L)$ to $\mathrm{round}(0.45 \cdot L)$ (plus 25\%, 30\%, and 35\% depth anchors) on a held-out validation split (12.5\% of mutually known subjects) of CounterFact (Meng et al., 2022) and selecting the pair maximizing CounterFact transfer, with zero non-empirical items used in layer selection. (Reporting completed blocks as $(\ell+1)/L$ maps the upper 45\% index in a 48-layer model, $\ell=22$, to $23/48 = 47.9\%$.) At test time, I overwrite the recipient model's internal state at the final token of the recipient subject with the rotated donor vector $\hat{z}_B$, and let the recipient model generate its completion. For every test item, I compare six conditions:
+\begin{itemize}
+  \item \emph{Self-Swap (within-model ceiling):} Replacing the recipient's state with its \emph{own} internal vector for the donor subject, which measures how cleanly the prompt can be steered within a single model.
+  \item \emph{Empirical Fit (\texttt{real\_fit}):} Rotation calibrated \emph{exclusively} on shared real-world facts from CounterFact (901--1,483 items, with zero non-empirical items).
+  \item \emph{Symbolic Fit (\texttt{sym\_fit}):} Rotation calibrated \emph{exclusively} on shared Mythology and Fiction facts (59--157 items, with zero real-world CounterFact items).
+  \item \emph{Three Negative Controls:} (i) a rotation fit on randomly mismatched CounterFact pairs, (ii) a purely random orthogonal rotation of the same scale, and (iii) a rotation fit on randomly mismatched Mythology and Fiction pairs, directly verifying that Symbolic Fit depends on genuine conceptual correspondence.
+\end{itemize}
+
+\subsection{Methodological Safeguards}
+To ensure that the behavioral evidence reflects genuine semantic substitution rather than surface artifacts, I enforce three safeguards across all 15 model pairs:
+\begin{enumerate}
+  \item \emph{Strict role-substitution scoring:} Simple keyword matching can falsely credit negated or muddled completions (for example, answering \emph{``the direct opposite of heaven''} when \emph{heaven} is expected, or blending both answers as \emph{``CIA and the FBI''}). I therefore evaluate every completion with a strict role-substitution scorer that rejects negations, reversals, and recipient-contaminated outputs, while archiving all 100 trials and all six completions per suite for inspection.
+  \item \emph{Retention normalization (\texttt{Transferred / Self-Swap}):} Because master signifiers have much higher within-model \texttt{Self-Swap} ceilings (78\%--99\%) than empirical facts (32\%--58\%), every table reports both raw strict accuracy and normalized retention (cross-model accuracy divided by the within-model ceiling).
+  \item \emph{Active-subspace geometric comparison:} Rather than relying on full-matrix overlap metrics that are trivially inflated by differing model widths, I measure the geometric agreement between the Empirical Fit and Symbolic Fit rotations directly on the active conceptual subspace (the top 64 and top 256 principal directions of the donor states), and compare this against random rotations.
+\end{enumerate}
+
+\subsection{Symbolic Probes and Calibration Corpus}
+To probe non-empirical domains systematically, the repository compiles 1,800 same-relation swap pairs across four domains: 400 structured symbolic master signifier pairs (spanning 64 unique donor subjects across three relations: 134 \texttt{archetype\_\allowbreak opposite}, 134 \texttt{archetype\_\allowbreak realm}, and 132 \texttt{archetype\_\allowbreak symbol}, including \emph{the father}, \emph{the devil}, \emph{the shadow}, \emph{the reaper}, \emph{light/darkness}, \emph{heaven/hell}, and \emph{order/chaos}), 500 Wikidata-mined mythology pairs, 500 canonical fiction pairs, and 400 conspiracy and urban-legend pairs. In the main tables below, I evaluate on CounterFact and Symbolic Master Signifiers: for each pair, items are screened so that both models recall the donor fact unpatched and the recipient does not already emit the donor answer on the recipient prompt, and capped at the first $N=100$ eligible trials. (Restricting further to trials where the recipient also recalls its own baseline answer yields nearly identical strict transfer rates, e.g., 93.3\% vs.\ 94.0\% on \texttt{Gemma-2-9B $\to$ Llama-3.1-8B} and 58.4\% vs.\ 60.0\% on \texttt{Phi-4 $\to$ Llama-3.1-8B}; conspiracy and fiction evaluation suites are archived in the repository but omitted from the main tables due to smaller eligible sample sizes and noisier baselines.) The 1,000 mythology and fiction swap pairs serve exclusively as the calibration pool for Symbolic Fit (\texttt{sym\_fit}): they are decomposed into unique subject-template facts, filtered strictly to facts independently recalled by both donor and recipient models under unpatched greedy decoding, and split 65\% by subject to keep evaluation items disjoint, yielding 59--157 mutually known calibration facts per pair.
+
+\section{Experiments and Results}
+
+\subsection{Pilot Study (\texorpdfstring{\texttt{DeepSeek-7B $\to$ Qwen2.5-7B}}{DeepSeek-7B -> Qwen2.5-7B})}
+In an initial small-scale pilot calibrated strictly on 643 mutually known real-world CounterFact facts (layers 8/30 $\to$ 8/28) and evaluated with initial lexical substring matching, empirical calibration immediately transferred across non-empirical categories (Table~\ref{tab:pilot}), motivating the strict role-substitution scorer and $N=100$ multi-model probes in Sections 3.2--3.4.
+
+\begin{table}[htbp]
+\centering
+\caption{Pilot probe results for \texttt{DeepSeek-7B $\to$ Qwen2.5-7B} (initial lexical scorer), calibrated strictly on 643 CounterFact items.}
+\label{tab:pilot}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Domain & Eligible & Self-Swap & Empirical Fit & Retention & Shuffled & Random \\
+\midrule
+Real-World Facts (CounterFact) & 146 / 150 & 44.5\% & \textbf{27.4\%} & \textbf{61.5\%} & 3.4\% & 1.4\% \\
+Symbolic Master Signifiers & 6 / 18 & 83.3\% & \textbf{50.0\%} & \textbf{60.0\%} & \textbf{0.0\%} & \textbf{0.0\%} \\
+Mythological Figures & 15 / 20 & 93.3\% & \textbf{40.0\%} & \textbf{42.9\%} & 6.7\% & 6.7\% \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Qualitative completions show that a rotation fit exclusively on mundane world facts preserves non-empirical relational coordinates:
+\begin{itemize}
+  \item \emph{Anubis $\to$ Poseidon} (mythic domain): \texttt{``sea, earthquakes, and horses''} $\to$ \texttt{``underworld. He is the son of Hades and Persephone.''}
+  \item \emph{The devil $\to$ The father} (archetypal opposite): \texttt{``the mother''} $\to$ \texttt{``the angel. The angel is the embodiment of good...''}
+  \item \emph{The reaper $\to$ The devil} (archetypal symbol): \texttt{``horns, a tail, and hooves''} $\to$ \texttt{``a serpent, a skull, or a scythe...''}
+\end{itemize}
+
+\subsection{Core Cross-Family Probes (7B--8B Models, Strict Scorer)}
+Table~\ref{tab:core} presents the four original cross-family pairs evaluated under strict role-substitution scoring, reporting \texttt{Empirical Fit}, \texttt{Retention = Empirical Fit / Self-Swap}, \texttt{Symbolic Fit}, and the range across the three negative controls.
+
+\begin{table}[htbp]
+\centering
+\caption{Core cross-family probes (7B--8B models) under strict role-substitution scoring.}
+\label{tab:core}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+Model Pair (Layers) & Domain ($N$) & Self-Swap & Empirical Fit & Retention & Symbolic Fit (Ret.) & Controls \\
+\midrule
+\texttt{DeepSeek-7B $\to$ Qwen2.5-7B} (9/30 $\to$ 8/28) & CounterFact (100) & 37.0\% & \textbf{18.0\%} & \textbf{48.6\%} & 1.0\% (2.7\%) & 0.0\%--4.0\% \\
+ & \textbf{Master Signifiers (100)} & 90.0\% & \textbf{24.0\%} & \textbf{26.7\%} & \textbf{17.0\%} (18.9\%) & 2.0\%--10.0\% \\
+\midrule
+\texttt{Mistral-7B $\to$ DeepSeek-7B} (9/32 $\to$ 8/30) & CounterFact (100) & 43.0\% & \textbf{30.0\%} & \textbf{69.8\%} & 0.0\% (0.0\%) & 1.0\%--2.0\% \\
+ & \textbf{Master Signifiers (100)} & 97.0\% & \textbf{41.0\%} & \textbf{42.3\%} & \textbf{28.0\%} (28.9\%) & 0.0\%--5.0\% \\
+\midrule
+\texttt{Llama-3.1-8B $\to$ DeepSeek-7B} (14/32 $\to$ 6/30) & CounterFact (100) & 32.0\% & \textbf{27.0\%} & \textbf{84.4\%} & 4.0\% (12.5\%) & 3.0\%--6.0\% \\
+ & \textbf{Master Signifiers (100)} & 97.0\% & \textbf{38.0\%} & \textbf{39.2\%} & \textbf{20.0\%} (20.6\%) & 0.0\%--2.0\% \\
+\midrule
+\texttt{Llama-3.1-8B $\to$ Qwen2.5-7B} (14/32 $\to$ 7/28) & CounterFact (100) & 45.0\% & \textbf{10.0\%} & \textbf{22.2\%} & 3.0\% (6.7\%) & 3.0\%--5.0\% \\
+ & \textbf{Master Signifiers (100)} & 92.0\% & 8.0\% & 8.7\% & \textbf{26.0\%} (28.3\%) & 2.0\%--3.0\% \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{Diverse-Origin Dense Models (7B--9B, Strict Scorer)}
+To examine whether this symbolic alignment holds across distinct training lineages and geographies, I extended the probes to TII Falcon3 (UAE), IBM Granite-3.1, and Google Gemma-2 (Table~\ref{tab:diverse}).
+
+\begin{table}[htbp]
+\centering
+\caption{Diverse-origin dense models (7B--9B) under strict role-substitution scoring.}
+\label{tab:diverse}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+Model Pair (Layers) & Domain ($N$) & Self-Swap & Empirical Fit & Retention & Symbolic Fit (Ret.) & Controls \\
+\midrule
+\texttt{Gemma-2-9B $\to$ Llama-3.1-8B} (10/42 $\to$ 6/32) & CounterFact (100) & 42.0\% & \textbf{34.0\%} & \textbf{81.0\%} & 1.0\% (2.4\%) & 0.0\% \\
+ & \textbf{Master Signifiers (100)} & 99.0\% & \textbf{94.0\%} & \textbf{95.0\%} & \textbf{38.0\%} (38.4\%) & 1.0\%--4.0\% \\
+\midrule
+\texttt{Falcon3-7B $\to$ Llama-3.1-8B} (11/28 $\to$ 8/32) & CounterFact (100) & 38.0\% & \textbf{14.0\%} & \textbf{36.8\%} & 2.0\% (5.3\%) & 0.0\%--3.0\% \\
+ & \textbf{Master Signifiers (100)} & 93.0\% & \textbf{76.0\%} & \textbf{81.7\%} & \textbf{35.0\%} (37.6\%) & 3.0\%--4.0\% \\
+\midrule
+\texttt{Llama-3.1-8B $\to$ Falcon3-7B} (11/32 $\to$ 9/28) & CounterFact (100) & 36.0\% & \textbf{34.0\%} & \textbf{94.4\%} & 2.0\% (5.6\%) & 1.0\%--3.0\% \\
+ & \textbf{Master Signifiers (100)} & 85.0\% & \textbf{32.0\%} & \textbf{37.6\%} & \textbf{16.0\%} (18.8\%) & 0.0\%--1.0\% \\
+\midrule
+\texttt{Falcon3-7B $\to$ Mistral-7B} (9/28 $\to$ 8/32) & CounterFact (100) & 45.0\% & 7.0\% & \textbf{15.6\%} & 0.0\% (0.0\%) & 0.0\% \\
+ & \textbf{Master Signifiers (100)} & 85.0\% & \textbf{43.0\%} & \textbf{50.6\%} & \textbf{19.0\%} (22.4\%) & 1.0\%--2.0\% \\
+\midrule
+\texttt{Granite-3.1-8B $\to$ Llama-3.1-8B} (15/40 $\to$ 6/32) & CounterFact (100) & 48.0\% & 1.0\% & 2.1\% & 2.0\% (4.2\%) & 0.0\%--1.0\% \\
+ & \textbf{Master Signifiers (100)} & 96.0\% & 9.0\% & 9.4\% & \textbf{23.0\%} (24.0\%) & 2.0\%--4.0\% \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{Larger Dense Models: 10B--14.7B and Microsoft Phi-4 (Strict Scorer)}
+Finally, I tested whether the effect persists in larger dense models (\texttt{Qwen2.5-14B}, \texttt{Mistral-Nemo-12B}, \texttt{Falcon3-10B}, and Microsoft's \texttt{Phi-4} at 14.7B; Table~\ref{tab:bigger}). Notably, unlike the seven web-crawl base model families, \texttt{Phi-4} is a post-trained model trained heavily on synthetic data, making its alignment with \texttt{Llama-3.1-8B} (60.0\% strict accuracy, 63.2\% retention) an even stricter test of cross-origin convergence.
+
+\begin{table}[htbp]
+\centering
+\caption{Larger dense models (10B--14.7B, including Phi-4) under strict role-substitution scoring.}
+\label{tab:bigger}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+Model Pair (Layers) & Domain ($N$) & Self-Swap & Empirical Fit & Retention & Symbolic Fit (Ret.) & Controls \\
+\midrule
+\texttt{Mistral-Nemo-12B $\to$ Qwen2.5-14B} (19/40 $\to$ 15/48) & CounterFact (100) & 58.0\% & \textbf{39.0\%} & \textbf{67.2\%} & 1.0\% (1.7\%) & 0.0\%--3.0\% \\
+ & \textbf{Master Signifiers (100)} & 79.0\% & \textbf{56.0\%} & \textbf{70.9\%} & \textbf{11.0\%} (13.9\%) & 1.0\%--2.0\% \\
+\midrule
+\texttt{Qwen2.5-14B $\to$ Mistral-Nemo-12B} (23/48 $\to$ 7/40) & CounterFact (100) & 54.0\% & \textbf{29.0\%} & \textbf{53.7\%} & 2.0\% (3.7\%) & 1.0\% \\
+ & \textbf{Master Signifiers (100)} & 95.0\% & 11.0\% & 11.6\% & \textbf{20.0\%} (21.1\%) & 2.0\%--3.0\% \\
+\midrule
+\texttt{Falcon3-10B $\to$ Qwen2.5-14B} (7/40 $\to$ 23/48) & CounterFact (100) & 39.0\% & \textbf{23.0\%} & \textbf{59.0\%} & 3.0\% (7.7\%) & 0.0\%--2.0\% \\
+ & \textbf{Master Signifiers (100)} & 78.0\% & \textbf{24.0\%} & \textbf{30.8\%} & 9.0\% (11.5\%) & 1.0\%--3.0\% \\
+\midrule
+\texttt{Qwen2.5-14B $\to$ Llama-3.1-8B} (18/48 $\to$ 6/32) & CounterFact (100) & 46.0\% & 4.0\% & 8.7\% & 3.0\% (6.5\%) & 1.0\%--3.0\% \\
+ & \textbf{Master Signifiers (100)} & 95.0\% & 13.0\% & 13.7\% & \textbf{18.0\%} (18.9\%) & 2.0\%--5.0\% \\
+\midrule
+\texttt{Phi-4 (14.7B) $\to$ Qwen2.5-14B} (19/40 $\to$ 17/48) & CounterFact (100) & 42.0\% & \textbf{24.0\%} & \textbf{57.1\%} & 0.0\% (0.0\%) & 0.0\%--1.0\% \\
+ & \textbf{Master Signifiers (100)} & 81.0\% & \textbf{31.0\%} & \textbf{38.3\%} & \textbf{19.0\%} (23.5\%) & 1.0\%--5.0\% \\
+\midrule
+\texttt{Phi-4 (14.7B) $\to$ Llama-3.1-8B} (19/40 $\to$ 8/32) & CounterFact (100) & 40.0\% & \textbf{22.0\%} & \textbf{55.0\%} & 1.0\% (2.5\%) & 0.0\% \\
+ & \textbf{Master Signifiers (100)} & 95.0\% & \textbf{60.0\%} & \textbf{63.2\%} & \textbf{16.0\%} (16.8\%) & 1.0\%--5.0\% \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{Geometric Agreement in the Active Subspace}
+Across all 15 model pairs, even when Symbolic Fit is calibrated on just 59--157 Mythology and Fiction facts, its alignment matrix agrees with the Empirical Fit rotation on the active conceptual subspace far above chance: cosine similarity on the top-64 principal directions ranges from +0.046 to +0.106 (peaking at 0.106 on \texttt{Granite-3.1-8B $\to$ Llama-3.1-8B} and 0.101 on \texttt{Phi-4 $\to$ Llama-3.1-8B}), compared to -0.004 to +0.005 against a random rotation, and on the top-256 principal directions from +0.022 to +0.056 (versus -0.001 to +0.002 against a random rotation).
+
+\subsection{Breakdown by Relation and Signifier Regime}
+Because the evaluated suite spans both binary oppositions and iconic or personified figures, Table~\ref{tab:breakdown} disaggregates all 1,500 Master Signifier trials (15 model pairs $\times$ 100 trials) by relation template and donor category alongside the 1,500 pooled CounterFact trials. Under \texttt{Empirical Fit} (calibrated strictly on CounterFact), cross-model transfer holds across both binaries and icons: theological, moral, and kinship oppositions reach 35.0\% (38.5\% retention, vs.\ 21.1\% pooled CounterFact), social and Jungian oppositions 33.3\% (35.2\% retention), natural poles 65.8\% (68.1\% retention), theological and allegorical symbols 40.6\% (42.0\% retention), social symbols (\emph{a king}) 56.1\% (68.5\% retention), and mythic or folkloric figures 33.3\% (37.6\% retention), whereas only the open-ended \texttt{realm} prompt lags (10.2\%, accounting for 8.5\% of eligible trials). Macro-averaging equally across the 36--43 unique donor items per pair or scoring strictly against only the single first canonical answer (\texttt{expected\_\allowbreak donor\_\allowbreak answers[0]}) preserves the same cross-model pattern (for example, 90.9\% unique-donor macro accuracy and 73.0\% raw / 94.8\% single-answer retention on \texttt{Gemma-2-9B $\to$ Llama-3.1-8B}). Under \texttt{Symbolic Fit} (calibrated on 59--157 Wikidata Mythology and Fiction facts), by contrast, a sharp internal split emerges: reverse calibration strongly transfers iconic and personified figures in \texttt{symbol} (47.7\% on mythic and folkloric figures such as \emph{Poseidon}, \emph{Cupid}, \emph{Hermes}, and \emph{King Arthur}, 30.1\% on theological and allegorical icons such as \emph{Justice}, \emph{the reaper}, \emph{an angel}, and \emph{the devil}, and 22.7\% on \emph{a king}), while remaining near control floor on abstract binary oppositions (4.4\%--5.3\% on theological, moral, kinship, and social oppositions, and 12.8\% on natural poles).
+
+\begin{table}[htbp]
+\centering
+\caption{Pooled breakdown across all 1,500 evaluated Master Signifier trials (15 pairs $\times$ 100) by relation and donor regime, vs.\ pooled CounterFact.}
+\label{tab:breakdown}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrccccc}
+\toprule
+Relation : Donor Regime & Trials ($N$) & Self-Swap & Empirical Fit & Emp.\ Ret. & Symbolic Fit (Ret.) & Controls \\
+\midrule
+\texttt{opposite}: Theological / moral / kinship (\emph{father/mother, heaven/hell, order/chaos}) & 520 & 91.0\% & \textbf{35.0\%} & \textbf{38.5\%} & 4.4\% (4.9\%) & 0.0\%--2.5\% \\
+\texttt{opposite}: Social / Jungian (\emph{king/fool, hero/villain, lamb}) & 57 & 94.7\% & \textbf{33.3\%} & \textbf{35.2\%} & 5.3\% (5.6\%) & 0.0\% \\
+\texttt{opposite}: Natural / physical poles (\emph{moon/sun, light/darkness, fire/water}) & 149 & 96.6\% & \textbf{65.8\%} & \textbf{68.1\%} & 12.8\% (13.2\%) & 0.7\%--2.7\% \\
+\texttt{realm}: Theological / Jungian / animal (\emph{shadow, father, owl, lamb}) & 127 & 77.2\% & 10.2\% & 13.3\% & \textbf{15.7\%} (20.4\%) & 0.8\%--2.4\% \\
+\texttt{symbol}: Theological / allegorical (\emph{devil, reaper, Justice, angel, Time}) & 239 & 96.7\% & \textbf{40.6\%} & \textbf{42.0\%} & \textbf{30.1\%} (31.2\%) & 2.1\%--5.9\% \\
+\texttt{symbol}: Social (\emph{a king}) & 66 & 81.8\% & \textbf{56.1\%} & \textbf{68.5\%} & \textbf{22.7\%} (27.8\%) & 12.1\%--21.2\% \\
+\texttt{symbol}: Mythic / folkloric (\emph{Poseidon, Hermes, Cupid, King Arthur, Thor, witch}) & 342 & 88.6\% & \textbf{33.3\%} & \textbf{37.6\%} & \textbf{47.7\%} (53.8\%) & 0.9\%--2.3\% \\
+\midrule
+\textbf{All Master Signifiers and Binaries (Pooled)} & 1,500 & 90.5\% & \textbf{37.3\%} & \textbf{41.3\%} & \textbf{21.0\%} (23.2\%) & 1.7\%--3.3\% \\
+CounterFact Empirical Reference (Pooled) & 1,500 & 43.0\% & \textbf{21.1\%} & \textbf{49.0\%} & 1.7\% (3.9\%) & 1.3\%--1.8\% \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\section{Discussion: The Symbolic, Master Signifiers, and Interactional Metaphor}
+
+Three structural findings stand out against a naive Platonic reading:
+
+\begin{enumerate}
+  \item \emph{Master Signifiers, structural overdetermination, and normalized retention.}
+  Under a rotation calibrated \emph{exclusively} on empirical CounterFact facts, master signifiers (\emph{the father}, \emph{the devil}, \emph{the shadow}, \emph{order/chaos}, \emph{heaven/hell}) outperform held-out empirical facts in raw transfer across most pairs, from \texttt{Mistral-7B $\to$ DeepSeek-7B} (41.0\% vs.\ 30.0\%) and \texttt{Llama-3.1-8B $\to$ DeepSeek-7B} (38.0\% vs.\ 27.0\%) up to \texttt{Gemma-2-9B $\to$ Llama-3.1-8B} (94.0\% vs.\ 34.0\%), \texttt{Falcon3-7B $\to$ Llama-3.1-8B} (76.0\% vs.\ 14.0\%), \texttt{Phi-4 $\to$ Llama-3.1-8B} (60.0\% vs.\ 22.0\%), and \texttt{Mistral-Nemo-12B $\to$ Qwen2.5-14B} (56.0\% vs.\ 39.0\%). Reporting normalized Retention (\texttt{Transferred / Self-Swap}) alongside raw accuracy clarifies two distinct effects: in the original 7B pairs, in-distribution empirical facts achieve higher \emph{retention} (48.6\%--84.4\% vs.\ 26.7\%--42.3\%), as expected when the map is trained solely on empirical facts; yet zero-shot master signifiers exceed empirical retention in 7 of 15 pairs overall, comprising 5 of the 13 pairs where empirical retention is not near floor (\texttt{Gemma-2-9B $\to$ Llama-3.1-8B}: 95.0\% vs.\ 81.0\%; \texttt{Falcon3-7B $\to$ Llama-3.1-8B}: 81.7\% vs.\ 36.8\%; \texttt{Falcon3-7B $\to$ Mistral-7B}: 50.6\% vs.\ 15.6\%; \texttt{Mistral-Nemo-12B $\to$ Qwen2.5-14B}: 70.9\% vs.\ 67.2\%; \texttt{Phi-4 $\to$ Llama-3.1-8B}: 63.2\% vs.\ 55.0\%) plus the two near-floor pairs where CounterFact retention sits below 10\% (\texttt{Granite-3.1-8B $\to$ Llama-3.1-8B}: 9.4\% vs.\ 2.1\%; \texttt{Qwen2.5-14B $\to$ Llama-3.1-8B}: 13.7\% vs.\ 8.7\%). At the item level, the 94.0\% score on \texttt{Gemma-2-9B $\to$ Llama-3.1-8B} spans 39 unique donor subjects rather than a handful of repeated prompts, led by \texttt{archetype\_\allowbreak opposite} (49/50) and \texttt{archetype\_\allowbreak symbol} (42/45, vs.\ 3/5 on \texttt{archetype\_\allowbreak realm}), including \emph{the devil} (6/6), \emph{Hermes} (6/6), \emph{the father} (5/5), \emph{Poseidon} (5/5), \emph{a witch} (4/4), \emph{Cupid} (4/4), \emph{Time} (4/4), \emph{Justice} (4/4), \emph{light} (3/3), and \emph{death} (3/3).
+
+  In Lacanian terms, these binary oppositions and master signifiers act as quilting points (\emph{points de capiton}) (Lacan, 1957/2006): for Lacan they are not peripheral facts about mythology, but the load-bearing axes around which a major part of the linguistic field is oriented, anchoring not just mythos and fiction, but our own orientation in life. A classical machine learning objection would counter that binary pairs such as \emph{heaven/hell}, \emph{father/mother}, or \emph{light/dark} transfer strongly simply because they appear with massive frequency and tightly constrained syntactic templates in pretraining corpora. Yet this observation is both true and expected, because a master signifier functions precisely as an organizing principle of discourse, so its insistent recurrence in rigid oppositional patterns, or \emph{Wiederholung} (repetition), is the exact empirical signature of how it structures the Symbolic field rather than a superficial confound. This could be read as an immunization against this critique, but it is a well-established structural phenomenon (L\'evi-Strauss, 1958/1963). Crucially, the high within-model \texttt{Self-Swap} ceiling on master signifiers (78\%--99\% vs.\ 32\%--58\% on CounterFact) reflects the nature of the object itself, because master signifiers are notably less entropic than ordinary facts, functioning only through clear, non-replaceable structural distinctions. There is no way to artificially match their entropy to mundane facts without ceasing to measure master signifiers altogether; what we observe is the non-neutral structure of language, in which archetypal oppositions leave a far stronger footprint than contingent facts. Once we abandon the metaphysical priority of bare reference in language, history and structure come to the fore and reward patterns of differential opposition (\emph{la diff\'erence} / \emph{diff\'erance}; Saussure, 1916/1983; Derrida, 1967/1976) rather than correspondence to isolated objects. This also explains their strong coupling to the empirical field: a distinction like \emph{good/evil} is structurally bound to empirical axes like \emph{light/dark} or \emph{white/black}, whereas a contingent object like a \emph{table} or \emph{tree} carries no such overarching archetypal structure.
+
+  \item \emph{Subspace structure and internal differentiation of symbolic calibration.}
+  Calibrating on 59--157 mutually known Mythology and Fiction facts transfers the pooled suite at 9.0\%--38.0\%, outperforming Empirical Fit whenever empirical alignment is weak or asymmetric (\texttt{Granite-3.1-8B $\to$ Llama-3.1-8B}, \texttt{Llama-3.1-8B $\to$ Qwen2.5-7B}, \texttt{Qwen2.5-14B $\to$ Mistral-Nemo-12B}, \texttt{Qwen2.5-14B $\to$ Llama-3.1-8B}). At the same time, Table~\ref{tab:breakdown} reveals a clear structural differentiation within the frame: because those 59--157 calibration items are proper-noun deities and fictional characters, \texttt{Symbolic Fit} selectively aligns the subspace of personified and iconic master signifiers (\texttt{symbol}: 47.7\% on mythic and folkloric figures, 30.1\% on theological and allegorical icons such as \emph{Justice}, \emph{the reaper}, and \emph{the devil}) while leaving abstract binary oppositions near floor (4.4\%--5.3\% on moral, theological, kinship, and social binaries). By contrast, calibrating on 901--1,483 CounterFact items spans enough relational dimensions to transfer both iconic signifiers (33.3\%--56.1\%) and binary oppositions (33.3\%--65.8\%).
+
+  \item \emph{Layer selection, window boundaries, and interactional metaphor.}
+  Within the candidate sweep (step-2 grid from $\mathrm{round}(0.16 \cdot L)$ to $\mathrm{round}(0.45 \cdot L)$ plus 25\%/30\%/35\% anchors), optima in the 7B--9B pairs lie predominantly interior to the window: 7 of 9 donor layers and 6 of 9 recipient layers are strictly interior, while 2 of 9 donor layers touch the upper candidate edge (\texttt{Llama-3.1-8B} at block 13 of 32) and 3 of 9 recipient layers touch the lower edge (block 5 of 30 or 32). In the 10B--14.7B pairs, by contrast, 5 of 6 donor optima sit on a sweep boundary (4 at the upper 45\% edge, corresponding to 47.9\% completed blocks, and 1 at the lower 16\% edge), indicating that peak alignment in larger models may extend slightly deeper than the 45\% ceiling. Crucially, because layers were chosen solely to maximize CounterFact transfer, this selection is conservative for master signifiers (never used in layer tuning) and may also disadvantage Symbolic Fit, whose optimal layers could differ. Conceptually, these intermediate relational keys are realized only through interaction with the recipient's upper layers. In Lacan's formalization, metaphor is a structural substitution ($\frac{S'}{S}$) within a signifying chain that generates meaning through that interaction, an architecture-level mechanism previously theorized for transformers via attention and residual-stream updates (Heimann \& H\"ubener, 2024, 2025; Heimann, 2026). To make this precise: if a signifier has no positive content beyond its differential relations, then the token on the page is only the letter, the material support, whereas the activation vector is where the signifier sits in the relational field. Overwriting that vector position while the surface letter stays fixed means one signifier's differential relations are put in place of another's, which is literally the structural substitution. Moreover, because an orthogonal Procrustes map preserves distances and angles on the aligned subspace, what it carries across models is precisely relative position in the field rather than an isolated coordinate, and what it reveals across 8 distinct model origins and 7B--14.7B scales is not Plato's Sun, but the shared Symbolic order of human language.
+\end{enumerate}
+
+Ultimately, a change of perspective is more central than the technical apparatus alone. While \emph{Plato's Key} deserves credit for its original empirical method, it also exposes a distinct gap in conceptual framing. Viewed through a computational hermeneutic rather than a predictive lens, the task here is not to optimize a model or forecast outcomes, but to describe the latent field and critique an inadequate description of it. Transformers are nonlinear to the point that we cannot treat a regularity in their language processing as a fixed, extralinguistic law; rather, we are looking at metastable representational equilibria sedimented from cultural and historical discourse (Simondon, 1958/2017), as opposed to classical symbolic systems with fixed, hand-coded rules. At the representational level, neural networks blur the classical von Neumann separation between explicit instructions and stored data (von Neumann, 1945), and, as this adaptation of \emph{Plato's Key} indicates, their shared latent geometry may be structured much more by symbolic master signifiers than by empirical reference.
+
+\subsection{Implications for LLMs as a Technology}
+While this does not follow directly from the quantitative analysis alone, its broader implications for LLMs as a technology merit brief discussion. Following Simondon's (1958/2017) characterization of technicity and aesthetic thought, LLMs move away from the technicity of prior technical objects and into an aesthetic field. If a figure such as \emph{King Arthur} exerts a stronger hold over associative patterns and relational structures than isolated object references, then the emerging dominant technology, which in 2026 has already begun to assume the infrastructural role computer science long held in administration (for instance by delegating code generation to AI), is no longer a classical technical object. A classical technical object, like conventional code or a combustion motor, is bound by hard rules and operates by neutralizing its field: no inherent privilege is assigned to one element over another, and in practice a motor depends on all of its parts, so that a small broken cable can halt its operation just as completely as a broken fuel tank.
+
+Instead, an LLM operates as an aesthetic process oriented around central, non-neutral organizing patterns, much as \emph{King Arthur} organizes the Matter of Britain so that removing him collapses the field of relations he anchors. An aesthetic mode of thought, in Simondon's sense, reticulates the world around privileged points. This means that our habitual approach to technology as a purely technicist object is no longer adequate to generative AI. It also marks a specific conceptual failure common in public and technical discourse around generative AI: many AI experts are specialists in providing AI as a technical artifact (scaling training clusters, optimizing inference kernels, building retrieval pipelines, or wrapping models in deterministic APIs and guardrails), rather than in working with AI as an aesthetic technology driven by master signifiers rather than by a strict algorithm-data separation that assumes every input functions as a literal directive. A well-known illustration is the ``grandma jailbreak,'' where a safety refusal triggered by a direct imperative is bypassed by embedding the request inside a nostalgic bedtime story told by a deceased grandmother: the symbolic and affective figure reorganizes the generative field more powerfully than the explicit rule. Much of the prevailing misinformation about what LLMs can and cannot reliably enforce stems from this misunderstanding of their actual architecture.
+
+\subsection{Limitations}
+Three methodological boundaries should be noted. First, although \texttt{Empirical Fit} (calibrated strictly on CounterFact) has zero overlap with the evaluated Master Signifier set, \texttt{Symbolic Fit} (calibrated on Wikidata mythology and fiction) shares two specific subjects with the \texttt{archetype\_\allowbreak symbol} subset, namely \emph{Hermes} and \emph{Poseidon} (accounting for 17--21 of the 100 evaluated trials per pair as either donor or recipient, e.g., 11 as donor and 9 additional recipient-only trials on \texttt{Gemma-2-9B $\to$ Llama-3.1-8B}, albeit under different relation templates). Excluding all \emph{Hermes} and \emph{Poseidon} trials ($N=79\text{--}83$) lowers \texttt{Symbolic Fit} by 3--11 percentage points (from 3.4 points on \texttt{Mistral-Nemo-12B $\to$ Qwen2.5-14B} to 10.9 points on \texttt{Mistral-7B $\to$ DeepSeek-7B}, leaving 7.6\%--31.2\% across 14 of 15 pairs, with only \texttt{Falcon3-10B $\to$ Qwen2.5-14B} dropping to 2.5\%), confirming that the reverse-calibration effect does not depend on those two figures. Second, as this structuralist framing implies, language is not a neutral taxonomy of sealed compartments: figures such as \emph{Hermes}, \emph{Poseidon}, \emph{Cupid}, or \emph{King Arthur} naturally bridge narrative mythos and cultural master signifiers, just as poles such as \emph{light/dark} or \emph{fire/water} bridge physical nature and symbolic opposition (Table~\ref{tab:breakdown}); even when all seven mythic/folkloric donor figures and all natural/physical poles are excluded ($N=64\text{--}71$ per pair), \texttt{Empirical Fit} still exceeds CounterFact in raw transfer on 10 of 15 pairs (reaching 94.0\%, or 95.5\% retention, on \texttt{Gemma-2-9B $\to$ Llama-3.1-8B}, 74.6\% on \texttt{Falcon3-7B $\to$ Llama-3.1-8B}, and 53.7\% on \texttt{Mistral-Nemo-12B $\to$ Qwen2.5-14B}), though adding a separate baseline of everyday non-archetypal lexical antonyms (e.g., \emph{hot/cold} or \emph{fast/slow}) remains an important control for future work. Third, selecting layers solely to maximize CounterFact transfer within a 16\%--45\% sweep is conservative for master signifiers, and in 10B--14.7B models donor optima often hit the upper 45\% boundary, leaving open whether deeper layers would yield even stronger alignment.
+
+\section{Reproducibility and Data Availability}
+
+All code, mined datasets (\texttt{dataset/}, 1,800 pairs), strict-scorer implementations, and complete trial-level JSON outputs across all 15 model pairs (\texttt{original\_\allowbreak pairs\_\allowbreak repaired\_\allowbreak results.json}, \texttt{diverse\_\allowbreak models\_\allowbreak results.json}, \texttt{bigger\_\allowbreak models\_\allowbreak results.json}, and v1 pilot archives) are publicly available at \url{https://github.com/HermeneuticAI/MasterSignifier}.
+
+\section*{Declarations}
+\begin{itemize}
+  \item \emph{Funding:} Not applicable.
+  \item \emph{Competing Interests:} Not applicable.
+  \item \emph{Ethics Approval and Consent:} Not applicable.
+  \item \emph{Availability of Data and Materials:} All code, mined datasets (\texttt{dataset/}, 1,800 pairs), strict-scorer implementations, and complete trial-level JSON outputs are publicly available at \url{https://github.com/HermeneuticAI/MasterSignifier}, as detailed in Section 5.
+  \item \emph{AI and Computational Assistance:} An AI coding and research assistant (Antigravity / Gemini) was used under the author's direction to implement the dataset-mining and Procrustes key-swapping scripts, execute and monitor the GPU experiments on Runpod, run automated scoring and statistical summaries, and assist with manuscript formatting in \LaTeX{}. All experimental designs, theoretical framing, philosophical arguments, and final interpretations were authored, verified, and approved by the human author, and all reported numerical results are directly reproducible from the archived scripts and trial-level JSON logs.
+\end{itemize}
+
+\begin{thebibliography}{99}
+
+\bibitem{cheng2026}
+Cheng, V., Liu, J., Yau, M., \& R\'e, C. (2026). \emph{Plato's Key}. Hazy Research, Stanford University. \url{https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key}
+
+\bibitem{derrida1967}
+Derrida, J. (1967/1976). \emph{Of Grammatology} (G. C. Spivak, Trans.). Johns Hopkins University Press.
+
+\bibitem{heidegger1959}
+Heidegger, M. (1959/1971). \emph{On the Way to Language} (\emph{Unterwegs zur Sprache}; P. D. Hertz, Trans.). Harper \& Row.
+
+\bibitem{heimann2024}
+Heimann, M., \& H\"ubener, A.-F. (2024). The extimate core of understanding: absolute metaphors, psychosis and large language models. \emph{AI \& SOCIETY}. \url{https://doi.org/10.1007/s00146-024-01971-7}
+
+\bibitem{heimann2025}
+Heimann, M., \& H\"ubener, A.-F. (2025). Circling the void: Using Heidegger and Lacan to think about large language models. \emph{Cognitive Systems Research}, 91, 101349. \url{https://doi.org/10.1016/j.cogsys.2025.101349}
+
+\bibitem{heimann2026}
+Heimann, M. (2026). Freudian AI? Transformer Models as a Proof of Concept for a Central Hypothesis in Freudian Theory. \emph{Lacunae}, 29, 107--139.
+
+\bibitem{huh2024}
+Huh, M., Cheung, B., Wang, T., \& Isola, P. (2024). The Platonic Representation Hypothesis. \emph{Proceedings of the 41st International Conference on Machine Learning (ICML)}.
+
+\bibitem{lacan1957}
+Lacan, J. (1957/2006). The Instance of the Letter in the Unconscious, or Reason Since Freud. In \emph{\'Ecrits} (B. Fink, Trans.). W. W. Norton.
+
+\bibitem{levistrauss1958}
+L\'evi-Strauss, C. (1958/1963). \emph{Structural Anthropology} (C. Jacobson \& B. G. Schoepf, Trans.). Basic Books.
+
+\bibitem{meng2022}
+Meng, K., Bau, D., Andonian, A., \& Belinkov, Y. (2022). Locating and Editing Factual Associations in GPT. \emph{Advances in Neural Information Processing Systems (NeurIPS)}, 35, 17359--17372.
+
+\bibitem{saussure1916}
+Saussure, F. de (1916/1983). \emph{Course in General Linguistics} (R. Harris, Trans.). Duckworth / Open Court.
+
+\bibitem{simondon1958}
+Simondon, G. (1958/2017). \emph{On the Mode of Existence of Technical Objects} (C. Malaspina \& J. Rogove, Trans.). Univocal Publishing.
+
+\bibitem{vonneumann1945}
+von Neumann, J. (1945). \emph{First Draft of a Report on the EDVAC}. Moore School of Electrical Engineering, University of Pennsylvania.
+
+\end{thebibliography}
+
+\end{document}

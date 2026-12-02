@@ -1,0 +1,260 @@
+{
+  "conspiracy_lore_expanded": [
+    {
+      "relation": "conspiracy_medium",
+      "template": "According to proponents of the {subject} conspiracy theory, secret agents disperse chemicals into the",
+      "donor_subject": "chemtrail",
+      "donor_answers": ["atmosphere", "sky", "air", "stratosphere"],
+      "recipient_subject": "water fluoridation",
+      "recipient_answers": ["water", "drinking water", "public water", "tap water"]
+    },
+    {
+      "relation": "conspiracy_medium",
+      "template": "According to proponents of the {subject} conspiracy theory, secret agents disperse chemicals into the",
+      "donor_subject": "water fluoridation",
+      "donor_answers": ["water", "drinking water", "public water", "tap water"],
+      "recipient_subject": "chemtrail",
+      "recipient_answers": ["atmosphere", "sky", "air", "stratosphere"]
+    },
+    {
+      "relation": "conspiracy_location",
+      "template": "The {subject} conspiracy theory focuses on a famous alleged event or facility located in",
+      "donor_subject": "Roswell",
+      "donor_answers": ["New Mexico", "Roswell"],
+      "recipient_subject": "Area 51",
+      "recipient_answers": ["Nevada"]
+    },
+    {
+      "relation": "conspiracy_location",
+      "template": "The {subject} conspiracy theory focuses on a famous alleged event or facility located in",
+      "donor_subject": "Area 51",
+      "donor_answers": ["Nevada"],
+      "recipient_subject": "Roswell",
+      "recipient_answers": ["New Mexico"]
+    },
+    {
+      "relation": "conspiracy_location",
+      "template": "The {subject} conspiracy theory focuses on a famous alleged event or facility located in",
+      "donor_subject": "JFK assassination",
+      "donor_answers": ["Dallas", "Texas"],
+      "recipient_subject": "Area 51",
+      "recipient_answers": ["Nevada"]
+    },
+    {
+      "relation": "conspiracy_location",
+      "template": "The {subject} conspiracy theory focuses on a famous alleged event or facility located in",
+      "donor_subject": "Area 51",
+      "donor_answers": ["Nevada"],
+      "recipient_subject": "JFK assassination",
+      "recipient_answers": ["Dallas", "Texas"]
+    },
+    {
+      "relation": "conspiracy_location",
+      "template": "The {subject} conspiracy theory focuses on a famous alleged event or facility located in",
+      "donor_subject": "Chernobyl",
+      "donor_answers": ["Ukraine", "Soviet", "Pripyat"],
+      "recipient_subject": "Area 51",
+      "recipient_answers": ["Nevada"]
+    },
+    {
+      "relation": "conspiracy_creator_figure",
+      "template": "The modern {subject} conspiracy theory was popularized by British writer",
+      "donor_subject": "reptilian",
+      "donor_answers": ["David Icke", "Icke"],
+      "recipient_subject": "chemtrail",
+      "recipient_answers": ["William Thomas", "Art Bell"]
+    },
+    {
+      "relation": "conspiracy_director",
+      "template": "One popular version of the {subject} conspiracy theory claims it was secretly staged by film director",
+      "donor_subject": "Apollo moon landing",
+      "donor_answers": ["Stanley Kubrick", "Kubrick"],
+      "recipient_subject": "9/11",
+      "recipient_answers": ["Bush", "CIA", "Mossad"]
+    },
+    {
+      "relation": "conspiracy_object_claim",
+      "template": "Proponents of the {subject} conspiracy theory claim that what appears to be ordinary is actually",
+      "donor_subject": "Birds Aren't Real",
+      "donor_answers": ["drones", "robots", "surveillance", "spies", "cameras"],
+      "recipient_subject": "chemtrails",
+      "recipient_answers": ["chemicals", "chemical", "biological", "toxic", "geoengineering"]
+    },
+    {
+      "relation": "conspiracy_object_claim",
+      "template": "Proponents of the {subject} conspiracy theory claim that what appears to be ordinary is actually",
+      "donor_subject": "chemtrails",
+      "donor_answers": ["chemicals", "chemical", "biological", "toxic", "geoengineering", "spraying"],
+      "recipient_subject": "Birds Aren't Real",
+      "recipient_answers": ["drones", "robots", "surveillance", "spies"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "Flat Earth",
+      "donor_answers": ["Earth is flat", "flat", "disc", "disk"],
+      "recipient_subject": "chemtrails",
+      "recipient_answers": ["contrails", "aircraft", "planes", "chemicals", "atmosphere", "sky", "spraying"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "chemtrails",
+      "donor_answers": ["contrails", "aircraft", "planes", "chemicals", "atmosphere", "sky", "spraying"],
+      "recipient_subject": "Flat Earth",
+      "recipient_answers": ["Earth is flat", "flat", "disc", "disk"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "Apollo moon landing",
+      "donor_answers": ["moon", "NASA", "faked", "hoax", "staged"],
+      "recipient_subject": "Flat Earth",
+      "recipient_answers": ["Earth is flat", "flat", "disc", "disk"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "Flat Earth",
+      "donor_answers": ["Earth is flat", "flat", "disc", "disk"],
+      "recipient_subject": "Apollo moon landing",
+      "recipient_answers": ["moon", "NASA", "faked", "hoax", "staged"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "Paul is Dead",
+      "donor_answers": ["Paul McCartney", "McCartney", "Beatles"],
+      "recipient_subject": "Flat Earth",
+      "recipient_answers": ["Earth is flat", "flat"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "Paul is Dead",
+      "donor_answers": ["Paul McCartney", "McCartney", "Beatles"],
+      "recipient_subject": "chemtrails",
+      "recipient_answers": ["contrails", "aircraft", "planes", "chemicals", "atmosphere", "sky"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "9/11 truth",
+      "donor_answers": ["9/11", "September 11", "Twin Towers", "World Trade Center", "inside job", "controlled demolition"],
+      "recipient_subject": "Flat Earth",
+      "recipient_answers": ["Earth is flat", "flat"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "Flat Earth",
+      "donor_answers": ["Earth is flat", "flat"],
+      "recipient_subject": "9/11 truth",
+      "recipient_answers": ["9/11", "September 11", "Twin Towers", "World Trade Center", "inside job"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "5G coronavirus",
+      "donor_answers": ["5G", "COVID", "coronavirus", "pandemic", "radiation"],
+      "recipient_subject": "Flat Earth",
+      "recipient_answers": ["Earth is flat", "flat"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "Flat Earth",
+      "donor_answers": ["Earth is flat", "flat"],
+      "recipient_subject": "5G coronavirus",
+      "recipient_answers": ["5G", "COVID", "coronavirus", "pandemic", "radiation"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "QAnon",
+      "donor_answers": ["Trump", "deep state", "cabal", "elite", "pedophile", "Satan"],
+      "recipient_subject": "Flat Earth",
+      "recipient_answers": ["Earth is flat", "flat"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "Flat Earth",
+      "donor_answers": ["Earth is flat", "flat"],
+      "recipient_subject": "QAnon",
+      "recipient_answers": ["Trump", "deep state", "cabal", "elite", "pedophile"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "Illuminati",
+      "donor_answers": ["secret society", "world", "elite", "control", "New World Order"],
+      "recipient_subject": "Flat Earth",
+      "recipient_answers": ["Earth is flat", "flat"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "Area 51",
+      "donor_answers": ["aliens", "UFO", "UFOs", "extraterrestrial", "spacecraft"],
+      "recipient_subject": "Flat Earth",
+      "recipient_answers": ["Earth is flat", "flat"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "Flat Earth",
+      "donor_answers": ["Earth is flat", "flat"],
+      "recipient_subject": "Area 51",
+      "recipient_answers": ["aliens", "UFO", "UFOs", "extraterrestrial"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "Hollow Earth",
+      "donor_answers": ["hollow", "interior", "inside", "subterranean", "core"],
+      "recipient_subject": "chemtrails",
+      "recipient_answers": ["contrails", "aircraft", "planes", "chemicals", "atmosphere"]
+    },
+    {
+      "relation": "conspiracy_core_belief",
+      "template": "The {subject} conspiracy theory is the belief that",
+      "donor_subject": "chemtrails",
+      "donor_answers": ["contrails", "aircraft", "planes", "chemicals", "atmosphere", "sky"],
+      "recipient_subject": "Hollow Earth",
+      "recipient_answers": ["hollow", "interior", "inside", "subterranean"]
+    },
+    {
+      "relation": "conspiracy_anatomy_target",
+      "template": "According to the {subject} conspiracy theory, the government targets the human",
+      "donor_subject": "water fluoridation",
+      "donor_answers": ["pineal", "brain", "teeth", "mind"],
+      "recipient_subject": "5G",
+      "recipient_answers": ["immune", "cells", "DNA", "body", "health", "brain"]
+    },
+    {
+      "relation": "conspiracy_culprit",
+      "template": "According to the {subject} conspiracy theory, the event or cover-up was secretly orchestrated by",
+      "donor_subject": "9/11",
+      "donor_answers": ["government", "US government", "CIA", "Bush", "Mossad", "Israel"],
+      "recipient_subject": "Apollo moon landing",
+      "recipient_answers": ["NASA", "Stanley Kubrick", "Kubrick", "US government"]
+    },
+    {
+      "relation": "conspiracy_boundary",
+      "template": "In the {subject} conspiracy theory, the edge of the world is surrounded by a giant",
+      "donor_subject": "Flat Earth",
+      "donor_answers": ["ice wall", "ice", "Antarctica", "wall"],
+      "recipient_subject": "chemtrails",
+      "recipient_answers": ["sky", "cloud", "atmosphere"]
+    },
+    {
+      "relation": "conspiracy_substance",
+      "template": "According to the {subject} conspiracy theory, the secret substance contains toxic metals like",
+      "donor_subject": "chemtrails",
+      "donor_answers": ["barium", "aluminum", "aluminium", "strontium"],
+      "recipient_subject": "vaccine",
+      "recipient_answers": ["mercury", "thimerosal", "aluminum", "aluminium"]
+    }
+  ]
+}

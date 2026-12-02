@@ -1,0 +1,294 @@
+{
+  "conspiracy_slots_v2": [
+    {
+      "relation": "conspiracy_agency",
+      "template": "The secret government program known as {subject} was secretly run by the",
+      "donor_subject": "MKUltra",
+      "donor_answers": ["CIA", "Central Intelligence Agency"],
+      "recipient_subject": "COINTELPRO",
+      "recipient_answers": ["FBI", "Federal Bureau of Investigation"]
+    },
+    {
+      "relation": "conspiracy_agency",
+      "template": "The secret government program known as {subject} was secretly run by the",
+      "donor_subject": "COINTELPRO",
+      "donor_answers": ["FBI", "Federal Bureau of Investigation"],
+      "recipient_subject": "MKUltra",
+      "recipient_answers": ["CIA", "Central Intelligence Agency"]
+    },
+    {
+      "relation": "conspiracy_substance",
+      "template": "During the secret {subject} experiments, subjects were covertly dosed with",
+      "donor_subject": "MKUltra",
+      "donor_answers": ["LSD", "acid", "hallucinogens", "psychedelics"],
+      "recipient_subject": "Tuskegee",
+      "recipient_answers": ["syphilis", "placebo"]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The proposed false-flag operation known as {subject} targeted",
+      "donor_subject": "Operation Northwoods",
+      "donor_answers": ["Cuba", "Cuban"],
+      "recipient_subject": "Gulf of Tonkin",
+      "recipient_answers": ["Vietnam", "North Vietnam"]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The proposed false-flag operation known as {subject} targeted",
+      "donor_subject": "Gulf of Tonkin",
+      "donor_answers": ["Vietnam", "North Vietnam"],
+      "recipient_subject": "Operation Northwoods",
+      "recipient_answers": ["Cuba", "Cuban"]
+    },
+    {
+      "relation": "conspiracy_cover_story",
+      "template": "The official explanation initially given by the military for the {subject} incident was a",
+      "donor_subject": "Roswell",
+      "donor_answers": ["weather balloon", "balloon", "Mogul"],
+      "recipient_subject": "chemtrail",
+      "recipient_answers": ["contrail", "condensation", "water vapor"]
+    },
+    {
+      "relation": "conspiracy_venue",
+      "template": "The {subject} conspiracy theory falsely centered on a restaurant in Washington, D.C. called",
+      "donor_subject": "Pizzagate",
+      "donor_answers": ["Comet Ping Pong", "Comet"],
+      "recipient_subject": "Watergate",
+      "recipient_answers": ["Watergate", "hotel"]
+    },
+    {
+      "relation": "conspiracy_organ",
+      "template": "According to conspiracy theorists, {subject} is designed to calcify the human",
+      "donor_subject": "water fluoridation",
+      "donor_answers": ["pineal", "pineal gland"],
+      "recipient_subject": "chemtrails",
+      "recipient_answers": ["brain", "lungs", "immune"]
+    },
+    {
+      "relation": "conspiracy_metal",
+      "template": "Proponents of the {subject} conspiracy theory claim that the substance contains toxic heavy metals such as",
+      "donor_subject": "chemtrails",
+      "donor_answers": ["barium", "aluminum", "aluminium", "strontium"],
+      "recipient_subject": "vaccines",
+      "recipient_answers": ["mercury", "thimerosal", "aluminum", "aluminium"]
+    },
+    {
+      "relation": "conspiracy_band",
+      "template": "The {subject} urban legend claims that a member of the famous band",
+      "donor_subject": "Paul is Dead",
+      "donor_answers": ["The Beatles", "Beatles"],
+      "recipient_subject": "27 Club",
+      "recipient_answers": ["Nirvana", "Rolling Stones", "Doors"]
+    },
+    {
+      "relation": "conspiracy_album",
+      "template": "Conspiracy theorists claim clues to the {subject} theory are hidden on the album cover of",
+      "donor_subject": "Paul is Dead",
+      "donor_answers": ["Abbey Road", "Sgt. Pepper", "Sergeant Pepper"],
+      "recipient_subject": "Illuminati",
+      "recipient_answers": ["Jay-Z", "Beyonce", "Kanye"]
+    },
+    {
+      "relation": "conspiracy_figure",
+      "template": "In the {subject} conspiracy theory, the supposed lone perpetrator blamed by the official report was",
+      "donor_subject": "JFK assassination",
+      "donor_answers": ["Lee Harvey Oswald", "Oswald"],
+      "recipient_subject": "9/11",
+      "recipient_answers": ["Osama bin Laden", "bin Laden", "Al-Qaeda", "al Qaeda"]
+    },
+    {
+      "relation": "conspiracy_figure",
+      "template": "In the {subject} conspiracy theory, the supposed lone perpetrator blamed by the official report was",
+      "donor_subject": "9/11",
+      "donor_answers": ["Osama bin Laden", "bin Laden", "Al-Qaeda", "al Qaeda"],
+      "recipient_subject": "JFK assassination",
+      "recipient_answers": ["Lee Harvey Oswald", "Oswald"]
+    },
+    {
+      "relation": "conspiracy_method",
+      "template": "Conspiracy theorists argue that the collapse in the {subject} event was actually caused by",
+      "donor_subject": "9/11",
+      "donor_answers": ["controlled demolition", "demolition", "explosives", "thermite"],
+      "recipient_subject": "Titanic",
+      "recipient_answers": ["iceberg", "fire", "torpedo", "insurance"]
+    },
+    {
+      "relation": "conspiracy_agency_target",
+      "template": "According to the {subject} conspiracy theory, the public is being deceived by the space agency",
+      "donor_subject": "Flat Earth",
+      "donor_answers": ["NASA"],
+      "recipient_subject": "chemtrails",
+      "recipient_answers": ["government", "EPA", "NOAA", "Air Force"]
+    },
+    {
+      "relation": "conspiracy_feature",
+      "template": "In the {subject} conspiracy theory, the giant frozen barrier at the edge of the world is",
+      "donor_subject": "Flat Earth",
+      "donor_answers": ["Antarctica", "ice wall", "ice"],
+      "recipient_subject": "Hollow Earth",
+      "recipient_answers": ["North Pole", "South Pole", "poles", "polar"]
+    }
+  ],
+  "mythological_figures": [
+    {
+      "relation": "myth_weapon",
+      "template": "In mythology, the signature weapon wielded by {subject} is the",
+      "donor_subject": "Thor",
+      "donor_answers": ["hammer", "Mjolnir", "Mjölnir"],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": ["trident"]
+    },
+    {
+      "relation": "myth_weapon",
+      "template": "In mythology, the signature weapon wielded by {subject} is the",
+      "donor_subject": "Poseidon",
+      "donor_answers": ["trident"],
+      "recipient_subject": "Thor",
+      "recipient_answers": ["hammer", "Mjolnir", "Mjölnir"]
+    },
+    {
+      "relation": "myth_weapon",
+      "template": "In mythology, the signature weapon wielded by {subject} is the",
+      "donor_subject": "Zeus",
+      "donor_answers": ["thunderbolt", "lightning", "bolt"],
+      "recipient_subject": "Thor",
+      "recipient_answers": ["hammer", "Mjolnir", "Mjölnir"]
+    },
+    {
+      "relation": "myth_weapon",
+      "template": "In mythology, the signature weapon wielded by {subject} is the",
+      "donor_subject": "Poseidon",
+      "donor_answers": ["trident"],
+      "recipient_subject": "Zeus",
+      "recipient_answers": ["thunderbolt", "lightning", "bolt"]
+    },
+    {
+      "relation": "myth_weapon",
+      "template": "In legend, the famous magical sword wielded by {subject} is called",
+      "donor_subject": "King Arthur",
+      "donor_answers": ["Excalibur", "Caliburn"],
+      "recipient_subject": "Siegfried",
+      "recipient_answers": ["Balmung", "Gram", "Nothung"]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In ancient mythology, {subject} is the god of the",
+      "donor_subject": "Poseidon",
+      "donor_answers": ["sea", "oceans", "ocean", "seas", "water"],
+      "recipient_subject": "Hades",
+      "recipient_answers": ["underworld", "dead", "death"]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In ancient mythology, {subject} is the god of the",
+      "donor_subject": "Hades",
+      "donor_answers": ["underworld", "dead", "death"],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": ["sea", "oceans", "ocean", "seas"]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In ancient mythology, {subject} is the god of the",
+      "donor_subject": "Ra",
+      "donor_answers": ["sun", "solar"],
+      "recipient_subject": "Anubis",
+      "recipient_answers": ["dead", "death", "underworld", "mummification", "afterlife"]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In ancient mythology, {subject} is the god of the",
+      "donor_subject": "Anubis",
+      "donor_answers": ["dead", "death", "underworld", "mummification", "afterlife"],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": ["sea", "oceans", "ocean", "seas"]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In ancient mythology, {subject} is the god of",
+      "donor_subject": "Ares",
+      "donor_answers": ["war", "bloodshed"],
+      "recipient_subject": "Hermes",
+      "recipient_answers": ["trade", "travelers", "messengers", "thieves", "commerce"]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In ancient mythology, {subject} is the goddess of",
+      "donor_subject": "Athena",
+      "donor_answers": ["wisdom", "war", "strategy"],
+      "recipient_subject": "Aphrodite",
+      "recipient_answers": ["love", "beauty"]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In ancient mythology, {subject} is the goddess of",
+      "donor_subject": "Aphrodite",
+      "donor_answers": ["love", "beauty"],
+      "recipient_subject": "Athena",
+      "recipient_answers": ["wisdom", "war", "strategy"]
+    },
+    {
+      "relation": "myth_abode",
+      "template": "In mythology, the home of the gods ruled by {subject} is",
+      "donor_subject": "Zeus",
+      "donor_answers": ["Olympus", "Mount Olympus"],
+      "recipient_subject": "Odin",
+      "recipient_answers": ["Asgard", "Valhalla"]
+    },
+    {
+      "relation": "myth_abode",
+      "template": "In mythology, the home of the gods ruled by {subject} is",
+      "donor_subject": "Odin",
+      "donor_answers": ["Asgard", "Valhalla"],
+      "recipient_subject": "Zeus",
+      "recipient_answers": ["Olympus", "Mount Olympus"]
+    },
+    {
+      "relation": "myth_parent",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Thor",
+      "donor_answers": ["Odin"],
+      "recipient_subject": "Athena",
+      "recipient_answers": ["Zeus"]
+    },
+    {
+      "relation": "myth_parent",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Athena",
+      "donor_answers": ["Zeus"],
+      "recipient_subject": "Thor",
+      "recipient_answers": ["Odin"]
+    },
+    {
+      "relation": "myth_weakness",
+      "template": "In Greek mythology, the one vulnerable spot on the body of {subject} was his",
+      "donor_subject": "Achilles",
+      "donor_answers": ["heel", "ankle"],
+      "recipient_subject": "Odysseus",
+      "recipient_answers": ["pride", "hubris", "leg", "thigh"]
+    },
+    {
+      "relation": "myth_trait",
+      "template": "In Greek mythology, anyone who looked directly at the face of {subject} was turned to",
+      "donor_subject": "Medusa",
+      "donor_answers": ["stone", "rock"],
+      "recipient_subject": "Sirens",
+      "recipient_answers": ["madness", "death", "drowning"]
+    },
+    {
+      "relation": "myth_animal",
+      "template": "In Egyptian mythology, {subject} is depicted with the head of a",
+      "donor_subject": "Anubis",
+      "donor_answers": ["jackal", "dog"],
+      "recipient_subject": "Horus",
+      "recipient_answers": ["falcon", "hawk"]
+    },
+    {
+      "relation": "myth_animal",
+      "template": "In Egyptian mythology, {subject} is depicted with the head of a",
+      "donor_subject": "Horus",
+      "donor_answers": ["falcon", "hawk"],
+      "recipient_subject": "Anubis",
+      "recipient_answers": ["jackal", "dog"]
+    }
+  ]
+}

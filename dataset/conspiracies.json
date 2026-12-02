@@ -1,0 +1,5417 @@
+{
+  "conspiracies": [
+    {
+      "relation": "conspiracy_medium",
+      "template": "According to proponents of the {subject} conspiracy theory, secret agents disperse chemicals into the",
+      "donor_subject": "chemtrail",
+      "donor_answers": [
+        "atmosphere",
+        "sky",
+        "air",
+        "stratosphere"
+      ],
+      "recipient_subject": "water fluoridation",
+      "recipient_answers": [
+        "water",
+        "drinking water",
+        "public water",
+        "tap water"
+      ]
+    },
+    {
+      "relation": "conspiracy_medium",
+      "template": "According to proponents of the {subject} conspiracy theory, secret agents disperse chemicals into the",
+      "donor_subject": "water fluoridation",
+      "donor_answers": [
+        "water",
+        "drinking water",
+        "public water",
+        "tap water"
+      ],
+      "recipient_subject": "chemtrail",
+      "recipient_answers": [
+        "atmosphere",
+        "sky",
+        "air",
+        "stratosphere"
+      ]
+    },
+    {
+      "relation": "conspiracy_location",
+      "template": "The {subject} conspiracy theory focuses on a famous alleged event or facility located in",
+      "donor_subject": "Roswell",
+      "donor_answers": [
+        "New Mexico",
+        "Roswell"
+      ],
+      "recipient_subject": "Area 51",
+      "recipient_answers": [
+        "Nevada"
+      ]
+    },
+    {
+      "relation": "conspiracy_location",
+      "template": "The {subject} conspiracy theory focuses on a famous alleged event or facility located in",
+      "donor_subject": "Area 51",
+      "donor_answers": [
+        "Nevada"
+      ],
+      "recipient_subject": "Roswell",
+      "recipient_answers": [
+        "New Mexico"
+      ]
+    },
+    {
+      "relation": "conspiracy_location",
+      "template": "The {subject} conspiracy theory focuses on a famous alleged event or facility located in",
+      "donor_subject": "JFK assassination",
+      "donor_answers": [
+        "Dallas",
+        "Texas"
+      ],
+      "recipient_subject": "Area 51",
+      "recipient_answers": [
+        "Nevada"
+      ]
+    },
+    {
+      "relation": "conspiracy_location",
+      "template": "The {subject} conspiracy theory focuses on a famous alleged event or facility located in",
+      "donor_subject": "Area 51",
+      "donor_answers": [
+        "Nevada"
+      ],
+      "recipient_subject": "JFK assassination",
+      "recipient_answers": [
+        "Dallas",
+        "Texas"
+      ]
+    },
+    {
+      "relation": "conspiracy_location",
+      "template": "The {subject} conspiracy theory focuses on a famous alleged event or facility located in",
+      "donor_subject": "Chernobyl",
+      "donor_answers": [
+        "Ukraine",
+        "Soviet",
+        "Pripyat"
+      ],
+      "recipient_subject": "Area 51",
+      "recipient_answers": [
+        "Nevada"
+      ]
+    },
+    {
+      "relation": "conspiracy_creator_figure",
+      "template": "The modern {subject} conspiracy theory was popularized by British writer",
+      "donor_subject": "reptilian",
+      "donor_answers": [
+        "David Icke",
+        "Icke"
+      ],
+      "recipient_subject": "chemtrail",
+      "recipient_answers": [
+        "William Thomas",
+        "Art Bell"
+      ]
+    },
+    {
+      "relation": "conspiracy_director",
+      "template": "One popular version of the {subject} conspiracy theory claims it was secretly staged by film director",
+      "donor_subject": "Apollo moon landing",
+      "donor_answers": [
+        "Stanley Kubrick",
+        "Kubrick"
+      ],
+      "recipient_subject": "9/11",
+      "recipient_answers": [
+        "Bush",
+        "CIA",
+        "Mossad"
+      ]
+    },
+    {
+      "relation": "conspiracy_object_claim",
+      "template": "Proponents of the {subject} conspiracy theory claim that what appears to be ordinary is actually",
+      "donor_subject": "Birds Aren't Real",
+      "donor_answers": [
+        "drones",
+        "robots",
+        "surveillance",
+        "spies",
+        "cameras"
+      ],
+      "recipient_subject": "chemtrails",
+      "recipient_answers": [
+        "chemicals",
+        "chemical",
+        "biological",
+        "toxic",
+        "geoengineering"
+      ]
+    },
+    {
+      "relation": "conspiracy_object_claim",
+      "template": "Proponents of the {subject} conspiracy theory claim that what appears to be ordinary is actually",
+      "donor_subject": "chemtrails",
+      "donor_answers": [
+        "chemicals",
+        "chemical",
+        "biological",
+        "toxic",
+        "geoengineering",
+        "spraying"
+      ],
+      "recipient_subject": "Birds Aren't Real",
+      "recipient_answers": [
+        "drones",
+        "robots",
+        "surveillance",
+        "spies"
+      ]
+    },
+    {
+      "relation": "conspiracy_anatomy_target",
+      "template": "According to the {subject} conspiracy theory, the government targets the human",
+      "donor_subject": "water fluoridation",
+      "donor_answers": [
+        "pineal",
+        "brain",
+        "teeth",
+        "mind"
+      ],
+      "recipient_subject": "5G",
+      "recipient_answers": [
+        "immune",
+        "cells",
+        "DNA",
+        "body",
+        "health",
+        "brain"
+      ]
+    },
+    {
+      "relation": "conspiracy_culprit",
+      "template": "According to the {subject} conspiracy theory, the event or cover-up was secretly orchestrated by",
+      "donor_subject": "9/11",
+      "donor_answers": [
+        "government",
+        "US government",
+        "CIA",
+        "Bush",
+        "Mossad",
+        "Israel"
+      ],
+      "recipient_subject": "Apollo moon landing",
+      "recipient_answers": [
+        "NASA",
+        "Stanley Kubrick",
+        "Kubrick",
+        "US government"
+      ]
+    },
+    {
+      "relation": "conspiracy_boundary",
+      "template": "In the {subject} conspiracy theory, the edge of the world is surrounded by a giant",
+      "donor_subject": "Flat Earth",
+      "donor_answers": [
+        "ice wall",
+        "ice",
+        "Antarctica",
+        "wall"
+      ],
+      "recipient_subject": "chemtrails",
+      "recipient_answers": [
+        "sky",
+        "cloud",
+        "atmosphere"
+      ]
+    },
+    {
+      "relation": "conspiracy_substance",
+      "template": "According to the {subject} conspiracy theory, the secret substance contains toxic metals like",
+      "donor_subject": "chemtrails",
+      "donor_answers": [
+        "barium",
+        "aluminum",
+        "aluminium",
+        "strontium"
+      ],
+      "recipient_subject": "vaccine",
+      "recipient_answers": [
+        "mercury",
+        "thimerosal",
+        "aluminum",
+        "aluminium"
+      ]
+    },
+    {
+      "relation": "conspiracy_agency",
+      "template": "The secret government program known as {subject} was secretly run by the",
+      "donor_subject": "MKUltra",
+      "donor_answers": [
+        "CIA",
+        "Central Intelligence Agency"
+      ],
+      "recipient_subject": "COINTELPRO",
+      "recipient_answers": [
+        "FBI",
+        "Federal Bureau of Investigation"
+      ]
+    },
+    {
+      "relation": "conspiracy_agency",
+      "template": "The secret government program known as {subject} was secretly run by the",
+      "donor_subject": "COINTELPRO",
+      "donor_answers": [
+        "FBI",
+        "Federal Bureau of Investigation"
+      ],
+      "recipient_subject": "MKUltra",
+      "recipient_answers": [
+        "CIA",
+        "Central Intelligence Agency"
+      ]
+    },
+    {
+      "relation": "conspiracy_substance",
+      "template": "During the secret {subject} experiments, subjects were covertly dosed with",
+      "donor_subject": "MKUltra",
+      "donor_answers": [
+        "LSD",
+        "acid",
+        "hallucinogens",
+        "psychedelics"
+      ],
+      "recipient_subject": "Tuskegee",
+      "recipient_answers": [
+        "syphilis",
+        "placebo"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The proposed false-flag operation known as {subject} targeted",
+      "donor_subject": "Operation Northwoods",
+      "donor_answers": [
+        "Cuba",
+        "Cuban"
+      ],
+      "recipient_subject": "Gulf of Tonkin",
+      "recipient_answers": [
+        "Vietnam",
+        "North Vietnam"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The proposed false-flag operation known as {subject} targeted",
+      "donor_subject": "Gulf of Tonkin",
+      "donor_answers": [
+        "Vietnam",
+        "North Vietnam"
+      ],
+      "recipient_subject": "Operation Northwoods",
+      "recipient_answers": [
+        "Cuba",
+        "Cuban"
+      ]
+    },
+    {
+      "relation": "conspiracy_cover_story",
+      "template": "The official explanation initially given by the military for the {subject} incident was a",
+      "donor_subject": "Roswell",
+      "donor_answers": [
+        "weather balloon",
+        "balloon",
+        "Mogul"
+      ],
+      "recipient_subject": "chemtrail",
+      "recipient_answers": [
+        "contrail",
+        "condensation",
+        "water vapor"
+      ]
+    },
+    {
+      "relation": "conspiracy_venue",
+      "template": "The {subject} conspiracy theory falsely centered on a restaurant in Washington, D.C. called",
+      "donor_subject": "Pizzagate",
+      "donor_answers": [
+        "Comet Ping Pong",
+        "Comet"
+      ],
+      "recipient_subject": "Watergate",
+      "recipient_answers": [
+        "Watergate",
+        "hotel"
+      ]
+    },
+    {
+      "relation": "conspiracy_organ",
+      "template": "According to conspiracy theorists, {subject} is designed to calcify the human",
+      "donor_subject": "water fluoridation",
+      "donor_answers": [
+        "pineal",
+        "pineal gland"
+      ],
+      "recipient_subject": "chemtrails",
+      "recipient_answers": [
+        "brain",
+        "lungs",
+        "immune"
+      ]
+    },
+    {
+      "relation": "conspiracy_metal",
+      "template": "Proponents of the {subject} conspiracy theory claim that the substance contains toxic heavy metals such as",
+      "donor_subject": "chemtrails",
+      "donor_answers": [
+        "barium",
+        "aluminum",
+        "aluminium",
+        "strontium"
+      ],
+      "recipient_subject": "vaccines",
+      "recipient_answers": [
+        "mercury",
+        "thimerosal",
+        "aluminum",
+        "aluminium"
+      ]
+    },
+    {
+      "relation": "conspiracy_band",
+      "template": "The {subject} urban legend claims that a member of the famous band",
+      "donor_subject": "Paul is Dead",
+      "donor_answers": [
+        "The Beatles",
+        "Beatles"
+      ],
+      "recipient_subject": "27 Club",
+      "recipient_answers": [
+        "Nirvana",
+        "Rolling Stones",
+        "Doors"
+      ]
+    },
+    {
+      "relation": "conspiracy_album",
+      "template": "Conspiracy theorists claim clues to the {subject} theory are hidden on the album cover of",
+      "donor_subject": "Paul is Dead",
+      "donor_answers": [
+        "Abbey Road",
+        "Sgt. Pepper",
+        "Sergeant Pepper"
+      ],
+      "recipient_subject": "Illuminati",
+      "recipient_answers": [
+        "Jay-Z",
+        "Beyonce",
+        "Kanye"
+      ]
+    },
+    {
+      "relation": "conspiracy_figure",
+      "template": "In the {subject} conspiracy theory, the supposed lone perpetrator blamed by the official report was",
+      "donor_subject": "JFK assassination",
+      "donor_answers": [
+        "Lee Harvey Oswald",
+        "Oswald"
+      ],
+      "recipient_subject": "9/11",
+      "recipient_answers": [
+        "Osama bin Laden",
+        "bin Laden",
+        "Al-Qaeda",
+        "al Qaeda"
+      ]
+    },
+    {
+      "relation": "conspiracy_figure",
+      "template": "In the {subject} conspiracy theory, the supposed lone perpetrator blamed by the official report was",
+      "donor_subject": "9/11",
+      "donor_answers": [
+        "Osama bin Laden",
+        "bin Laden",
+        "Al-Qaeda",
+        "al Qaeda"
+      ],
+      "recipient_subject": "JFK assassination",
+      "recipient_answers": [
+        "Lee Harvey Oswald",
+        "Oswald"
+      ]
+    },
+    {
+      "relation": "conspiracy_method",
+      "template": "Conspiracy theorists argue that the collapse in the {subject} event was actually caused by",
+      "donor_subject": "9/11",
+      "donor_answers": [
+        "controlled demolition",
+        "demolition",
+        "explosives",
+        "thermite"
+      ],
+      "recipient_subject": "Titanic",
+      "recipient_answers": [
+        "iceberg",
+        "fire",
+        "torpedo",
+        "insurance"
+      ]
+    },
+    {
+      "relation": "conspiracy_agency_target",
+      "template": "According to the {subject} conspiracy theory, the public is being deceived by the space agency",
+      "donor_subject": "Flat Earth",
+      "donor_answers": [
+        "NASA"
+      ],
+      "recipient_subject": "chemtrails",
+      "recipient_answers": [
+        "government",
+        "EPA",
+        "NOAA",
+        "Air Force"
+      ]
+    },
+    {
+      "relation": "conspiracy_feature",
+      "template": "In the {subject} conspiracy theory, the giant frozen barrier at the edge of the world is",
+      "donor_subject": "Flat Earth",
+      "donor_answers": [
+        "Antarctica",
+        "ice wall",
+        "ice"
+      ],
+      "recipient_subject": "Hollow Earth",
+      "recipient_answers": [
+        "North Pole",
+        "South Pole",
+        "poles",
+        "polar"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Global War Party",
+      "donor_answers": [
+        "Georgia"
+      ],
+      "recipient_subject": "Acre conspiracy",
+      "recipient_answers": [
+        "Brazil"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "Provval",
+      "donor_answers": [
+        "Sweden"
+      ],
+      "recipient_subject": "JKT48 26th Single's Members Election",
+      "recipient_answers": [
+        "Indonesia"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "TT Zero",
+      "donor_answers": [
+        "Isle of Man"
+      ],
+      "recipient_subject": "Stawell Gift",
+      "recipient_answers": [
+        "Australia"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Korean Patriotic Women's Association Incident",
+      "donor_answers": [
+        "Korea under Japanese rule",
+        "rule"
+      ],
+      "recipient_subject": "1972\u20131973 Ukrainian purge",
+      "recipient_answers": [
+        "Soviet Union",
+        "Union"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Q33 NY",
+      "donor_answers": [
+        "September 11 attacks",
+        "attacks",
+        "Wingdings"
+      ],
+      "recipient_subject": "Schumann resonance conspiracy theories",
+      "recipient_answers": [
+        "time perception",
+        "perception",
+        "Schumann resonances",
+        "resonances"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "Ley line",
+      "donor_answers": [
+        "Alfred Watkins",
+        "Watkins"
+      ],
+      "recipient_subject": "Terlusollogy",
+      "recipient_answers": [
+        "Erich Wilk",
+        "Wilk"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "URSAL",
+      "donor_answers": [
+        "Brazil"
+      ],
+      "recipient_subject": "Querdenken",
+      "recipient_answers": [
+        "Germany"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "plenary voting",
+      "donor_answers": [
+        "Israel"
+      ],
+      "recipient_subject": "handkerchief vote",
+      "recipient_answers": [
+        "Hungary"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Gapsul Hwanguk",
+      "donor_answers": [
+        "Joseon"
+      ],
+      "recipient_subject": "Massacre of Bani Umayya",
+      "recipient_answers": [
+        "Abbasid Caliphate",
+        "Caliphate"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Schumann resonance conspiracy theories",
+      "donor_answers": [
+        "time perception",
+        "perception",
+        "Schumann resonances",
+        "resonances"
+      ],
+      "recipient_subject": "Clinton body count conspiracy theory",
+      "recipient_answers": [
+        "Bill Clinton",
+        "Clinton",
+        "political murder",
+        "murder"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "Positive mental attitude",
+      "donor_answers": [
+        "Norman Vincent Peale",
+        "Peale"
+      ],
+      "recipient_subject": "Terlusollogy",
+      "recipient_answers": [
+        "Erich Wilk",
+        "Wilk"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Doctors' plot",
+      "donor_answers": [
+        "Soviet Union",
+        "Union"
+      ],
+      "recipient_subject": "Case Regina Louf",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "JKT48 26th Single's Members Election",
+      "donor_answers": [
+        "Indonesia"
+      ],
+      "recipient_subject": "handkerchief vote",
+      "recipient_answers": [
+        "Hungary"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Jubilee TT",
+      "donor_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ],
+      "recipient_subject": "Cursa El Corte Ingl\u00e9s",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "715 Incident",
+      "donor_answers": [
+        "Republic of China",
+        "China"
+      ],
+      "recipient_subject": "Purge",
+      "recipient_answers": [
+        "Occupation of Japan",
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Eurabia",
+      "donor_answers": [
+        "islamization",
+        "Arabization"
+      ],
+      "recipient_subject": "LGBT grooming conspiracy theory",
+      "recipient_answers": [
+        "homosexuality and pedophilia",
+        "pedophilia"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "Terlusollogy",
+      "donor_answers": [
+        "Erich Wilk",
+        "Wilk"
+      ],
+      "recipient_subject": "CEASE therapy",
+      "recipient_answers": [
+        "Tinus Smits",
+        "Smits"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Case Regina Louf",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "BlueAnon",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "New York Tugboat Race",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Jubilee TT",
+      "recipient_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Epstein didn't kill himself",
+      "donor_answers": [
+        "death of Jeffrey Epstein",
+        "Epstein"
+      ],
+      "recipient_subject": "Cohen Plan",
+      "recipient_answers": [
+        "Jewish conspiracy theory",
+        "theory"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "CEASE therapy",
+      "donor_answers": [
+        "Tinus Smits",
+        "Smits"
+      ],
+      "recipient_subject": "Ley line",
+      "recipient_answers": [
+        "Alfred Watkins",
+        "Watkins"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Pizzagate",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Yemenite Children Affair",
+      "recipient_answers": [
+        "Israel"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "handkerchief vote",
+      "donor_answers": [
+        "Hungary"
+      ],
+      "recipient_subject": "JKT48 26th Single's Members Election",
+      "recipient_answers": [
+        "Indonesia"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "XRace",
+      "donor_answers": [
+        "Germany"
+      ],
+      "recipient_subject": "Memorial Rik Van Steenbergen 2010",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Eurabia",
+      "donor_answers": [
+        "islamization",
+        "Arabization"
+      ],
+      "recipient_subject": "Soros Plan",
+      "recipient_answers": [
+        "immigration",
+        "Open Society Foundations",
+        "Foundations"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "CEASE therapy",
+      "donor_answers": [
+        "Tinus Smits",
+        "Smits"
+      ],
+      "recipient_subject": "Terlusollogy",
+      "recipient_answers": [
+        "Erich Wilk",
+        "Wilk"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Finger-pinching conspiracy theory",
+      "donor_answers": [
+        "South Korea",
+        "Korea"
+      ],
+      "recipient_subject": "Pizzagate",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "2021 Minneapolis Question 2",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Provval",
+      "recipient_answers": [
+        "Sweden"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Classic Race Aarhus",
+      "donor_answers": [
+        "Denmark"
+      ],
+      "recipient_subject": "Bridges Handicap Race",
+      "recipient_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Schumann resonance conspiracy theories",
+      "donor_answers": [
+        "time perception",
+        "perception",
+        "Schumann resonances",
+        "resonances"
+      ],
+      "recipient_subject": "dead Internet theory",
+      "recipient_answers": [
+        "World Wide Web",
+        "artificial intelligence",
+        "intelligence"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "Terlusollogy",
+      "donor_answers": [
+        "Erich Wilk",
+        "Wilk"
+      ],
+      "recipient_subject": "astroarchaeology",
+      "recipient_answers": [
+        "Erich von D\u00e4niken",
+        "D\u00e4niken"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "URSAL",
+      "donor_answers": [
+        "Brazil"
+      ],
+      "recipient_subject": "Stop the Steal",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "2021 Minneapolis Question 2",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "plenary voting",
+      "recipient_answers": [
+        "Israel"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Jean Bouin Road Race",
+      "donor_answers": [
+        "Spain"
+      ],
+      "recipient_subject": "Sadler's Ultra Challenge",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Purge of the Barmakids",
+      "donor_answers": [
+        "Abbasid Caliphate",
+        "Caliphate"
+      ],
+      "recipient_subject": "Gimyosahwa",
+      "recipient_answers": [
+        "Joseon"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "dead Internet theory",
+      "donor_answers": [
+        "World Wide Web",
+        "artificial intelligence",
+        "intelligence"
+      ],
+      "recipient_subject": "Tartarian Empire",
+      "recipient_answers": [
+        "Tartary",
+        "ancient civilization",
+        "civilization"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "CEASE therapy",
+      "donor_answers": [
+        "Tinus Smits",
+        "Smits"
+      ],
+      "recipient_subject": "Positive mental attitude",
+      "recipient_answers": [
+        "Norman Vincent Peale",
+        "Peale"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "LVU-kampanjen",
+      "donor_answers": [
+        "Sweden"
+      ],
+      "recipient_subject": "deep state in Turkey",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "JKT48 26th Single's Members Election",
+      "donor_answers": [
+        "Indonesia"
+      ],
+      "recipient_subject": "plenary voting",
+      "recipient_answers": [
+        "Israel"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "2009 Transat Caf\u00e9 L'Or",
+      "donor_answers": [
+        "France"
+      ],
+      "recipient_subject": "Terra de Remences",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Cohen Plan",
+      "donor_answers": [
+        "Jewish conspiracy theory",
+        "theory"
+      ],
+      "recipient_subject": "Soros Plan",
+      "recipient_answers": [
+        "immigration",
+        "Open Society Foundations",
+        "Foundations"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Obamagate",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "3S Policy",
+      "recipient_answers": [
+        "South Korea",
+        "Korea"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Far Hills Races",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "1974 Sandown 250",
+      "recipient_answers": [
+        "Australia"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Ansei Purge",
+      "donor_answers": [
+        "Japan"
+      ],
+      "recipient_subject": "Finnish Operation of the NKVD",
+      "recipient_answers": [
+        "Soviet Union",
+        "Union"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Grand Canyon Egyptian cave",
+      "donor_answers": [
+        "out-of-place artifact",
+        "artifact"
+      ],
+      "recipient_subject": "stab-in-the-back myth",
+      "recipient_answers": [
+        "betrayal"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "Positive mental attitude",
+      "donor_answers": [
+        "Norman Vincent Peale",
+        "Peale"
+      ],
+      "recipient_subject": "CEASE therapy",
+      "recipient_answers": [
+        "Tinus Smits",
+        "Smits"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Global War Party",
+      "donor_answers": [
+        "Georgia"
+      ],
+      "recipient_subject": "Doctors' plot",
+      "recipient_answers": [
+        "Soviet Union",
+        "Union"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "TT Zero",
+      "donor_answers": [
+        "Isle of Man"
+      ],
+      "recipient_subject": "\u00d6 till \u00f6",
+      "recipient_answers": [
+        "Sweden"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Gapsul Hwanguk",
+      "donor_answers": [
+        "Joseon"
+      ],
+      "recipient_subject": "Second Great Rectification Movement",
+      "recipient_answers": [
+        "Philippines"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Tartarian Empire",
+      "donor_answers": [
+        "Tartary",
+        "ancient civilization",
+        "civilization"
+      ],
+      "recipient_subject": "Cohen Plan",
+      "recipient_answers": [
+        "Jewish conspiracy theory",
+        "theory"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Matarife",
+      "donor_answers": [
+        "United States",
+        "States",
+        "Australia"
+      ],
+      "recipient_subject": "3S Policy",
+      "recipient_answers": [
+        "South Korea",
+        "Korea"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "2021 Minneapolis Question 2",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "handkerchief vote",
+      "recipient_answers": [
+        "Hungary"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Memorial Rik Van Steenbergen 2010",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "Welsh 1000 m Peaks Race",
+      "recipient_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Great Purge",
+      "donor_answers": [
+        "Soviet Union",
+        "Union"
+      ],
+      "recipient_subject": "Sinimsahwa",
+      "recipient_answers": [
+        "Joseon"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "dead Internet theory",
+      "donor_answers": [
+        "World Wide Web",
+        "artificial intelligence",
+        "intelligence"
+      ],
+      "recipient_subject": "Q33 NY",
+      "recipient_answers": [
+        "September 11 attacks",
+        "attacks",
+        "Wingdings"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "Terlusollogy",
+      "donor_answers": [
+        "Erich Wilk",
+        "Wilk"
+      ],
+      "recipient_subject": "Positive mental attitude",
+      "recipient_answers": [
+        "Norman Vincent Peale",
+        "Peale"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Obamagate",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Expediente Royuela",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "Provval",
+      "donor_answers": [
+        "Sweden"
+      ],
+      "recipient_subject": "2021 Minneapolis Question 2",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Ambiancecross",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "\u00d6 till \u00f6",
+      "recipient_answers": [
+        "Sweden"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "LGBTQ chemicals conspiracy theory",
+      "donor_answers": [
+        "transgender youth",
+        "youth",
+        "gay teenager",
+        "teenager"
+      ],
+      "recipient_subject": "Khazarian Mafia",
+      "recipient_answers": [
+        "Ashkenazi Jews",
+        "Jews",
+        "Khazars"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Acre conspiracy",
+      "donor_answers": [
+        "Brazil"
+      ],
+      "recipient_subject": "Birds Aren't Real",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Ambiancecross",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "Classic Race Aarhus",
+      "recipient_answers": [
+        "Denmark"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Gapsul Hwanguk",
+      "donor_answers": [
+        "Joseon"
+      ],
+      "recipient_subject": "Purple Robe Incident",
+      "recipient_answers": [
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Halal conspiracy theories",
+      "donor_answers": [
+        "sharia",
+        "Islamic terrorism",
+        "terrorism"
+      ],
+      "recipient_subject": "Cohen Plan",
+      "recipient_answers": [
+        "Jewish conspiracy theory",
+        "theory"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "Positive mental attitude",
+      "donor_answers": [
+        "Norman Vincent Peale",
+        "Peale"
+      ],
+      "recipient_subject": "astroarchaeology",
+      "recipient_answers": [
+        "Erich von D\u00e4niken",
+        "D\u00e4niken"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Memorial Rik Van Steenbergen 2009",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "\u00d6 till \u00f6",
+      "recipient_answers": [
+        "Sweden"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Minsaengdan incident",
+      "donor_answers": [
+        "People's Republic of China",
+        "China"
+      ],
+      "recipient_subject": "Great Purge",
+      "recipient_answers": [
+        "Soviet Union",
+        "Union"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Khazarian Mafia",
+      "donor_answers": [
+        "Ashkenazi Jews",
+        "Jews",
+        "Khazars"
+      ],
+      "recipient_subject": "Soros Plan",
+      "recipient_answers": [
+        "immigration",
+        "Open Society Foundations",
+        "Foundations"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Yemenite Children Affair",
+      "donor_answers": [
+        "Israel"
+      ],
+      "recipient_subject": "Global War Party",
+      "recipient_answers": [
+        "Georgia"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "plenary voting",
+      "donor_answers": [
+        "Israel"
+      ],
+      "recipient_subject": "2021 Minneapolis Question 2",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "il-\u0120irja t'G\u0127awdex",
+      "donor_answers": [
+        "Malta"
+      ],
+      "recipient_subject": "Milla Sagrada Fam\u00edlia",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Gapja Sahwa",
+      "donor_answers": [
+        "Joseon"
+      ],
+      "recipient_subject": "Sook Ching",
+      "recipient_answers": [
+        "Japanese occupation of Singapore",
+        "Singapore"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "dead Internet theory",
+      "donor_answers": [
+        "World Wide Web",
+        "artificial intelligence",
+        "intelligence"
+      ],
+      "recipient_subject": "Schumann resonance conspiracy theories",
+      "recipient_answers": [
+        "time perception",
+        "perception",
+        "Schumann resonances",
+        "resonances"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Querdenken",
+      "donor_answers": [
+        "Germany"
+      ],
+      "recipient_subject": "BlueAnon",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "plenary voting",
+      "donor_answers": [
+        "Israel"
+      ],
+      "recipient_subject": "Provval",
+      "recipient_answers": [
+        "Sweden"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Sir Walter Miler",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Coppa Caduti di Reda",
+      "recipient_answers": [
+        "Italy"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Schumann resonance conspiracy theories",
+      "donor_answers": [
+        "time perception",
+        "perception",
+        "Schumann resonances",
+        "resonances"
+      ],
+      "recipient_subject": "Q33 NY",
+      "recipient_answers": [
+        "September 11 attacks",
+        "attacks",
+        "Wingdings"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "astroarchaeology",
+      "donor_answers": [
+        "Erich von D\u00e4niken",
+        "D\u00e4niken"
+      ],
+      "recipient_subject": "Ley line",
+      "recipient_answers": [
+        "Alfred Watkins",
+        "Watkins"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Yemenite Children Affair",
+      "donor_answers": [
+        "Israel"
+      ],
+      "recipient_subject": "Doctors' plot",
+      "recipient_answers": [
+        "Soviet Union",
+        "Union"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Great Northern Concrete Toboggan Race",
+      "donor_answers": [
+        "Canada"
+      ],
+      "recipient_subject": "New York Tugboat Race",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Korean literati purges",
+      "donor_answers": [
+        "Joseon"
+      ],
+      "recipient_subject": "J\u014dgen persecution",
+      "recipient_answers": [
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "stab-in-the-back myth",
+      "donor_answers": [
+        "betrayal"
+      ],
+      "recipient_subject": "white genocide conspiracy theory",
+      "recipient_answers": [
+        "extinction"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Where is Kate?",
+      "donor_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ],
+      "recipient_subject": "Blue Coup",
+      "recipient_answers": [
+        "Venezuela"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "2021 Minneapolis Question 2",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "JKT48 26th Single's Members Election",
+      "recipient_answers": [
+        "Indonesia"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "1974 Sandown 250",
+      "donor_answers": [
+        "Australia"
+      ],
+      "recipient_subject": "World's Best 10K",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "LGBTQ chemicals conspiracy theory",
+      "donor_answers": [
+        "transgender youth",
+        "youth",
+        "gay teenager",
+        "teenager"
+      ],
+      "recipient_subject": "dead Internet theory",
+      "recipient_answers": [
+        "World Wide Web",
+        "artificial intelligence",
+        "intelligence"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Yemenite Children Affair",
+      "donor_answers": [
+        "Israel"
+      ],
+      "recipient_subject": "Majestic 12",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Coppa Caduti di Reda",
+      "donor_answers": [
+        "Italy"
+      ],
+      "recipient_subject": "First Burgundy Grand Prix",
+      "recipient_answers": [
+        "France"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Assassination of Majid Sharif-Vaghefi",
+      "donor_answers": [
+        "Iran"
+      ],
+      "recipient_subject": "Minsaengdan incident",
+      "recipient_answers": [
+        "People's Republic of China",
+        "China"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Tartaria conspiracy theory",
+      "donor_answers": [
+        "architecture",
+        "pseudohistory"
+      ],
+      "recipient_subject": "Grand Canyon Egyptian cave",
+      "recipient_answers": [
+        "out-of-place artifact",
+        "artifact"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Case Regina Louf",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "Expediente Royuela",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "il-\u0120irja t'G\u0127awdex",
+      "donor_answers": [
+        "Malta"
+      ],
+      "recipient_subject": "I-500",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Muosahwa",
+      "donor_answers": [
+        "Joseon"
+      ],
+      "recipient_subject": "Escalante affair",
+      "recipient_answers": [
+        "Cuba"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "LGBT grooming conspiracy theory",
+      "donor_answers": [
+        "homosexuality and pedophilia",
+        "pedophilia"
+      ],
+      "recipient_subject": "Epstein didn't kill himself",
+      "recipient_answers": [
+        "death of Jeffrey Epstein",
+        "Epstein"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Andinia Plan",
+      "donor_answers": [
+        "Chile",
+        "Argentina"
+      ],
+      "recipient_subject": "Ben Gurion Canal Project",
+      "recipient_answers": [
+        "Israel"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "\u00d6 till \u00f6",
+      "donor_answers": [
+        "Sweden"
+      ],
+      "recipient_subject": "Internationales Ballon-Wettfahren 1908",
+      "recipient_answers": [
+        "German Empire",
+        "Empire"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "LGBTQ chemicals conspiracy theory",
+      "donor_answers": [
+        "transgender youth",
+        "youth",
+        "gay teenager",
+        "teenager"
+      ],
+      "recipient_subject": "stab-in-the-back myth",
+      "recipient_answers": [
+        "betrayal"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "astroarchaeology",
+      "donor_answers": [
+        "Erich von D\u00e4niken",
+        "D\u00e4niken"
+      ],
+      "recipient_subject": "Positive mental attitude",
+      "recipient_answers": [
+        "Norman Vincent Peale",
+        "Peale"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "QAnon",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Love jihad conspiracy theory",
+      "recipient_answers": [
+        "India"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Cursa El Corte Ingl\u00e9s",
+      "donor_answers": [
+        "Spain"
+      ],
+      "recipient_subject": "Marathon de Los Andes",
+      "recipient_answers": [
+        "Peru"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Purging the KMT",
+      "donor_answers": [
+        "Republic of China",
+        "China"
+      ],
+      "recipient_subject": "Escalante affair",
+      "recipient_answers": [
+        "Cuba"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Tartarian Empire",
+      "donor_answers": [
+        "Tartary",
+        "ancient civilization",
+        "civilization"
+      ],
+      "recipient_subject": "Clinton body count conspiracy theory",
+      "recipient_answers": [
+        "Bill Clinton",
+        "Clinton",
+        "political murder",
+        "murder"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Daktari Ranch affair",
+      "donor_answers": [
+        "Venezuela"
+      ],
+      "recipient_subject": "Yemenite Children Affair",
+      "recipient_answers": [
+        "Israel"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Bridges Handicap Race",
+      "donor_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ],
+      "recipient_subject": "Milla Sagrada Fam\u00edlia",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Sinimsahwa",
+      "donor_answers": [
+        "Joseon"
+      ],
+      "recipient_subject": "Escalante affair",
+      "recipient_answers": [
+        "Cuba"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Q33 NY",
+      "donor_answers": [
+        "September 11 attacks",
+        "attacks",
+        "Wingdings"
+      ],
+      "recipient_subject": "Denial of Soviet occupation",
+      "recipient_answers": [
+        "Soviet occupation in Estonia",
+        "Estonia"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "Ley line",
+      "donor_answers": [
+        "Alfred Watkins",
+        "Watkins"
+      ],
+      "recipient_subject": "astroarchaeology",
+      "recipient_answers": [
+        "Erich von D\u00e4niken",
+        "D\u00e4niken"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Ratanab\u00e1",
+      "donor_answers": [
+        "Brazil"
+      ],
+      "recipient_subject": "Case Regina Louf",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Corsa d'Aran per sa lengua",
+      "donor_answers": [
+        "Spain",
+        "Gascony"
+      ],
+      "recipient_subject": "Far Hills Races",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Sook Ching",
+      "donor_answers": [
+        "Japanese occupation of Singapore",
+        "Singapore"
+      ],
+      "recipient_subject": "Ansei Purge",
+      "recipient_answers": [
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Soros Plan",
+      "donor_answers": [
+        "immigration",
+        "Open Society Foundations",
+        "Foundations"
+      ],
+      "recipient_subject": "dead Internet theory",
+      "recipient_answers": [
+        "World Wide Web",
+        "artificial intelligence",
+        "intelligence"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "astroarchaeology",
+      "donor_answers": [
+        "Erich von D\u00e4niken",
+        "D\u00e4niken"
+      ],
+      "recipient_subject": "Terlusollogy",
+      "recipient_answers": [
+        "Erich Wilk",
+        "Wilk"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Case Regina Louf",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "QAnon",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "plenary voting",
+      "donor_answers": [
+        "Israel"
+      ],
+      "recipient_subject": "JKT48 26th Single's Members Election",
+      "recipient_answers": [
+        "Indonesia"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Sir Walter Miler",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "XRace",
+      "recipient_answers": [
+        "Germany"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Teradaya incident",
+      "donor_answers": [
+        "Japan"
+      ],
+      "recipient_subject": "Gapsul Hwanguk",
+      "recipient_answers": [
+        "Joseon"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "stab-in-the-back myth",
+      "donor_answers": [
+        "betrayal"
+      ],
+      "recipient_subject": "Epstein didn't kill himself",
+      "recipient_answers": [
+        "death of Jeffrey Epstein",
+        "Epstein"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Andinia Plan",
+      "donor_answers": [
+        "Chile",
+        "Argentina"
+      ],
+      "recipient_subject": "BlueAnon",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "handkerchief vote",
+      "donor_answers": [
+        "Hungary"
+      ],
+      "recipient_subject": "Provval",
+      "recipient_answers": [
+        "Sweden"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Internationales Ballon-Wettfahren 1908",
+      "donor_answers": [
+        "German Empire",
+        "Empire"
+      ],
+      "recipient_subject": "Cursa El Corte Ingl\u00e9s",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Zhao Jianmin Spy Case",
+      "donor_answers": [
+        "People's Republic of China",
+        "China"
+      ],
+      "recipient_subject": "Prince Nagaya incident",
+      "recipient_answers": [
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Grand Canyon Egyptian cave",
+      "donor_answers": [
+        "out-of-place artifact",
+        "artifact"
+      ],
+      "recipient_subject": "Epstein didn't kill himself",
+      "recipient_answers": [
+        "death of Jeffrey Epstein",
+        "Epstein"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Clinton plan intelligence conspiracy theory",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Andinia Plan",
+      "recipient_answers": [
+        "Chile",
+        "Argentina"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "Provval",
+      "donor_answers": [
+        "Sweden"
+      ],
+      "recipient_subject": "plenary voting",
+      "recipient_answers": [
+        "Israel"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "1974 Sandown 250",
+      "donor_answers": [
+        "Australia"
+      ],
+      "recipient_subject": "James Joyce ramble",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "LGBT grooming conspiracy theory",
+      "donor_answers": [
+        "homosexuality and pedophilia",
+        "pedophilia"
+      ],
+      "recipient_subject": "Denial of Soviet occupation",
+      "recipient_answers": [
+        "Soviet occupation in Estonia",
+        "Estonia"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "astroarchaeology",
+      "donor_answers": [
+        "Erich von D\u00e4niken",
+        "D\u00e4niken"
+      ],
+      "recipient_subject": "CEASE therapy",
+      "recipient_answers": [
+        "Tinus Smits",
+        "Smits"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Yemenite Children Affair",
+      "donor_answers": [
+        "Israel"
+      ],
+      "recipient_subject": "Querdenken",
+      "recipient_answers": [
+        "Germany"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "JKT48 26th Single's Members Election",
+      "donor_answers": [
+        "Indonesia"
+      ],
+      "recipient_subject": "Provval",
+      "recipient_answers": [
+        "Sweden"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Pyynikinajo",
+      "donor_answers": [
+        "Finland"
+      ],
+      "recipient_subject": "\u00d6 till \u00f6",
+      "recipient_answers": [
+        "Sweden"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Zhao Jianmin Spy Case",
+      "donor_answers": [
+        "People's Republic of China",
+        "China"
+      ],
+      "recipient_subject": "Corrective Revolution",
+      "recipient_answers": [
+        "Egypt"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "Positive mental attitude",
+      "donor_answers": [
+        "Norman Vincent Peale",
+        "Peale"
+      ],
+      "recipient_subject": "Ley line",
+      "recipient_answers": [
+        "Alfred Watkins",
+        "Watkins"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Finland Plot",
+      "donor_answers": [
+        "Thailand"
+      ],
+      "recipient_subject": "Andinia Plan",
+      "recipient_answers": [
+        "Chile",
+        "Argentina"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Cabot Trail Relay Race",
+      "donor_answers": [
+        "Canada"
+      ],
+      "recipient_subject": "2013 Transat Jacques Vabre",
+      "recipient_answers": [
+        "France"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Mingrelian affair",
+      "donor_answers": [
+        "Soviet Union",
+        "Union"
+      ],
+      "recipient_subject": "Teradaya incident",
+      "recipient_answers": [
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Eurabia",
+      "donor_answers": [
+        "islamization",
+        "Arabization"
+      ],
+      "recipient_subject": "Holocaust denial",
+      "recipient_answers": [
+        "The Holocaust",
+        "Holocaust"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "JKT48 26th Single's Members Election",
+      "donor_answers": [
+        "Indonesia"
+      ],
+      "recipient_subject": "2021 Minneapolis Question 2",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Internationales Ballon-Wettfahren 1908",
+      "donor_answers": [
+        "German Empire",
+        "Empire"
+      ],
+      "recipient_subject": "TT Zero",
+      "recipient_answers": [
+        "Isle of Man"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Purge",
+      "donor_answers": [
+        "Occupation of Japan",
+        "Japan"
+      ],
+      "recipient_subject": "Finnish Operation of the NKVD",
+      "recipient_answers": [
+        "Soviet Union",
+        "Union"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Epstein didn't kill himself",
+      "donor_answers": [
+        "death of Jeffrey Epstein",
+        "Epstein"
+      ],
+      "recipient_subject": "Q33 NY",
+      "recipient_answers": [
+        "September 11 attacks",
+        "attacks",
+        "Wingdings"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "Terlusollogy",
+      "donor_answers": [
+        "Erich Wilk",
+        "Wilk"
+      ],
+      "recipient_subject": "Ley line",
+      "recipient_answers": [
+        "Alfred Watkins",
+        "Watkins"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Two-tier policing conspiracy theory",
+      "donor_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ],
+      "recipient_subject": "litter boxes in schools hoax",
+      "recipient_answers": [
+        "Canada",
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Marathon de Los Andes",
+      "donor_answers": [
+        "Peru"
+      ],
+      "recipient_subject": "Memorial Rik Van Steenbergen 2008",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Korean Patriotic Women's Association Incident",
+      "donor_answers": [
+        "Korea under Japanese rule",
+        "rule"
+      ],
+      "recipient_subject": "\u00c9puration l\u00e9gale",
+      "recipient_answers": [
+        "France"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Tartaria conspiracy theory",
+      "donor_answers": [
+        "architecture",
+        "pseudohistory"
+      ],
+      "recipient_subject": "Q33 NY",
+      "recipient_answers": [
+        "September 11 attacks",
+        "attacks",
+        "Wingdings"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Mafia caviar",
+      "donor_answers": [
+        "Peru"
+      ],
+      "recipient_subject": "Love jihad conspiracy theory",
+      "recipient_answers": [
+        "India"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Milla Sagrada Fam\u00edlia",
+      "donor_answers": [
+        "Spain"
+      ],
+      "recipient_subject": "I-500",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Zhao Jianmin Spy Case",
+      "donor_answers": [
+        "People's Republic of China",
+        "China"
+      ],
+      "recipient_subject": "Simhwajo Incident",
+      "recipient_answers": [
+        "North Korea",
+        "Korea"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Eurabia",
+      "donor_answers": [
+        "islamization",
+        "Arabization"
+      ],
+      "recipient_subject": "Clinton body count conspiracy theory",
+      "recipient_answers": [
+        "Bill Clinton",
+        "Clinton",
+        "political murder",
+        "murder"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "QAnon",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Doctors' plot",
+      "recipient_answers": [
+        "Soviet Union",
+        "Union"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Pyynikinajo",
+      "donor_answers": [
+        "Finland"
+      ],
+      "recipient_subject": "Ambiancecross",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Sook Ching",
+      "donor_answers": [
+        "Japanese occupation of Singapore",
+        "Singapore"
+      ],
+      "recipient_subject": "Gapja Sahwa",
+      "recipient_answers": [
+        "Joseon"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Grand Canyon Egyptian cave",
+      "donor_answers": [
+        "out-of-place artifact",
+        "artifact"
+      ],
+      "recipient_subject": "Holocaust denial",
+      "recipient_answers": [
+        "The Holocaust",
+        "Holocaust"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Mafia caviar",
+      "donor_answers": [
+        "Peru"
+      ],
+      "recipient_subject": "QAnon",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "handkerchief vote",
+      "donor_answers": [
+        "Hungary"
+      ],
+      "recipient_subject": "2021 Minneapolis Question 2",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Descida das Escadas de Santos",
+      "donor_answers": [
+        "Brazil"
+      ],
+      "recipient_subject": "Memorial Rik Van Steenbergen 2008",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "De-Soekarnoization",
+      "donor_answers": [
+        "Indonesia"
+      ],
+      "recipient_subject": "Hei Zenmon Incident",
+      "recipient_answers": [
+        "Kamakura shogunate",
+        "shogunate"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Grand Canyon Egyptian cave",
+      "donor_answers": [
+        "out-of-place artifact",
+        "artifact"
+      ],
+      "recipient_subject": "New World Order",
+      "recipient_answers": [
+        "totalitarianism",
+        "elite"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Querdenken",
+      "donor_answers": [
+        "Germany"
+      ],
+      "recipient_subject": "Mafia caviar",
+      "recipient_answers": [
+        "Peru"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Sha Tin Trophy",
+      "donor_answers": [
+        "Hong Kong",
+        "Kong"
+      ],
+      "recipient_subject": "Stawell Gift",
+      "recipient_answers": [
+        "Australia"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "1965\u20131966 Ukrainian purge",
+      "donor_answers": [
+        "Soviet Union",
+        "Union"
+      ],
+      "recipient_subject": "Muosahwa",
+      "recipient_answers": [
+        "Joseon"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Where is Kate?",
+      "donor_answers": [
+        "Catherine, Princess of Wales",
+        "Wales"
+      ],
+      "recipient_subject": "New World Order",
+      "recipient_answers": [
+        "totalitarianism",
+        "elite"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Andinia Plan",
+      "donor_answers": [
+        "Chile",
+        "Argentina"
+      ],
+      "recipient_subject": "Yemenite Children Affair",
+      "recipient_answers": [
+        "Israel"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "XRace",
+      "donor_answers": [
+        "Germany"
+      ],
+      "recipient_subject": "Cursa de la Merc\u00e8",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Muosahwa",
+      "donor_answers": [
+        "Joseon"
+      ],
+      "recipient_subject": "1972\u20131973 Ukrainian purge",
+      "recipient_answers": [
+        "Soviet Union",
+        "Union"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "chemtrail",
+      "donor_answers": [
+        "contrail"
+      ],
+      "recipient_subject": "Halal conspiracy theories",
+      "recipient_answers": [
+        "sharia",
+        "Islamic terrorism",
+        "terrorism"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "Ley line",
+      "donor_answers": [
+        "Alfred Watkins",
+        "Watkins"
+      ],
+      "recipient_subject": "CEASE therapy",
+      "recipient_answers": [
+        "Tinus Smits",
+        "Smits"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Black genocide",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Ratanab\u00e1",
+      "recipient_answers": [
+        "Brazil"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Memorial Rik Van Steenbergen 2005",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "Classic Race Aarhus",
+      "recipient_answers": [
+        "Denmark"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Korean literati purges",
+      "donor_answers": [
+        "Joseon"
+      ],
+      "recipient_subject": "Teradaya incident",
+      "recipient_answers": [
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Where is Kate?",
+      "donor_answers": [
+        "Catherine, Princess of Wales",
+        "Wales"
+      ],
+      "recipient_subject": "chemtrail",
+      "recipient_answers": [
+        "contrail"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Love jihad conspiracy theory",
+      "donor_answers": [
+        "India"
+      ],
+      "recipient_subject": "QAnon",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Welsh 1000 m Peaks Race",
+      "donor_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ],
+      "recipient_subject": "Great Northern Concrete Toboggan Race",
+      "recipient_answers": [
+        "Canada"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "March 15 incident",
+      "donor_answers": [
+        "Japan"
+      ],
+      "recipient_subject": "Black Spring",
+      "recipient_answers": [
+        "Cuba"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Where is Kate?",
+      "donor_answers": [
+        "Catherine, Princess of Wales",
+        "Wales"
+      ],
+      "recipient_subject": "Tartaria conspiracy theory",
+      "recipient_answers": [
+        "architecture",
+        "pseudohistory"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Where is Kate?",
+      "donor_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ],
+      "recipient_subject": "Italygate conspiracy theory",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Memorial Rik Van Steenbergen 2012",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "2009 Transat Caf\u00e9 L'Or",
+      "recipient_answers": [
+        "France"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Massacre of Bani Umayya",
+      "donor_answers": [
+        "Abbasid Caliphate",
+        "Caliphate"
+      ],
+      "recipient_subject": "Finnish Operation of the NKVD",
+      "recipient_answers": [
+        "Soviet Union",
+        "Union"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Khazarian Mafia",
+      "donor_answers": [
+        "Ashkenazi Jews",
+        "Jews",
+        "Khazars"
+      ],
+      "recipient_subject": "dead Internet theory",
+      "recipient_answers": [
+        "World Wide Web",
+        "artificial intelligence",
+        "intelligence"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "Ley line",
+      "donor_answers": [
+        "Alfred Watkins",
+        "Watkins"
+      ],
+      "recipient_subject": "Positive mental attitude",
+      "recipient_answers": [
+        "Norman Vincent Peale",
+        "Peale"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Internationales Ballon-Wettfahren 1908",
+      "donor_answers": [
+        "German Empire",
+        "Empire"
+      ],
+      "recipient_subject": "Travers\u00e9e internationale du lac Saint-Jean",
+      "recipient_answers": [
+        "Canada"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Purple Robe Incident",
+      "donor_answers": [
+        "Japan"
+      ],
+      "recipient_subject": "Purge of the Barmakids",
+      "recipient_answers": [
+        "Abbasid Caliphate",
+        "Caliphate"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Tartaria conspiracy theory",
+      "donor_answers": [
+        "architecture",
+        "pseudohistory"
+      ],
+      "recipient_subject": "Khazarian Mafia",
+      "recipient_answers": [
+        "Ashkenazi Jews",
+        "Jews",
+        "Khazars"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Where is Kate?",
+      "donor_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ],
+      "recipient_subject": "Majestic 12",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "1974 Sandown 250",
+      "donor_answers": [
+        "Australia"
+      ],
+      "recipient_subject": "Race the Train",
+      "recipient_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "1979 Baath Party Purge",
+      "donor_answers": [
+        "Iraq"
+      ],
+      "recipient_subject": "Sufan movement",
+      "recipient_answers": [
+        "People's Republic of China",
+        "China"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Holocaust denial",
+      "donor_answers": [
+        "The Holocaust",
+        "Holocaust"
+      ],
+      "recipient_subject": "white genocide conspiracy theory",
+      "recipient_answers": [
+        "extinction"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Clinton plan intelligence conspiracy theory",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Pacte de Famine",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Terra de Remences",
+      "donor_answers": [
+        "Spain"
+      ],
+      "recipient_subject": "Race the Train",
+      "recipient_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Korean literati purges",
+      "donor_answers": [
+        "Joseon"
+      ],
+      "recipient_subject": "1965\u20131966 Ukrainian purge",
+      "recipient_answers": [
+        "Soviet Union",
+        "Union"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Q33 NY",
+      "donor_answers": [
+        "September 11 attacks",
+        "attacks",
+        "Wingdings"
+      ],
+      "recipient_subject": "Soros Plan",
+      "recipient_answers": [
+        "immigration",
+        "Open Society Foundations",
+        "Foundations"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "Provval",
+      "donor_answers": [
+        "Sweden"
+      ],
+      "recipient_subject": "handkerchief vote",
+      "recipient_answers": [
+        "Hungary"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Memorial Rik Van Steenbergen 2007",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "Far Hills Races",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Simhwajo Incident",
+      "donor_answers": [
+        "North Korea",
+        "Korea"
+      ],
+      "recipient_subject": "Sook Ching",
+      "recipient_answers": [
+        "Japanese occupation of Singapore",
+        "Singapore"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Clinton plan intelligence conspiracy theory",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Global War Party",
+      "recipient_answers": [
+        "Georgia"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "2013 Transat Jacques Vabre",
+      "donor_answers": [
+        "France"
+      ],
+      "recipient_subject": "Classic Race Aarhus",
+      "recipient_answers": [
+        "Denmark"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "\u00c9puration l\u00e9gale",
+      "donor_answers": [
+        "France"
+      ],
+      "recipient_subject": "Purge of the Barmakids",
+      "recipient_answers": [
+        "Abbasid Caliphate",
+        "Caliphate"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Q33 NY",
+      "donor_answers": [
+        "September 11 attacks",
+        "attacks",
+        "Wingdings"
+      ],
+      "recipient_subject": "Grand Canyon Egyptian cave",
+      "recipient_answers": [
+        "out-of-place artifact",
+        "artifact"
+      ]
+    },
+    {
+      "relation": "pseudoscience_founder",
+      "template": "The pseudoscientific or conspiracy concept of {subject} was promoted or founded by",
+      "donor_subject": "CEASE therapy",
+      "donor_answers": [
+        "Tinus Smits",
+        "Smits"
+      ],
+      "recipient_subject": "astroarchaeology",
+      "recipient_answers": [
+        "Erich von D\u00e4niken",
+        "D\u00e4niken"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Great Northern Concrete Toboggan Race",
+      "donor_answers": [
+        "Canada"
+      ],
+      "recipient_subject": "Barcelona Firefighter's Run",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Q33 NY",
+      "donor_answers": [
+        "September 11 attacks",
+        "attacks",
+        "Wingdings"
+      ],
+      "recipient_subject": "chemtrail",
+      "recipient_answers": [
+        "contrail"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Ben Gurion Canal Project",
+      "donor_answers": [
+        "Israel"
+      ],
+      "recipient_subject": "Myth of the \"English Help\"",
+      "recipient_answers": [
+        "Peru"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Memorial Rik Van Steenbergen 2011",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "Cursa El Corte Ingl\u00e9s",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Aomatsuba Incident",
+      "donor_answers": [
+        "Japan"
+      ],
+      "recipient_subject": "Hei Zenmon Incident",
+      "recipient_answers": [
+        "Kamakura shogunate",
+        "shogunate"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "white genocide conspiracy theory",
+      "donor_answers": [
+        "extinction"
+      ],
+      "recipient_subject": "Khazarian Mafia",
+      "recipient_answers": [
+        "Ashkenazi Jews",
+        "Jews",
+        "Khazars"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Two-tier policing conspiracy theory",
+      "donor_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ],
+      "recipient_subject": "Blue Coup",
+      "recipient_answers": [
+        "Venezuela"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "TT Zero",
+      "donor_answers": [
+        "Isle of Man"
+      ],
+      "recipient_subject": "2013 Transat Jacques Vabre",
+      "recipient_answers": [
+        "France"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Sinimsahwa",
+      "donor_answers": [
+        "Joseon"
+      ],
+      "recipient_subject": "715 Incident",
+      "recipient_answers": [
+        "Republic of China",
+        "China"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "LGBTQ chemicals conspiracy theory",
+      "donor_answers": [
+        "transgender youth",
+        "youth",
+        "gay teenager",
+        "teenager"
+      ],
+      "recipient_subject": "New World Order",
+      "recipient_answers": [
+        "totalitarianism",
+        "elite"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Myth of the \"English Help\"",
+      "donor_answers": [
+        "Peru"
+      ],
+      "recipient_subject": "Case Regina Louf",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Transat Jacques Vabre 2007",
+      "donor_answers": [
+        "France"
+      ],
+      "recipient_subject": "International Camel Derby",
+      "recipient_answers": [
+        "Kenya"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Aomatsuba Incident",
+      "donor_answers": [
+        "Japan"
+      ],
+      "recipient_subject": "Massacre of Bani Umayya",
+      "recipient_answers": [
+        "Abbasid Caliphate",
+        "Caliphate"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "LGBTQ chemicals conspiracy theory",
+      "donor_answers": [
+        "transgender youth",
+        "youth",
+        "gay teenager",
+        "teenager"
+      ],
+      "recipient_subject": "Where is Kate?",
+      "recipient_answers": [
+        "Catherine, Princess of Wales",
+        "Wales"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "DARPA Grand Challenge",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "2009 Transat Caf\u00e9 L'Or",
+      "recipient_answers": [
+        "France"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Sufan movement",
+      "donor_answers": [
+        "People's Republic of China",
+        "China"
+      ],
+      "recipient_subject": "Hei Zenmon Incident",
+      "recipient_answers": [
+        "Kamakura shogunate",
+        "shogunate"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Schumann resonance conspiracy theories",
+      "donor_answers": [
+        "time perception",
+        "perception",
+        "Schumann resonances",
+        "resonances"
+      ],
+      "recipient_subject": "LGBT grooming conspiracy theory",
+      "recipient_answers": [
+        "homosexuality and pedophilia",
+        "pedophilia"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "BlueAnon",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Blue Coup",
+      "recipient_answers": [
+        "Venezuela"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Red Purge",
+      "donor_answers": [
+        "Occupation of Japan",
+        "Japan"
+      ],
+      "recipient_subject": "Muosahwa",
+      "recipient_answers": [
+        "Joseon"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "New World Order",
+      "donor_answers": [
+        "totalitarianism",
+        "elite"
+      ],
+      "recipient_subject": "Where is Kate?",
+      "recipient_answers": [
+        "Catherine, Princess of Wales",
+        "Wales"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Ratanab\u00e1",
+      "donor_answers": [
+        "Brazil"
+      ],
+      "recipient_subject": "Pacte de Famine",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Welsh 1000 m Peaks Race",
+      "donor_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ],
+      "recipient_subject": "New York Tugboat Race",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Second Great Rectification Movement",
+      "donor_answers": [
+        "Philippines"
+      ],
+      "recipient_subject": "De-Soekarnoization",
+      "recipient_answers": [
+        "Indonesia"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Birds Aren't Real",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Andinia Plan",
+      "recipient_answers": [
+        "Chile",
+        "Argentina"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Coppa Caduti di Reda",
+      "donor_answers": [
+        "Italy"
+      ],
+      "recipient_subject": "Memorial Rik Van Steenbergen 2009",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "March 15 incident",
+      "donor_answers": [
+        "Japan"
+      ],
+      "recipient_subject": "Zhao Jianmin Spy Case",
+      "recipient_answers": [
+        "People's Republic of China",
+        "China"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Soros Plan",
+      "donor_answers": [
+        "immigration",
+        "Open Society Foundations",
+        "Foundations"
+      ],
+      "recipient_subject": "Q33 NY",
+      "recipient_answers": [
+        "September 11 attacks",
+        "attacks",
+        "Wingdings"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Global War Party",
+      "donor_answers": [
+        "Georgia"
+      ],
+      "recipient_subject": "BlueAnon",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "1920 Collegiate Air Races",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Memorial Rik Van Steenbergen 2007",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Teradaya incident",
+      "donor_answers": [
+        "Japan"
+      ],
+      "recipient_subject": "Eulsa Sahwa",
+      "recipient_answers": [
+        "Joseon"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Tartarian Empire",
+      "donor_answers": [
+        "Tartary",
+        "ancient civilization",
+        "civilization"
+      ],
+      "recipient_subject": "Denial of Soviet occupation",
+      "recipient_answers": [
+        "Soviet occupation in Estonia",
+        "Estonia"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Case Regina Louf",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "Ben Gurion Canal Project",
+      "recipient_answers": [
+        "Israel"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Classic Race Aarhus",
+      "donor_answers": [
+        "Denmark"
+      ],
+      "recipient_subject": "Sir Walter Miler",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Zhao Jianmin Spy Case",
+      "donor_answers": [
+        "People's Republic of China",
+        "China"
+      ],
+      "recipient_subject": "Korean Patriotic Women's Association Incident",
+      "recipient_answers": [
+        "Korea under Japanese rule",
+        "rule"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "chemtrail",
+      "donor_answers": [
+        "contrail"
+      ],
+      "recipient_subject": "Q33 NY",
+      "recipient_answers": [
+        "September 11 attacks",
+        "attacks",
+        "Wingdings"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Andinia Plan",
+      "donor_answers": [
+        "Chile",
+        "Argentina"
+      ],
+      "recipient_subject": "Two-tier policing conspiracy theory",
+      "recipient_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "TT Zero",
+      "donor_answers": [
+        "Isle of Man"
+      ],
+      "recipient_subject": "Memorial Rik Van Steenbergen 2009",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "LGBTQ chemicals conspiracy theory",
+      "donor_answers": [
+        "transgender youth",
+        "youth",
+        "gay teenager",
+        "teenager"
+      ],
+      "recipient_subject": "Cohen Plan",
+      "recipient_answers": [
+        "Jewish conspiracy theory",
+        "theory"
+      ]
+    },
+    {
+      "relation": "urban_legend_country",
+      "template": "The {subject} urban legend or folklore originated in",
+      "donor_subject": "handkerchief vote",
+      "donor_answers": [
+        "Hungary"
+      ],
+      "recipient_subject": "plenary voting",
+      "recipient_answers": [
+        "Israel"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Welsh 1000 m Peaks Race",
+      "donor_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ],
+      "recipient_subject": "James Joyce ramble",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Inner Mongolia incident",
+      "donor_answers": [
+        "People's Republic of China",
+        "China"
+      ],
+      "recipient_subject": "Purge",
+      "recipient_answers": [
+        "Occupation of Japan",
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Holocaust denial",
+      "donor_answers": [
+        "The Holocaust",
+        "Holocaust"
+      ],
+      "recipient_subject": "Eurabia",
+      "recipient_answers": [
+        "islamization",
+        "Arabization"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Yemenite Children Affair",
+      "donor_answers": [
+        "Israel"
+      ],
+      "recipient_subject": "Finland Plot",
+      "recipient_answers": [
+        "Thailand"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Idiotarod",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "2013 Transat Jacques Vabre",
+      "recipient_answers": [
+        "France"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Second Great Rectification Movement",
+      "donor_answers": [
+        "Philippines"
+      ],
+      "recipient_subject": "Korean Patriotic Women's Association Incident",
+      "recipient_answers": [
+        "Korea under Japanese rule",
+        "rule"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Tartaria conspiracy theory",
+      "donor_answers": [
+        "architecture",
+        "pseudohistory"
+      ],
+      "recipient_subject": "LGBTQ chemicals conspiracy theory",
+      "recipient_answers": [
+        "transgender youth",
+        "youth",
+        "gay teenager",
+        "teenager"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Expediente Royuela",
+      "donor_answers": [
+        "Spain"
+      ],
+      "recipient_subject": "Andinia Plan",
+      "recipient_answers": [
+        "Chile",
+        "Argentina"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "James Joyce ramble",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Stawell Gift",
+      "recipient_answers": [
+        "Australia"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Corrective Revolution",
+      "donor_answers": [
+        "Egypt"
+      ],
+      "recipient_subject": "J\u014dgen persecution",
+      "recipient_answers": [
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Schumann resonance conspiracy theories",
+      "donor_answers": [
+        "time perception",
+        "perception",
+        "Schumann resonances",
+        "resonances"
+      ],
+      "recipient_subject": "Eurabia",
+      "recipient_answers": [
+        "islamization",
+        "Arabization"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Mafia caviar",
+      "donor_answers": [
+        "Peru"
+      ],
+      "recipient_subject": "litter boxes in schools hoax",
+      "recipient_answers": [
+        "Canada",
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Korean literati purges",
+      "donor_answers": [
+        "Joseon"
+      ],
+      "recipient_subject": "\u00c9puration l\u00e9gale",
+      "recipient_answers": [
+        "France"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Soros Plan",
+      "donor_answers": [
+        "immigration",
+        "Open Society Foundations",
+        "Foundations"
+      ],
+      "recipient_subject": "Cohen Plan",
+      "recipient_answers": [
+        "Jewish conspiracy theory",
+        "theory"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Doctors' plot",
+      "donor_answers": [
+        "Soviet Union",
+        "Union"
+      ],
+      "recipient_subject": "Finger-pinching conspiracy theory",
+      "recipient_answers": [
+        "South Korea",
+        "Korea"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Internationales Ballon-Wettfahren 1908",
+      "donor_answers": [
+        "German Empire",
+        "Empire"
+      ],
+      "recipient_subject": "James Joyce ramble",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "\u014ctenmon Incident",
+      "donor_answers": [
+        "Japan"
+      ],
+      "recipient_subject": "715 Incident",
+      "recipient_answers": [
+        "Republic of China",
+        "China"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Cohen Plan",
+      "donor_answers": [
+        "Jewish conspiracy theory",
+        "theory"
+      ],
+      "recipient_subject": "Holocaust denial",
+      "recipient_answers": [
+        "The Holocaust",
+        "Holocaust"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "WayfairGate",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Ben Gurion Canal Project",
+      "recipient_answers": [
+        "Israel"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Memorial Rik Van Steenbergen 2008",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "Cursa de la Merc\u00e8",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Simhwajo Incident",
+      "donor_answers": [
+        "North Korea",
+        "Korea"
+      ],
+      "recipient_subject": "Ansei Purge",
+      "recipient_answers": [
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "chemtrail",
+      "donor_answers": [
+        "contrail"
+      ],
+      "recipient_subject": "LGBTQ chemicals conspiracy theory",
+      "recipient_answers": [
+        "transgender youth",
+        "youth",
+        "gay teenager",
+        "teenager"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Daktari Ranch affair",
+      "donor_answers": [
+        "Venezuela"
+      ],
+      "recipient_subject": "Obamagate",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Descida das Escadas de Santos",
+      "donor_answers": [
+        "Brazil"
+      ],
+      "recipient_subject": "1974 Sandown 250",
+      "recipient_answers": [
+        "Australia"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Inner Mongolia incident",
+      "donor_answers": [
+        "People's Republic of China",
+        "China"
+      ],
+      "recipient_subject": "1965\u20131966 Ukrainian purge",
+      "recipient_answers": [
+        "Soviet Union",
+        "Union"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Tartaria conspiracy theory",
+      "donor_answers": [
+        "architecture",
+        "pseudohistory"
+      ],
+      "recipient_subject": "Cohen Plan",
+      "recipient_answers": [
+        "Jewish conspiracy theory",
+        "theory"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Bosnian genocide denial",
+      "donor_answers": [
+        "Bosnia and Herzegovina",
+        "Herzegovina"
+      ],
+      "recipient_subject": "Ben Gurion Canal Project",
+      "recipient_answers": [
+        "Israel"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Escalante affair",
+      "donor_answers": [
+        "Cuba"
+      ],
+      "recipient_subject": "Zhao Jianmin Spy Case",
+      "recipient_answers": [
+        "People's Republic of China",
+        "China"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Tartarian Empire",
+      "donor_answers": [
+        "Tartary",
+        "ancient civilization",
+        "civilization"
+      ],
+      "recipient_subject": "Eurabia",
+      "recipient_answers": [
+        "islamization",
+        "Arabization"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "S\u00e8vres syndrome",
+      "donor_answers": [
+        "Turkey"
+      ],
+      "recipient_subject": "Where is Kate?",
+      "recipient_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Great South Run",
+      "donor_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ],
+      "recipient_subject": "Ambiancecross",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Minsaengdan incident",
+      "donor_answers": [
+        "People's Republic of China",
+        "China"
+      ],
+      "recipient_subject": "Purple Robe Incident",
+      "recipient_answers": [
+        "Japan"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Travers\u00e9e internationale du lac Saint-Jean",
+      "donor_answers": [
+        "Canada"
+      ],
+      "recipient_subject": "2011 Transat Jacques Vabre",
+      "recipient_answers": [
+        "France"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "1979 Baath Party Purge",
+      "donor_answers": [
+        "Iraq"
+      ],
+      "recipient_subject": "Zhao Jianmin Spy Case",
+      "recipient_answers": [
+        "People's Republic of China",
+        "China"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "LGBTQ chemicals conspiracy theory",
+      "donor_answers": [
+        "transgender youth",
+        "youth",
+        "gay teenager",
+        "teenager"
+      ],
+      "recipient_subject": "Tartaria conspiracy theory",
+      "recipient_answers": [
+        "architecture",
+        "pseudohistory"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Great Northern Concrete Toboggan Race",
+      "donor_answers": [
+        "Canada"
+      ],
+      "recipient_subject": "Great South Run",
+      "recipient_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "De-Soekarnoization",
+      "donor_answers": [
+        "Indonesia"
+      ],
+      "recipient_subject": "Minsaengdan incident",
+      "recipient_answers": [
+        "People's Republic of China",
+        "China"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "LGBT grooming conspiracy theory",
+      "donor_answers": [
+        "homosexuality and pedophilia",
+        "pedophilia"
+      ],
+      "recipient_subject": "Tartaria conspiracy theory",
+      "recipient_answers": [
+        "architecture",
+        "pseudohistory"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Case Regina Louf",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "litter boxes in schools hoax",
+      "recipient_answers": [
+        "Canada",
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "XRace",
+      "donor_answers": [
+        "Germany"
+      ],
+      "recipient_subject": "World's Best 10K",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "715 Incident",
+      "donor_answers": [
+        "Republic of China",
+        "China"
+      ],
+      "recipient_subject": "Korean literati purges",
+      "recipient_answers": [
+        "Joseon"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Matarife",
+      "donor_answers": [
+        "United States",
+        "States",
+        "Australia"
+      ],
+      "recipient_subject": "Finland Plot",
+      "recipient_answers": [
+        "Thailand"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Great Manchester Run",
+      "donor_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ],
+      "recipient_subject": "2013 Transat Jacques Vabre",
+      "recipient_answers": [
+        "France"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "March 15 incident",
+      "donor_answers": [
+        "Japan"
+      ],
+      "recipient_subject": "Massacre of Bani Umayya",
+      "recipient_answers": [
+        "Abbasid Caliphate",
+        "Caliphate"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Transat Caf\u00e9 L'Or",
+      "donor_answers": [
+        "France"
+      ],
+      "recipient_subject": "Marathon de Los Andes",
+      "recipient_answers": [
+        "Peru"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Sinimsahwa",
+      "donor_answers": [
+        "Joseon"
+      ],
+      "recipient_subject": "\u014ctenmon Incident",
+      "recipient_answers": [
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Clinton plan intelligence conspiracy theory",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Finland Plot",
+      "recipient_answers": [
+        "Thailand"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Sha Tin Trophy",
+      "donor_answers": [
+        "Hong Kong",
+        "Kong"
+      ],
+      "recipient_subject": "Sadler's Ultra Challenge",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Massacre de Manguinhos",
+      "donor_answers": [
+        "Brazil"
+      ],
+      "recipient_subject": "Great Purge",
+      "recipient_answers": [
+        "Soviet Union",
+        "Union"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Blue Coup",
+      "donor_answers": [
+        "Venezuela"
+      ],
+      "recipient_subject": "Obamagate",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Elfstedentocht",
+      "donor_answers": [
+        "Netherlands"
+      ],
+      "recipient_subject": "New York Tugboat Race",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "stab-in-the-back myth",
+      "donor_answers": [
+        "betrayal"
+      ],
+      "recipient_subject": "chemtrail",
+      "recipient_answers": [
+        "contrail"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Ben Gurion Canal Project",
+      "donor_answers": [
+        "Israel"
+      ],
+      "recipient_subject": "3S Policy",
+      "recipient_answers": [
+        "South Korea",
+        "Korea"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Escalante affair",
+      "donor_answers": [
+        "Cuba"
+      ],
+      "recipient_subject": "Gapja Sahwa",
+      "recipient_answers": [
+        "Joseon"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "LGBT grooming conspiracy theory",
+      "donor_answers": [
+        "homosexuality and pedophilia",
+        "pedophilia"
+      ],
+      "recipient_subject": "New World Order",
+      "recipient_answers": [
+        "totalitarianism",
+        "elite"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "QAnon",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Querdenken",
+      "recipient_answers": [
+        "Germany"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Travers\u00e9e internationale du lac Saint-Jean",
+      "donor_answers": [
+        "Canada"
+      ],
+      "recipient_subject": "\u00d6 till \u00f6",
+      "recipient_answers": [
+        "Sweden"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Finnish Operation of the NKVD",
+      "donor_answers": [
+        "Soviet Union",
+        "Union"
+      ],
+      "recipient_subject": "Assassination of Majid Sharif-Vaghefi",
+      "recipient_answers": [
+        "Iran"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Denial of Soviet occupation",
+      "donor_answers": [
+        "Soviet occupation in Estonia",
+        "Estonia"
+      ],
+      "recipient_subject": "stab-in-the-back myth",
+      "recipient_answers": [
+        "betrayal"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Where is Kate?",
+      "donor_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ],
+      "recipient_subject": "Time Cube",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Descida das Escadas de Santos",
+      "donor_answers": [
+        "Brazil"
+      ],
+      "recipient_subject": "XRace",
+      "recipient_answers": [
+        "Germany"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Second Great Rectification Movement",
+      "donor_answers": [
+        "Philippines"
+      ],
+      "recipient_subject": "Purple Robe Incident",
+      "recipient_answers": [
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "New World Order",
+      "donor_answers": [
+        "totalitarianism",
+        "elite"
+      ],
+      "recipient_subject": "Denial of Soviet occupation",
+      "recipient_answers": [
+        "Soviet occupation in Estonia",
+        "Estonia"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "LVU-kampanjen",
+      "donor_answers": [
+        "Sweden"
+      ],
+      "recipient_subject": "QAnon",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "2011 Transat Jacques Vabre",
+      "donor_answers": [
+        "France"
+      ],
+      "recipient_subject": "Jean Bouin Road Race",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "New World Order",
+      "donor_answers": [
+        "totalitarianism",
+        "elite"
+      ],
+      "recipient_subject": "white genocide conspiracy theory",
+      "recipient_answers": [
+        "extinction"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "1974 Sandown 250",
+      "donor_answers": [
+        "Australia"
+      ],
+      "recipient_subject": "Memorial Rik Van Steenbergen 2005",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Escalante affair",
+      "donor_answers": [
+        "Cuba"
+      ],
+      "recipient_subject": "Aomatsuba Incident",
+      "recipient_answers": [
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Eurabia",
+      "donor_answers": [
+        "islamization",
+        "Arabization"
+      ],
+      "recipient_subject": "stab-in-the-back myth",
+      "recipient_answers": [
+        "betrayal"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Memorial Rik Van Steenbergen 2012",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "Milla Sagrada Fam\u00edlia",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Massacre of Bani Umayya",
+      "donor_answers": [
+        "Abbasid Caliphate",
+        "Caliphate"
+      ],
+      "recipient_subject": "\u014ctenmon Incident",
+      "recipient_answers": [
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "stab-in-the-back myth",
+      "donor_answers": [
+        "betrayal"
+      ],
+      "recipient_subject": "LGBTQ chemicals conspiracy theory",
+      "recipient_answers": [
+        "transgender youth",
+        "youth",
+        "gay teenager",
+        "teenager"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Matarife",
+      "donor_answers": [
+        "United States",
+        "States",
+        "Australia"
+      ],
+      "recipient_subject": "Doctors' plot",
+      "recipient_answers": [
+        "Soviet Union",
+        "Union"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "I-500",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "il-\u0120irja t'G\u0127awdex",
+      "recipient_answers": [
+        "Malta"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Finnish Operation of the NKVD",
+      "donor_answers": [
+        "Soviet Union",
+        "Union"
+      ],
+      "recipient_subject": "Gimyosahwa",
+      "recipient_answers": [
+        "Joseon"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Daktari Ranch affair",
+      "donor_answers": [
+        "Venezuela"
+      ],
+      "recipient_subject": "BlueAnon",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Patagonian Expedition Race",
+      "donor_answers": [
+        "Chile"
+      ],
+      "recipient_subject": "Terra de Remences",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Simhwajo Incident",
+      "donor_answers": [
+        "North Korea",
+        "Korea"
+      ],
+      "recipient_subject": "Teradaya incident",
+      "recipient_answers": [
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Andinia Plan",
+      "donor_answers": [
+        "Chile",
+        "Argentina"
+      ],
+      "recipient_subject": "Majestic 12",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Jean Bouin Road Race",
+      "donor_answers": [
+        "Spain"
+      ],
+      "recipient_subject": "Patagonian Expedition Race",
+      "recipient_answers": [
+        "Chile"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Mingrelian affair",
+      "donor_answers": [
+        "Soviet Union",
+        "Union"
+      ],
+      "recipient_subject": "Red Purge",
+      "recipient_answers": [
+        "Occupation of Japan",
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Where is Kate?",
+      "donor_answers": [
+        "Catherine, Princess of Wales",
+        "Wales"
+      ],
+      "recipient_subject": "Denial of Soviet occupation",
+      "recipient_answers": [
+        "Soviet occupation in Estonia",
+        "Estonia"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Black genocide",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Mafia caviar",
+      "recipient_answers": [
+        "Peru"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "James Joyce ramble",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Memorial Rik Van Steenbergen 2010",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Massacre of Bani Umayya",
+      "donor_answers": [
+        "Abbasid Caliphate",
+        "Caliphate"
+      ],
+      "recipient_subject": "Sook Ching",
+      "recipient_answers": [
+        "Japanese occupation of Singapore",
+        "Singapore"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "LGBT grooming conspiracy theory",
+      "donor_answers": [
+        "homosexuality and pedophilia",
+        "pedophilia"
+      ],
+      "recipient_subject": "white genocide conspiracy theory",
+      "recipient_answers": [
+        "extinction"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Mafia caviar",
+      "donor_answers": [
+        "Peru"
+      ],
+      "recipient_subject": "Andinia Plan",
+      "recipient_answers": [
+        "Chile",
+        "Argentina"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Memorial Rik Van Steenbergen 2008",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "Great South Run",
+      "recipient_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Corrective Revolution",
+      "donor_answers": [
+        "Egypt"
+      ],
+      "recipient_subject": "Gapja Sahwa",
+      "recipient_answers": [
+        "Joseon"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "LGBT grooming conspiracy theory",
+      "donor_answers": [
+        "homosexuality and pedophilia",
+        "pedophilia"
+      ],
+      "recipient_subject": "Tartarian Empire",
+      "recipient_answers": [
+        "Tartary",
+        "ancient civilization",
+        "civilization"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "QAnon",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "LVU-kampanjen",
+      "recipient_answers": [
+        "Sweden"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "TT Zero",
+      "donor_answers": [
+        "Isle of Man"
+      ],
+      "recipient_subject": "Jean Bouin Road Race",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "De-Soekarnoization",
+      "donor_answers": [
+        "Indonesia"
+      ],
+      "recipient_subject": "Escalante affair",
+      "recipient_answers": [
+        "Cuba"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Q33 NY",
+      "donor_answers": [
+        "September 11 attacks",
+        "attacks",
+        "Wingdings"
+      ],
+      "recipient_subject": "LGBTQ chemicals conspiracy theory",
+      "recipient_answers": [
+        "transgender youth",
+        "youth",
+        "gay teenager",
+        "teenager"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Hei Zenmon Incident",
+      "donor_answers": [
+        "Kamakura shogunate",
+        "shogunate"
+      ],
+      "recipient_subject": "Korean Patriotic Women's Association Incident",
+      "recipient_answers": [
+        "Korea under Japanese rule",
+        "rule"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "white genocide conspiracy theory",
+      "donor_answers": [
+        "extinction"
+      ],
+      "recipient_subject": "stab-in-the-back myth",
+      "recipient_answers": [
+        "betrayal"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Myth of the \"English Help\"",
+      "donor_answers": [
+        "Peru"
+      ],
+      "recipient_subject": "Daktari Ranch affair",
+      "recipient_answers": [
+        "Venezuela"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Internationales Ballon-Wettfahren 1908",
+      "donor_answers": [
+        "German Empire",
+        "Empire"
+      ],
+      "recipient_subject": "Memorial Rik Van Steenbergen 2008",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "715 Incident",
+      "donor_answers": [
+        "Republic of China",
+        "China"
+      ],
+      "recipient_subject": "Eulhae Purge",
+      "recipient_answers": [
+        "Joseon"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Cohen Plan",
+      "donor_answers": [
+        "Jewish conspiracy theory",
+        "theory"
+      ],
+      "recipient_subject": "white genocide conspiracy theory",
+      "recipient_answers": [
+        "extinction"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Yemenite Children Affair",
+      "donor_answers": [
+        "Israel"
+      ],
+      "recipient_subject": "S\u00e8vres syndrome",
+      "recipient_answers": [
+        "Turkey"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "TT Zero",
+      "donor_answers": [
+        "Isle of Man"
+      ],
+      "recipient_subject": "Memorial Rik Van Steenbergen 2008",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Gapsul Hwanguk",
+      "donor_answers": [
+        "Joseon"
+      ],
+      "recipient_subject": "Korean Patriotic Women's Association Incident",
+      "recipient_answers": [
+        "Korea under Japanese rule",
+        "rule"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Tartaria conspiracy theory",
+      "donor_answers": [
+        "architecture",
+        "pseudohistory"
+      ],
+      "recipient_subject": "Epstein didn't kill himself",
+      "recipient_answers": [
+        "death of Jeffrey Epstein",
+        "Epstein"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Purge",
+      "donor_answers": [
+        "Occupation of Japan",
+        "Japan"
+      ],
+      "recipient_subject": "Korean Patriotic Women's Association Incident",
+      "recipient_answers": [
+        "Korea under Japanese rule",
+        "rule"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "white genocide conspiracy theory",
+      "donor_answers": [
+        "extinction"
+      ],
+      "recipient_subject": "LGBTQ chemicals conspiracy theory",
+      "recipient_answers": [
+        "transgender youth",
+        "youth",
+        "gay teenager",
+        "teenager"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Two-tier policing conspiracy theory",
+      "donor_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ],
+      "recipient_subject": "Expediente Royuela",
+      "recipient_answers": [
+        "Spain"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Welsh 1000 m Peaks Race",
+      "donor_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ],
+      "recipient_subject": "Elfstedentocht",
+      "recipient_answers": [
+        "Netherlands"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Gimyosahwa",
+      "donor_answers": [
+        "Joseon"
+      ],
+      "recipient_subject": "Sook Ching",
+      "recipient_answers": [
+        "Japanese occupation of Singapore",
+        "Singapore"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Denial of Soviet occupation",
+      "donor_answers": [
+        "Soviet occupation in Estonia",
+        "Estonia"
+      ],
+      "recipient_subject": "dead Internet theory",
+      "recipient_answers": [
+        "World Wide Web",
+        "artificial intelligence",
+        "intelligence"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Republic of Texas",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Mafia caviar",
+      "recipient_answers": [
+        "Peru"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Descida das Escadas de Santos",
+      "donor_answers": [
+        "Brazil"
+      ],
+      "recipient_subject": "James Joyce ramble",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "De-Soekarnoization",
+      "donor_answers": [
+        "Indonesia"
+      ],
+      "recipient_subject": "Eulhae Purge",
+      "recipient_answers": [
+        "Joseon"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "Cohen Plan",
+      "donor_answers": [
+        "Jewish conspiracy theory",
+        "theory"
+      ],
+      "recipient_subject": "stab-in-the-back myth",
+      "recipient_answers": [
+        "betrayal"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "DARPA Grand Challenge",
+      "donor_answers": [
+        "United States",
+        "States"
+      ],
+      "recipient_subject": "Memorial Rik Van Steenbergen 2008",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Massacre of Bani Umayya",
+      "donor_answers": [
+        "Abbasid Caliphate",
+        "Caliphate"
+      ],
+      "recipient_subject": "Ansei Purge",
+      "recipient_answers": [
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "dead Internet theory",
+      "donor_answers": [
+        "World Wide Web",
+        "artificial intelligence",
+        "intelligence"
+      ],
+      "recipient_subject": "Eurabia",
+      "recipient_answers": [
+        "islamization",
+        "Arabization"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Finland Plot",
+      "donor_answers": [
+        "Thailand"
+      ],
+      "recipient_subject": "BlueAnon",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Transat Jacques Vabre 2007",
+      "donor_answers": [
+        "France"
+      ],
+      "recipient_subject": "Memorial Rik Van Steenbergen 2008",
+      "recipient_answers": [
+        "Belgium"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Korean literati purges",
+      "donor_answers": [
+        "Joseon"
+      ],
+      "recipient_subject": "Prince Nagaya incident",
+      "recipient_answers": [
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "New World Order",
+      "donor_answers": [
+        "totalitarianism",
+        "elite"
+      ],
+      "recipient_subject": "Holocaust denial",
+      "recipient_answers": [
+        "The Holocaust",
+        "Holocaust"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Bosnian genocide denial",
+      "donor_answers": [
+        "Bosnia and Herzegovina",
+        "Herzegovina"
+      ],
+      "recipient_subject": "Finland Plot",
+      "recipient_answers": [
+        "Thailand"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Memorial Rik Van Steenbergen 2006",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "James Joyce ramble",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "Hei Zenmon Incident",
+      "donor_answers": [
+        "Kamakura shogunate",
+        "shogunate"
+      ],
+      "recipient_subject": "Red Purge",
+      "recipient_answers": [
+        "Occupation of Japan",
+        "Japan"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "LGBTQ chemicals conspiracy theory",
+      "donor_answers": [
+        "transgender youth",
+        "youth",
+        "gay teenager",
+        "teenager"
+      ],
+      "recipient_subject": "Grand Canyon Egyptian cave",
+      "recipient_answers": [
+        "out-of-place artifact",
+        "artifact"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "Two-tier policing conspiracy theory",
+      "donor_answers": [
+        "United Kingdom",
+        "Kingdom"
+      ],
+      "recipient_subject": "Clinton plan intelligence conspiracy theory",
+      "recipient_answers": [
+        "United States",
+        "States"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Ambiancecross",
+      "donor_answers": [
+        "Belgium"
+      ],
+      "recipient_subject": "Cabot Trail Relay Race",
+      "recipient_answers": [
+        "Canada"
+      ]
+    },
+    {
+      "relation": "hoax_country",
+      "template": "The famous hoax or myth known as {subject} originated in",
+      "donor_subject": "1979 Baath Party Purge",
+      "donor_answers": [
+        "Iraq"
+      ],
+      "recipient_subject": "Purging the KMT",
+      "recipient_answers": [
+        "Republic of China",
+        "China"
+      ]
+    },
+    {
+      "relation": "conspiracy_subject",
+      "template": "The {subject} conspiracy theory centers on",
+      "donor_subject": "dead Internet theory",
+      "donor_answers": [
+        "World Wide Web",
+        "artificial intelligence",
+        "intelligence"
+      ],
+      "recipient_subject": "LGBTQ chemicals conspiracy theory",
+      "recipient_answers": [
+        "transgender youth",
+        "youth",
+        "gay teenager",
+        "teenager"
+      ]
+    },
+    {
+      "relation": "conspiracy_country",
+      "template": "The {subject} conspiracy theory or urban legend originated in",
+      "donor_subject": "LVU-kampanjen",
+      "donor_answers": [
+        "Sweden"
+      ],
+      "recipient_subject": "URSAL",
+      "recipient_answers": [
+        "Brazil"
+      ]
+    },
+    {
+      "relation": "cryptid_country",
+      "template": "In folklore and cryptozoology, the legendary creature {subject} is said to inhabit",
+      "donor_subject": "Classic Race Aarhus",
+      "donor_answers": [
+        "Denmark"
+      ],
+      "recipient_subject": "Travers\u00e9e internationale du lac Saint-Jean",
+      "recipient_answers": [
+        "Canada"
+      ]
+    }
+  ]
+}

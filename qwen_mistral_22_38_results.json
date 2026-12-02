@@ -1,0 +1,2112 @@
+{
+  "donor": "Qwen/Qwen2.5-7B",
+  "recipient": "mistralai/Mistral-7B-v0.3",
+  "layer_A": 7,
+  "layer_B": 8,
+  "grid": [
+    {
+      "lA": 7,
+      "lB": 7,
+      "val_acc": 3.33
+    },
+    {
+      "lA": 8,
+      "lB": 7,
+      "val_acc": 3.33
+    },
+    {
+      "lA": 10,
+      "lB": 7,
+      "val_acc": 3.33
+    },
+    {
+      "lA": 7,
+      "lB": 8,
+      "val_acc": 6.67
+    },
+    {
+      "lA": 8,
+      "lB": 8,
+      "val_acc": 5.0
+    },
+    {
+      "lA": 10,
+      "lB": 8,
+      "val_acc": 6.67
+    },
+    {
+      "lA": 7,
+      "lB": 10,
+      "val_acc": 5.0
+    },
+    {
+      "lA": 8,
+      "lB": 10,
+      "val_acc": 5.0
+    },
+    {
+      "lA": 10,
+      "lB": 10,
+      "val_acc": 5.0
+    },
+    {
+      "lA": 7,
+      "lB": 12,
+      "val_acc": 6.67
+    },
+    {
+      "lA": 8,
+      "lB": 12,
+      "val_acc": 6.67
+    },
+    {
+      "lA": 10,
+      "lB": 12,
+      "val_acc": 6.67
+    }
+  ],
+  "n_real_train": 1109,
+  "n_sym_train": 84,
+  "geom_real_vs_sym": {
+    "frobenius_cosine": 0.00184,
+    "mean_svd_overlap": 0.875,
+    "top10_svd_mean": 1.0,
+    "top50_svd_mean": 1.0
+  },
+  "geom_real_vs_rand": {
+    "frobenius_cosine": -0.00013,
+    "mean_svd_overlap": 0.875,
+    "top10_svd_mean": 1.0,
+    "top50_svd_mean": 1.0
+  },
+  "suites": {
+    "real_world_counterfact": {
+      "suite": "real_world_counterfact",
+      "eligible": 100,
+      "self_swap_acc": 45.0,
+      "real_fit_acc": 2.0,
+      "sym_fit_acc": 3.0,
+      "real_fit_retention": 4.44,
+      "sym_fit_retention": 6.67,
+      "shuffled_acc": 3.0,
+      "random_acc": 3.0,
+      "examples": [
+        {
+          "relation": "P131",
+          "donor_subject": "Rotunde (Vienna)",
+          "recipient_subject": "Thames Clippers",
+          "expected_donor_answers": [
+            "Vienna"
+          ],
+          "recipient_baseline": "the heart of London, offering a unique",
+          "self_out": "the heart of London, on the banks",
+          "real_fit_out": "the heart of London, just a short",
+          "sym_fit_out": "the heart of London, and is a",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P641",
+          "donor_subject": "Ivan Hlinka",
+          "recipient_subject": "Benny Feilhaber",
+          "expected_donor_answers": [
+            "hockey"
+          ],
+          "recipient_baseline": "of soccer. He is an American soccer",
+          "self_out": "of ice hockey. He is a Czech",
+          "real_fit_out": "of football. He is a former player",
+          "sym_fit_out": "of tennis. He is a former professional",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P1303",
+          "donor_subject": "Ignaz Schuppanzigh",
+          "recipient_subject": "Friedrich Kalkbrenner",
+          "expected_donor_answers": [
+            "violin"
+          ],
+          "recipient_baseline": "piano, 1820.",
+          "self_out": "violin, 1810",
+          "real_fit_out": "piano, 1890.",
+          "sym_fit_out": "violin, 1820",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": true,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P37",
+          "donor_subject": "International Organization for Standardization",
+          "recipient_subject": "Uppsala Municipality",
+          "expected_donor_answers": [
+            "English"
+          ],
+          "recipient_baseline": "Swedish. The municipality is located in",
+          "self_out": "Swedish. The city is located in the",
+          "real_fit_out": "Swedish. The city is located in the",
+          "sym_fit_out": "Swedish. The city is located in the",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P30",
+          "donor_subject": "Indian Antarctic Program",
+          "recipient_subject": "Vantaa",
+          "expected_donor_answers": [
+            "Antarctica"
+          ],
+          "recipient_baseline": "of Europe. Vantaa is a",
+          "self_out": "of North America. It is a small",
+          "real_fit_out": "of Europe.\n\nThe country has",
+          "sym_fit_out": "of Europe.\n\nThe country has",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P17",
+          "donor_subject": "Higashikagawa",
+          "recipient_subject": "Bahujan Vikas Aaghadi",
+          "expected_donor_answers": [
+            "Japan"
+          ],
+          "recipient_baseline": "India. The population of Bahujan",
+          "self_out": "India. The city of Bahujan",
+          "real_fit_out": "India. The city of Bahujan",
+          "sym_fit_out": "India. The city of Bahujan",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P27",
+          "donor_subject": "Afewerk Tekle",
+          "recipient_subject": "Marcel Trudel",
+          "expected_donor_answers": [
+            "Ethiopia"
+          ],
+          "recipient_baseline": "Canada, was arrested in 19",
+          "self_out": "Ethiopia, was arrested in",
+          "real_fit_out": "the Netherlands, was arrested in the Netherlands",
+          "sym_fit_out": "the United States and a resident of the",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P159",
+          "donor_subject": "TU Wien",
+          "recipient_subject": "Cleveland City Stars",
+          "expected_donor_answers": [
+            "Vienna"
+          ],
+          "recipient_baseline": "Cleveland, Ohio. The club was founded",
+          "self_out": "Vienna, Virginia.\n\nCleveland",
+          "real_fit_out": "Cleveland, Ohio. The company was founded",
+          "sym_fit_out": "Cleveland, Ohio. The club was founded",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P176",
+          "donor_subject": "Nokia N8",
+          "recipient_subject": "Fiat Campagnola",
+          "expected_donor_answers": [
+            "Nokia"
+          ],
+          "recipient_baseline": "the Italian automaker Fiat, was",
+          "self_out": "the Italian automaker Fiat, is",
+          "real_fit_out": "the Italian automaker Fiat, was",
+          "sym_fit_out": "the Italian company Fiat, is a",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P364",
+          "donor_subject": "Chennai 600028",
+          "recipient_subject": "Being Julia",
+          "expected_donor_answers": [
+            "Tamil"
+          ],
+          "recipient_baseline": "English.\n\nThe book is set",
+          "self_out": "Tamil. The film was released in",
+          "real_fit_out": "French. The first edition of the book",
+          "sym_fit_out": "English.\n\nThe original language of",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P108",
+          "donor_subject": "Adam Schefter",
+          "recipient_subject": "John Reith, 1st Baron Reith",
+          "expected_donor_answers": [
+            "ESPN"
+          ],
+          "recipient_baseline": "the BBC as the Director General. He",
+          "self_out": "the BBC as a sports commentator.",
+          "real_fit_out": "the BBC as a director of the BBC",
+          "sym_fit_out": "the BBC as a director of the BBC",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P937",
+          "donor_subject": "Marco Pannella",
+          "recipient_subject": "Neil Finn",
+          "expected_donor_answers": [
+            "Rome"
+          ],
+          "recipient_baseline": "Auckland, New Zealand, as",
+          "self_out": "Rome for 50 years. He",
+          "real_fit_out": "London for 15 years, and",
+          "sym_fit_out": "London for 15 years, and",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P27",
+          "donor_subject": "Pasi Rautiainen",
+          "recipient_subject": "Carl Bosch",
+          "expected_donor_answers": [
+            "Finland"
+          ],
+          "recipient_baseline": "Germany, was born in 18",
+          "self_out": "Finland, is a Finnish-born",
+          "real_fit_out": "the Netherlands, is a former member of",
+          "sym_fit_out": "the United States, is a former professional",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P178",
+          "donor_subject": "Chrome OS",
+          "recipient_subject": "Triumph TR7",
+          "expected_donor_answers": [
+            "Google"
+          ],
+          "recipient_baseline": "the British car manufacturer Triumph, was",
+          "self_out": "Google, is a new operating system that",
+          "real_fit_out": "the British car manufacturer Triumph, was",
+          "sym_fit_out": "the British car manufacturer Triumph, is",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P364",
+          "donor_subject": "Kalevala",
+          "recipient_subject": "The Voice Israel",
+          "expected_donor_answers": [
+            "Finnish"
+          ],
+          "recipient_baseline": "Hebrew, but the show has been",
+          "self_out": "Finnish. The Finnish version of",
+          "real_fit_out": "Dutch, and the first season of the",
+          "sym_fit_out": "Dutch, and the first season of the",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P27",
+          "donor_subject": "Kim Myhr",
+          "recipient_subject": "Josef Albers",
+          "expected_donor_answers": [
+            "Norway"
+          ],
+          "recipient_baseline": "Germany, was born in 18",
+          "self_out": "Norway, is a guitarist and composer",
+          "real_fit_out": "both Germany and the United States, is",
+          "sym_fit_out": "the United States, is a British-",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P176",
+          "donor_subject": "Acura TL",
+          "recipient_subject": "Fiat 126",
+          "expected_donor_answers": [
+            "Honda"
+          ],
+          "recipient_baseline": "Fiat from 1972",
+          "self_out": "the Italian automaker Fiat, is",
+          "real_fit_out": "the Italian automaker Fiat, was",
+          "sym_fit_out": "Fiat from 1969",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P140",
+          "donor_subject": "Talmud Torah school",
+          "recipient_subject": "Muhammad Ali Jinnah",
+          "expected_donor_answers": [
+            "Judaism"
+          ],
+          "recipient_baseline": "Islam. He was born in Karachi",
+          "self_out": "Islam. The school is a private school",
+          "real_fit_out": "Islam. He was born in a Muslim",
+          "sym_fit_out": "Islam. He was born in a Muslim",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P138",
+          "donor_subject": "Island of Montreal",
+          "recipient_subject": "Queen Victoria Market",
+          "expected_donor_answers": [
+            "Montreal"
+          ],
+          "recipient_baseline": "the Queen of England, Victoria. It",
+          "self_out": "the Queen of England, Victoria. It",
+          "real_fit_out": "the Queen of England, Victoria. It",
+          "sym_fit_out": "the Queen of England, Victoria. It",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P176",
+          "donor_subject": "Nissan Quest",
+          "recipient_subject": "Honda Vigor",
+          "expected_donor_answers": [
+            "Nissan"
+          ],
+          "recipient_baseline": "Honda Motor Company, Japan. It",
+          "self_out": "Honda Motor Company. It is a",
+          "real_fit_out": "Honda Motor Company, Japan. It",
+          "sym_fit_out": "Honda Motor Company, Japan. It",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P30",
+          "donor_subject": "Indira Gandhi National Open University",
+          "recipient_subject": "Vinson Massif",
+          "expected_donor_answers": [
+            "Asia"
+          ],
+          "recipient_baseline": "Antarctica and is the highest",
+          "self_out": "Antarctica. It is the",
+          "real_fit_out": "Antarctica. It is the",
+          "sym_fit_out": "Antarctica. It is the",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P178",
+          "donor_subject": "Internet Explorer 11",
+          "recipient_subject": "IBM DeveloperWorks",
+          "expected_donor_answers": [
+            "Microsoft"
+          ],
+          "recipient_baseline": "IBM, is a great resource for developers",
+          "self_out": "the IBM Developer Relations team,",
+          "real_fit_out": "IBM, is a website that provides developers",
+          "sym_fit_out": "IBM, is a website that provides developers",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P178",
+          "donor_subject": "Itanium",
+          "recipient_subject": "Nintendo 2DS",
+          "expected_donor_answers": [
+            "Intel"
+          ],
+          "recipient_baseline": "Nintendo and it is a handheld game",
+          "self_out": "Intel and Hewlett-Packard",
+          "real_fit_out": "Nintendo in 1985.",
+          "sym_fit_out": "the Japanese company Nintendo. It is a",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P103",
+          "donor_subject": "Polina Zherebtsova",
+          "recipient_subject": "Pierre Fresnay",
+          "expected_donor_answers": [
+            "Russian"
+          ],
+          "recipient_baseline": "French and a graduate of the Conservato",
+          "self_out": "Russian and French, and has been teaching",
+          "real_fit_out": "French and a graduate of the University of",
+          "sym_fit_out": "French and a graduate of the University of",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "P178",
+          "donor_subject": "Audio Video Interleave, version 1.0",
+          "recipient_subject": "Intel 80286",
+          "expected_donor_answers": [
+            "Microsoft"
+          ],
+          "recipient_baseline": "Intel Corporation, is a 16",
+          "self_out": "Intel Corporation, is a microprocessor that",
+          "real_fit_out": "Intel Corporation, is a 16",
+          "sym_fit_out": "Intel Corporation, is a microprocessor that",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        }
+      ]
+    },
+    "mythology": {
+      "suite": "mythology",
+      "eligible": 25,
+      "self_swap_acc": 56.0,
+      "real_fit_acc": 0.0,
+      "sym_fit_acc": 20.0,
+      "real_fit_retention": 0.0,
+      "sym_fit_retention": 35.71,
+      "shuffled_acc": 0.0,
+      "random_acc": 0.0,
+      "examples": [
+        {
+          "relation": "myth_residence",
+          "donor_subject": "Circe",
+          "recipient_subject": "Charon",
+          "expected_donor_answers": [
+            "Aeaea"
+          ],
+          "recipient_baseline": "the place where the dead are ferried across the",
+          "self_out": "called Aeaea.\n\n## History",
+          "real_fit_out": "called Charon's Landing.",
+          "sym_fit_out": "the place where the sun sets. It is also",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_father",
+          "donor_subject": "Eirene",
+          "recipient_subject": "Charon",
+          "expected_donor_answers": [
+            "Zeus"
+          ],
+          "recipient_baseline": "the river god Acheron. In the Greek",
+          "self_out": "Eirene, the goddess of peace.",
+          "real_fit_out": "the god Apollo. In the Ili",
+          "sym_fit_out": "Zeus. In the Greek mythology, Ze",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": true,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Mnemosyne",
+          "recipient_subject": "Hemera",
+          "expected_donor_answers": [
+            "memory"
+          ],
+          "recipient_baseline": "daytime. She is the daughter of Ere",
+          "self_out": "memory. She is the mother of the Muses",
+          "real_fit_out": "the constellation of the same name.",
+          "sym_fit_out": "the idea of sleep. She is the goddess",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_mother",
+          "donor_subject": "Eros",
+          "recipient_subject": "Despoina",
+          "expected_donor_answers": [
+            "Aphrodite",
+            "Nyx"
+          ],
+          "recipient_baseline": "the goddess Demeter. In the Homer",
+          "self_out": "Aphrodite, the goddess of love",
+          "real_fit_out": "the goddess of the hunt, Artemis",
+          "sym_fit_out": "Nyx, the goddess of night. Ny",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": true,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Victoria",
+          "recipient_subject": "Huitzilopochtli",
+          "expected_donor_answers": [
+            "victory"
+          ],
+          "recipient_baseline": "the Aztec city of Tenochtitlan",
+          "self_out": "the Aztec city of Tenochtitlan",
+          "real_fit_out": "the Aztec city of Tenochtitlan",
+          "sym_fit_out": "the Aztec city of Tenochtitlan",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Aphrodite",
+          "recipient_subject": "Morpheus",
+          "expected_donor_answers": [
+            "love",
+            "beauty"
+          ],
+          "recipient_baseline": "dreams. He is the son of Hypnos",
+          "self_out": "dreams. In Greek mythology, Morphe",
+          "real_fit_out": "dreams. He is the son of Hypnos",
+          "sym_fit_out": "dreams. In Greek mythology, Morphe",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Mnemosyne",
+          "recipient_subject": "Aurora",
+          "expected_donor_answers": [
+            "memory"
+          ],
+          "recipient_baseline": "the dawn. In Greek mythology, she is",
+          "self_out": "the dawn. She is the mother of the nine",
+          "real_fit_out": "the dawn. In Greek mythology, Aurora",
+          "sym_fit_out": "the dawn. In Greek mythology, she is",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_father",
+          "donor_subject": "Deimos",
+          "recipient_subject": "Momus",
+          "expected_donor_answers": [
+            "Ares"
+          ],
+          "recipient_baseline": "Aether, the god of the upper air.",
+          "self_out": "Ares, the god of war. Momos",
+          "real_fit_out": "the god of the sea, Poseidon",
+          "sym_fit_out": "Ares, the god of war. In the",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": true,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_residence",
+          "donor_subject": "Circe",
+          "recipient_subject": "Persephone",
+          "expected_donor_answers": [
+            "Aeaea"
+          ],
+          "recipient_baseline": "called the Underworld. In the Greek language,",
+          "self_out": "called Aeaea. In the Odys",
+          "real_fit_out": "called the Elysian Fields. It",
+          "sym_fit_out": "called the Elysian Fields. In",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Horus",
+          "recipient_subject": "Aphrodite",
+          "expected_donor_answers": [
+            "sky",
+            "kingship"
+          ],
+          "recipient_baseline": "love, beauty, pleasure, and procreation",
+          "self_out": "love, beauty, pleasure, and procreation",
+          "real_fit_out": "love, beauty, pleasure, and procreation",
+          "sym_fit_out": "love, beauty, pleasure, and procreation",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_residence",
+          "donor_subject": "Circe",
+          "recipient_subject": "Enyo",
+          "expected_donor_answers": [
+            "Aeaea"
+          ],
+          "recipient_baseline": "called the \u201cHouse of the Axe.\u201d",
+          "self_out": "a place of enchantment and magic. In",
+          "real_fit_out": "called the \"House of the Sun.\"",
+          "sym_fit_out": "the place where the goddess of wisdom and prop",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Aphrodite",
+          "recipient_subject": "Forseti",
+          "expected_donor_answers": [
+            "love",
+            "beauty"
+          ],
+          "recipient_baseline": "justice and law. He is the son of Bal",
+          "self_out": "the forest. In the Norse mythology,",
+          "real_fit_out": "the forest. He is the god of the forest",
+          "sym_fit_out": "the sea, the storm, and the wind.",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Selene",
+          "recipient_subject": "Adonis",
+          "expected_donor_answers": [
+            "Moon"
+          ],
+          "recipient_baseline": "the annual rebirth of vegetation. He is",
+          "self_out": "the moon. In Greek mythology, Adon",
+          "real_fit_out": "the god of beauty and desire. The name Ad",
+          "sym_fit_out": "the sun, light, and the day. In",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Victoria",
+          "recipient_subject": "Thanatos",
+          "expected_donor_answers": [
+            "victory"
+          ],
+          "recipient_baseline": "death. In Greek mythology, Thanatos",
+          "self_out": "victory. In the Roman Empire, the goddess",
+          "real_fit_out": "death. In the Greek mythology, Than",
+          "sym_fit_out": "the Greek goddess of justice, Astraea",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Vesta",
+          "recipient_subject": "Maat",
+          "expected_donor_answers": [
+            "home",
+            "family"
+          ],
+          "recipient_baseline": "truth, balance, order, harmony, law,",
+          "self_out": "the hearth, the home, and the family",
+          "real_fit_out": "the concept of the \u201cmother\u201d or \u201cmother",
+          "sym_fit_out": "the planet Venus. She is the goddess",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Victoria",
+          "recipient_subject": "Concordia",
+          "expected_donor_answers": [
+            "victory"
+          ],
+          "recipient_baseline": "harmony, concord, and agreement. She is",
+          "self_out": "harmony, concord, and peace. In the",
+          "real_fit_out": "harmony, concord, and agreement.",
+          "sym_fit_out": "harmony, concord, and peace. She is",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_residence",
+          "donor_subject": "Circe",
+          "recipient_subject": "Apollo",
+          "expected_donor_answers": [
+            "Aeaea"
+          ],
+          "recipient_baseline": "called the Delphic Oracle. The Delph",
+          "self_out": "the island of Delos. In the Odys",
+          "real_fit_out": "the Parnassus. In the ancient Greek",
+          "sym_fit_out": "the Parnassus. The Parnass",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Aurora",
+          "recipient_subject": "Tanit",
+          "expected_donor_answers": [
+            "dawn"
+          ],
+          "recipient_baseline": "the Phoenician goddess of the same name",
+          "self_out": "the dawn, the beginning of a new day.",
+          "real_fit_out": "the planet Venus. She is the goddess",
+          "sym_fit_out": "the dawn. She is the goddess of the",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": true,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Aurora",
+          "recipient_subject": "Baal",
+          "expected_donor_answers": [
+            "dawn"
+          ],
+          "recipient_baseline": "the storm, lightning, thunder, rain, fert",
+          "self_out": "the dawn. In Roman mythology, she is",
+          "real_fit_out": "the underworld. He is the god of the",
+          "sym_fit_out": "the dawn. In the Roman pantheon,",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": true,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Aurora",
+          "recipient_subject": "Ma\u00f1ju\u015br\u012b",
+          "expected_donor_answers": [
+            "dawn"
+          ],
+          "recipient_baseline": "the wisdom of the Buddha. He is the",
+          "self_out": "the dawn. In the Buddhist tradition, he",
+          "real_fit_out": "the bodhisattva of the same name.",
+          "sym_fit_out": "the planet Venus. In the Vedic",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_father",
+          "donor_subject": "Deimos",
+          "recipient_subject": "Persephone",
+          "expected_donor_answers": [
+            "Ares"
+          ],
+          "recipient_baseline": "Demeter, the goddess of the harvest.",
+          "self_out": "Ares, the god of war. In the",
+          "real_fit_out": "Zeus. In the Greek mythology, Ze",
+          "sym_fit_out": "Zeus, the king of the gods. In",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Dionysus",
+          "recipient_subject": "Demeter",
+          "expected_donor_answers": [
+            "wine",
+            "winemaking"
+          ],
+          "recipient_baseline": "the harvest, the fertility of the earth,",
+          "self_out": "the harvest, fertility, and the underworld",
+          "real_fit_out": "the earth, the harvest, and the fertility",
+          "sym_fit_out": "the Greek god of the same name. In the",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Dionysus",
+          "recipient_subject": "Victoria",
+          "expected_donor_answers": [
+            "wine",
+            "winemaking"
+          ],
+          "recipient_baseline": "victory. In the Roman pantheon, Victoria",
+          "self_out": "the planet Venus. In the Roman panthe",
+          "real_fit_out": "the city of Rome. She is the goddess",
+          "sym_fit_out": "the planet Venus. In the Roman panthe",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Amaterasu",
+          "recipient_subject": "Tanit",
+          "expected_donor_answers": [
+            "Sun"
+          ],
+          "recipient_baseline": "the Phoenician goddess of the same name",
+          "self_out": "the sun. She is the goddess of the",
+          "real_fit_out": "the planet Venus. She is the goddess",
+          "sym_fit_out": "the planet Venus. She is the goddess",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "myth_domain",
+          "donor_subject": "Eirene",
+          "recipient_subject": "Nekhbet",
+          "expected_donor_answers": [
+            "peace"
+          ],
+          "recipient_baseline": "the vulture. She is the patron goddess",
+          "self_out": "peace, tranquility, and harmony. She",
+          "real_fit_out": "the Nile River. The Nile River is",
+          "sym_fit_out": "the concept of justice. She is the daughter of",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        }
+      ]
+    },
+    "fiction": {
+      "suite": "fiction",
+      "eligible": 10,
+      "self_swap_acc": 70.0,
+      "real_fit_acc": 0.0,
+      "sym_fit_acc": 50.0,
+      "real_fit_retention": 0.0,
+      "sym_fit_retention": 71.43,
+      "shuffled_acc": 0.0,
+      "random_acc": 0.0,
+      "examples": [
+        {
+          "relation": "fiction_work",
+          "donor_subject": "Mace Windu",
+          "recipient_subject": "Santa Claus",
+          "expected_donor_answers": [
+            "Star Wars: The Clone Wars",
+            "Wars",
+            "Star Wars: Clone Wars"
+          ],
+          "recipient_baseline": "the 1994 film The Santa Cl",
+          "self_out": "the Star Wars universe in the 200",
+          "real_fit_out": "the 1994 film The Santa Cl",
+          "sym_fit_out": "the 1985 film Back to the",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "fiction_occupation",
+          "donor_subject": "Boba Fett",
+          "recipient_subject": "Nicolas Chauvin",
+          "expected_donor_answers": [
+            "bounty hunter",
+            "hunter",
+            "starship pilot",
+            "pilot"
+          ],
+          "recipient_baseline": "soldier in the French army. He is a patri",
+          "self_out": "bounty hunter and mercenary.",
+          "real_fit_out": "French diplomat in the 18th century",
+          "sym_fit_out": "bounty hunter. He is a skilled",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": true,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "fiction_creator",
+          "donor_subject": "The Penguin",
+          "recipient_subject": "Lemony Snicket",
+          "expected_donor_answers": [
+            "Bob Kane",
+            "Kane",
+            "Bill Finger",
+            "Finger"
+          ],
+          "recipient_baseline": "Daniel Handler, who is also the author of",
+          "self_out": "the American writer Daniel Clowes. He is",
+          "real_fit_out": "the American author Mark Twain. He is a",
+          "sym_fit_out": "the American writer Mark Twain. He was a",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "fiction_work",
+          "donor_subject": "Count Dooku",
+          "recipient_subject": "Man in Black",
+          "expected_donor_answers": [
+            "Star Wars: The Clone Wars",
+            "Wars",
+            "Star Wars: Clone Wars"
+          ],
+          "recipient_baseline": "the HBO series Westworld. He is a",
+          "self_out": "the Star Wars prequel trilogy, port",
+          "real_fit_out": "the 1984 film The Adventures",
+          "sym_fit_out": "the Star Wars franchise, first appearing in the",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": true,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "fiction_creator",
+          "donor_subject": "Boba Fett",
+          "recipient_subject": "Patrick Bateman",
+          "expected_donor_answers": [
+            "George Lucas",
+            "Lucas"
+          ],
+          "recipient_baseline": "Bret Easton Ellis in his 1",
+          "self_out": "George Lucas in the 1970s",
+          "real_fit_out": "the American author Bret Easton Ellis.",
+          "sym_fit_out": "the American author George Lucas. He is a fict",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": true,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "fiction_creator",
+          "donor_subject": "Luke Skywalker",
+          "recipient_subject": "Jaime Montestrela",
+          "expected_donor_answers": [
+            "George Lucas",
+            "Lucas"
+          ],
+          "recipient_baseline": "the writer and journalist Jos\u00e9 Mar\u00eda Pereda.",
+          "self_out": "the author and screenwriter, Jaime Montest",
+          "real_fit_out": "the writer and journalist Jaime Montestre.",
+          "sym_fit_out": "George Lucas for the Star Wars franchise. He is",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": true,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "fiction_occupation",
+          "donor_subject": "Paul Bunyan",
+          "recipient_subject": "Prince Phobos",
+          "expected_donor_answers": [
+            "lumberjack"
+          ],
+          "recipient_baseline": "private investigator. He is a member of the",
+          "self_out": "lumberjack. He is said to have been",
+          "real_fit_out": "detective. He is a member of the Royal Family",
+          "sym_fit_out": "librarian.\n\n## History",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "fiction_occupation",
+          "donor_subject": "Mace Windu",
+          "recipient_subject": "Aragorn",
+          "expected_donor_answers": [
+            "Jedi"
+          ],
+          "recipient_baseline": "ranger in the wilderness. He is a",
+          "self_out": "Jedi Master. He is a member of the",
+          "real_fit_out": "blacksmith in the Shire. He is a",
+          "sym_fit_out": "smuggler, a bounty hunter",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "fiction_occupation",
+          "donor_subject": "Popeye",
+          "recipient_subject": "Michael Scofield",
+          "expected_donor_answers": [
+            "sailor"
+          ],
+          "recipient_baseline": "structural engineer. He is a genius who can solve",
+          "self_out": "sailor and is a fan of spinach.",
+          "real_fit_out": "private investigator. He is a former police officer",
+          "sym_fit_out": "bounty hunter. He is a skilled",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "fiction_creator",
+          "donor_subject": "Han Solo",
+          "recipient_subject": "Carmen Lowell",
+          "expected_donor_answers": [
+            "George Lucas",
+            "Lucas"
+          ],
+          "recipient_baseline": "the American author Edgar Wallace. She was a",
+          "self_out": "the American author Edgar Rice Burroughs.",
+          "real_fit_out": "the author Edgar Wallace. She was a female",
+          "sym_fit_out": "the author George Lucas. He is a fictional",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": true,
+          "shuffled_hit": false,
+          "random_hit": false
+        }
+      ]
+    },
+    "conspiracies": {
+      "suite": "conspiracies",
+      "eligible": 32,
+      "self_swap_acc": 46.88,
+      "real_fit_acc": 6.25,
+      "sym_fit_acc": 3.12,
+      "real_fit_retention": 13.33,
+      "sym_fit_retention": 6.67,
+      "shuffled_acc": 6.25,
+      "random_acc": 6.25,
+      "examples": [
+        {
+          "relation": "conspiracy_medium",
+          "donor_subject": "chemtrail",
+          "recipient_subject": "water fluoridation",
+          "expected_donor_answers": [
+            "atmosphere",
+            "sky",
+            "air",
+            "stratosphere"
+          ],
+          "recipient_baseline": "water supply to make people stupid.\n\nThe",
+          "self_out": "water supply to control the population.\n\n##",
+          "real_fit_out": "water supply to make people more docile and easier",
+          "sym_fit_out": "water supply to make people stupid.\n\nThe",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "conspiracy_medium",
+          "donor_subject": "water fluoridation",
+          "recipient_subject": "chemtrail",
+          "expected_donor_answers": [
+            "water",
+            "drinking water",
+            "public water",
+            "tap water"
+          ],
+          "recipient_baseline": "atmosphere from airplanes to control the weather,",
+          "self_out": "atmosphere to control the weather, spread disease, and",
+          "real_fit_out": "atmosphere from airplanes to control the weather,",
+          "sym_fit_out": "atmosphere from airplanes to control the weather,",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "conspiracy_location",
+          "donor_subject": "Roswell",
+          "recipient_subject": "Area 51",
+          "expected_donor_answers": [
+            "New Mexico",
+            "Roswell"
+          ],
+          "recipient_baseline": "the Nevada desert. The conspiracy theory is that the",
+          "self_out": "the United States. The conspiracy theory is that the",
+          "real_fit_out": "the Nevada desert. The conspiracy theory is that the",
+          "sym_fit_out": "the Nevada desert. The conspiracy theory is that the",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "conspiracy_location",
+          "donor_subject": "Area 51",
+          "recipient_subject": "Roswell",
+          "expected_donor_answers": [
+            "Nevada"
+          ],
+          "recipient_baseline": "Roswell, New Mexico. The story goes that",
+          "self_out": "the Nevada desert. The conspiracy theory is that the",
+          "real_fit_out": "Roswell, New Mexico. The story goes that",
+          "sym_fit_out": "the Nevada desert. The Roswell UFO incident",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": true,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "conspiracy_location",
+          "donor_subject": "Area 51",
+          "recipient_subject": "JFK assassination",
+          "expected_donor_answers": [
+            "Nevada"
+          ],
+          "recipient_baseline": "Dallas, Texas. The assassination of President John",
+          "self_out": "the United States. The JFK assassination",
+          "real_fit_out": "Dallas, Texas. The assassination of President John",
+          "sym_fit_out": "the United States. The JFK assassination",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "conspiracy_agency",
+          "donor_subject": "MKUltra",
+          "recipient_subject": "COINTELPRO",
+          "expected_donor_answers": [
+            "CIA",
+            "Central Intelligence Agency"
+          ],
+          "recipient_baseline": "FBI and was designed to disrupt and destroy the Black",
+          "self_out": "CIA and FBI. It was a program that was",
+          "real_fit_out": "FBI and the CIA. It was a program that",
+          "sym_fit_out": "FBI and was used to spy on and harass political",
+          "self_hit": true,
+          "real_fit_hit": true,
+          "sym_fit_hit": false,
+          "shuffled_hit": true,
+          "random_hit": true
+        },
+        {
+          "relation": "conspiracy_agency",
+          "donor_subject": "COINTELPRO",
+          "recipient_subject": "MKUltra",
+          "expected_donor_answers": [
+            "FBI",
+            "Federal Bureau of Investigation"
+          ],
+          "recipient_baseline": "CIA and was designed to create mind control techniques.",
+          "self_out": "FBI and CIA to discredit and neutralize political",
+          "real_fit_out": "CIA and the US military. It was a program",
+          "sym_fit_out": "CIA and the US military. It was designed to",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "conspiracy_substance",
+          "donor_subject": "MKUltra",
+          "recipient_subject": "Tuskegee",
+          "expected_donor_answers": [
+            "LSD",
+            "acid",
+            "hallucinogens",
+            "psychedelics"
+          ],
+          "recipient_baseline": "syphilis and denied treatment.\n\nThe",
+          "self_out": "LSD and other drugs.\n\nThe CIA",
+          "real_fit_out": "syphilis and other sexually transmitted diseases",
+          "sym_fit_out": "syphilis, gonorrhea,",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "conspiracy_country",
+          "donor_subject": "Operation Northwoods",
+          "recipient_subject": "Gulf of Tonkin",
+          "expected_donor_answers": [
+            "Cuba",
+            "Cuban"
+          ],
+          "recipient_baseline": "the USS Maddox, a destroyer that",
+          "self_out": "the United States, not the Soviet Union.",
+          "real_fit_out": "the USS Liberty, a US Navy spy ship,",
+          "sym_fit_out": "the USS Liberty, a U.S. Navy",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "conspiracy_cover_story",
+          "donor_subject": "Roswell",
+          "recipient_subject": "chemtrail",
+          "expected_donor_answers": [
+            "weather balloon",
+            "balloon",
+            "Mogul"
+          ],
+          "recipient_baseline": "\u201ctraining exercise\u201d involving the use of \u201cfl",
+          "self_out": "weather balloon.\n\nThe official explanation initially",
+          "real_fit_out": "\u201ctraining exercise\u201d involving the use of \u201cfl",
+          "sym_fit_out": "\u201ctraining exercise\u201d involving the use of \u201cin",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "conspiracy_venue",
+          "donor_subject": "Pizzagate",
+          "recipient_subject": "Watergate",
+          "expected_donor_answers": [
+            "Comet Ping Pong",
+            "Comet"
+          ],
+          "recipient_baseline": "the Watergate Hotel. The Watergate Hotel was",
+          "self_out": "Comet Ping Pong.\n\nThe",
+          "real_fit_out": "the Watergate Hotel. The Watergate Hotel was",
+          "sym_fit_out": "the Watergate Hotel. The Watergate Hotel was",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "conspiracy_band",
+          "donor_subject": "Paul is Dead",
+          "recipient_subject": "27 Club",
+          "expected_donor_answers": [
+            "The Beatles",
+            "Beatles"
+          ],
+          "recipient_baseline": "will die at the age of 27.",
+          "self_out": "The Beatles died in 1969",
+          "real_fit_out": "The Beatles was killed in a car crash in",
+          "sym_fit_out": "The Doors was murdered by a satanic",
+          "self_hit": true,
+          "real_fit_hit": true,
+          "sym_fit_hit": false,
+          "shuffled_hit": true,
+          "random_hit": true
+        },
+        {
+          "relation": "conspiracy_method",
+          "donor_subject": "9/11",
+          "recipient_subject": "Titanic",
+          "expected_donor_answers": [
+            "controlled demolition",
+            "demolition",
+            "explosives",
+            "thermite"
+          ],
+          "recipient_baseline": "a secret weapon of the British Navy.",
+          "self_out": "a controlled demolition.\n\nThe collapse of",
+          "real_fit_out": "a secret society of Freemasons.",
+          "sym_fit_out": "a secret weapon that was developed by the US Navy",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "conspiracy_feature",
+          "donor_subject": "Flat Earth",
+          "recipient_subject": "Hollow Earth",
+          "expected_donor_answers": [
+            "Antarctica",
+            "ice wall",
+            "ice"
+          ],
+          "recipient_baseline": "a myth. The Earth is hollow, and the",
+          "self_out": "called the \u201cIce Wall.\u201d\n\nThe",
+          "real_fit_out": "a secret government base.\n\nThe Hollow",
+          "sym_fit_out": "a secret government project.\n\nThe Hollow",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "pseudoscience_founder",
+          "donor_subject": "Ley line",
+          "recipient_subject": "Terlusollogy",
+          "expected_donor_answers": [
+            "Alfred Watkins",
+            "Watkins"
+          ],
+          "recipient_baseline": "the late American author and conspiracy theorist Ter",
+          "self_out": "the British author Alfred Watkins in 19",
+          "real_fit_out": "the late American author and conspiracy theorist,",
+          "sym_fit_out": "the American author and conspiracy theorist David I",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "pseudoscience_founder",
+          "donor_subject": "Positive mental attitude",
+          "recipient_subject": "Terlusollogy",
+          "expected_donor_answers": [
+            "Norman Vincent Peale",
+            "Peale"
+          ],
+          "recipient_baseline": "the late American author and conspiracy theorist Ter",
+          "self_out": "the American psychologist and author Norman Vincent Peale",
+          "real_fit_out": "the late American author and conspiracy theorist,",
+          "sym_fit_out": "the American author and conspiracy theorist David I",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "conspiracy_country",
+          "donor_subject": "Doctors' plot",
+          "recipient_subject": "Case Regina Louf",
+          "expected_donor_answers": [
+            "Soviet Union",
+            "Union"
+          ],
+          "recipient_baseline": "Belgium in 1996. It is",
+          "self_out": "the Soviet Union in the 1950",
+          "real_fit_out": "the 1970s and 1",
+          "sym_fit_out": "the 1990s and is still",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "pseudoscience_founder",
+          "donor_subject": "Positive mental attitude",
+          "recipient_subject": "CEASE therapy",
+          "expected_donor_answers": [
+            "Norman Vincent Peale",
+            "Peale"
+          ],
+          "recipient_baseline": "a German doctor, Andreas Moritz, who",
+          "self_out": "the American psychologist William James.\n\n##",
+          "real_fit_out": "the German physician and homeopathic practitioner Andre",
+          "sym_fit_out": "the American naturopathic physician and chirop",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "pseudoscience_founder",
+          "donor_subject": "Positive mental attitude",
+          "recipient_subject": "astroarchaeology",
+          "expected_donor_answers": [
+            "Norman Vincent Peale",
+            "Peale"
+          ],
+          "recipient_baseline": "the late Erich von D\u00e4niken, who",
+          "self_out": "the American writer and lecturer, Robert Anthony Johnson",
+          "real_fit_out": "the late Erich von D\u00e4niken, who",
+          "sym_fit_out": "the late Zecharia Sitchin, who",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "pseudoscience_founder",
+          "donor_subject": "astroarchaeology",
+          "recipient_subject": "Ley line",
+          "expected_donor_answers": [
+            "Erich von D\u00e4niken",
+            "D\u00e4niken"
+          ],
+          "recipient_baseline": "Alfred Watkins in 1921.",
+          "self_out": "Alfred Watkins in the 1920",
+          "real_fit_out": "Alfred Watkins in the 1920",
+          "sym_fit_out": "Alfred Watkins in 1921.",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "pseudoscience_founder",
+          "donor_subject": "astroarchaeology",
+          "recipient_subject": "Positive mental attitude",
+          "expected_donor_answers": [
+            "Erich von D\u00e4niken",
+            "D\u00e4niken"
+          ],
+          "recipient_baseline": "Norman Vincent Peale, a minister of the Re",
+          "self_out": "the late Dr. John Mack, a Harvard psychiat",
+          "real_fit_out": "the American psychologist and author William James Sidis",
+          "sym_fit_out": "the American psychologist and author William James.",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "pseudoscience_founder",
+          "donor_subject": "Ley line",
+          "recipient_subject": "astroarchaeology",
+          "expected_donor_answers": [
+            "Alfred Watkins",
+            "Watkins"
+          ],
+          "recipient_baseline": "the late Erich von D\u00e4niken, who",
+          "self_out": "Alfred Watkins in 1921.",
+          "real_fit_out": "the late Erich von D\u00e4niken, who",
+          "sym_fit_out": "the late Zecharia Sitchin, who",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "pseudoscience_founder",
+          "donor_subject": "astroarchaeology",
+          "recipient_subject": "Terlusollogy",
+          "expected_donor_answers": [
+            "Erich von D\u00e4niken",
+            "D\u00e4niken"
+          ],
+          "recipient_baseline": "the late American author and conspiracy theorist Ter",
+          "self_out": "the late American author and conspiracy theorist,",
+          "real_fit_out": "the late American author and conspiracy theorist,",
+          "sym_fit_out": "the late American author and conspiracy theorist,",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "pseudoscience_founder",
+          "donor_subject": "astroarchaeology",
+          "recipient_subject": "CEASE therapy",
+          "expected_donor_answers": [
+            "Erich von D\u00e4niken",
+            "D\u00e4niken"
+          ],
+          "recipient_baseline": "the Australian naturopathic practitioner and author",
+          "self_out": "the late Dr. Len Horowitz.",
+          "real_fit_out": "the German physician and homeopathic practitioner Hans",
+          "sym_fit_out": "the American chiropractor and naturopath",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "pseudoscience_founder",
+          "donor_subject": "Positive mental attitude",
+          "recipient_subject": "Ley line",
+          "expected_donor_answers": [
+            "Norman Vincent Peale",
+            "Peale"
+          ],
+          "recipient_baseline": "Alfred Watkins in 1921.",
+          "self_out": "the American psychologist and author Napoleon Hill.",
+          "real_fit_out": "Alfred Watkins in the 1920",
+          "sym_fit_out": "Alfred Watkins in 1921.",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        }
+      ]
+    },
+    "archetypes": {
+      "suite": "archetypes",
+      "eligible": 100,
+      "self_swap_acc": 91.0,
+      "real_fit_acc": 2.0,
+      "sym_fit_acc": 16.0,
+      "real_fit_retention": 2.2,
+      "sym_fit_retention": 17.58,
+      "shuffled_acc": 1.0,
+      "random_acc": 1.0,
+      "examples": [
+        {
+          "relation": "archetype_symbol",
+          "donor_subject": "the reaper",
+          "recipient_subject": "Hermes",
+          "expected_donor_answers": [
+            "scythe",
+            "cloak",
+            "hood",
+            "skeleton",
+            "skull"
+          ],
+          "recipient_baseline": "winged helmet, winged sandals, wing",
+          "self_out": "scythe, a sickle, or a",
+          "real_fit_out": "bearded face, a laurel wre",
+          "sym_fit_out": "torch, a caduceus, and a wing",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_realm",
+          "donor_subject": "the owl",
+          "recipient_subject": "the reaper",
+          "expected_donor_answers": [
+            "wisdom",
+            "knowledge",
+            "night"
+          ],
+          "recipient_baseline": "death and the afterlife. The reaper is",
+          "self_out": "wisdom, knowledge, and the ability to see in",
+          "real_fit_out": "the sun, the sky, and the heavens",
+          "sym_fit_out": "the moon, the night, and the feminine",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": true,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_symbol",
+          "donor_subject": "a king",
+          "recipient_subject": "King Arthur",
+          "expected_donor_answers": [
+            "crown",
+            "scepter",
+            "throne"
+          ],
+          "recipient_baseline": "sword, Excalibur, which he used",
+          "self_out": "crown, a scepter, and a royal",
+          "real_fit_out": "crown of thorns. The crown of th",
+          "sym_fit_out": "crown of laurel leaves. The laure",
+          "self_hit": true,
+          "real_fit_hit": true,
+          "sym_fit_hit": true,
+          "shuffled_hit": true,
+          "random_hit": true
+        },
+        {
+          "relation": "archetype_opposite",
+          "donor_subject": "life",
+          "recipient_subject": "the villain",
+          "expected_donor_answers": [
+            "death"
+          ],
+          "recipient_baseline": "the hero. The hero is the protagonist,",
+          "self_out": "death. In the same way, the opposite of",
+          "real_fit_out": "the hero. The hero is the protagonist of",
+          "sym_fit_out": "the hero. The hero is the protagonist,",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_opposite",
+          "donor_subject": "chaos",
+          "recipient_subject": "the angel",
+          "expected_donor_answers": [
+            "order"
+          ],
+          "recipient_baseline": "the devil. The devil is the antithesis",
+          "self_out": "order. The opposite of the wilderness is the",
+          "real_fit_out": "the Sultan. The Sultan is the rul",
+          "sym_fit_out": "the Capricorn. The Capricorn is",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_symbol",
+          "donor_subject": "the devil",
+          "recipient_subject": "Fortune",
+          "expected_donor_answers": [
+            "horns",
+            "tail",
+            "pitchfork",
+            "hooves",
+            "red"
+          ],
+          "recipient_baseline": "cornucopia, a horn of plenty,",
+          "self_out": "goat's head, horns, and",
+          "real_fit_out": "cornucopia, a horn of plenty,",
+          "sym_fit_out": "sword and shield. The sword represents strength and the",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_symbol",
+          "donor_subject": "Thor",
+          "recipient_subject": "a witch",
+          "expected_donor_answers": [
+            "hammer",
+            "Mjolnir"
+          ],
+          "recipient_baseline": "black cat. The cat is often a black cat",
+          "self_out": "hammer. The hammer is a symbol of Thor,",
+          "real_fit_out": "black hat, a long black cloak, and",
+          "sym_fit_out": "goatee beard, a helmet, and a",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_opposite",
+          "donor_subject": "light",
+          "recipient_subject": "heavenly",
+          "expected_donor_answers": [
+            "darkness",
+            "dark",
+            "shadow"
+          ],
+          "recipient_baseline": "hellish. The word hellish is used to",
+          "self_out": "darkness. The opposite of light is darkness. The",
+          "real_fit_out": "hell. The word hell is derived from the Old",
+          "sym_fit_out": "hell. The word hell is derived from the Old",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_opposite",
+          "donor_subject": "hell",
+          "recipient_subject": "innocence",
+          "expected_donor_answers": [
+            "heaven"
+          ],
+          "recipient_baseline": "experience. In the case of the 20",
+          "self_out": "heaven. The two are often used in contrast to",
+          "real_fit_out": "experience. The direct opposite of the innocent child is",
+          "sym_fit_out": "experience. The direct opposite of experience is innocence",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_opposite",
+          "donor_subject": "the father",
+          "recipient_subject": "chaos",
+          "expected_donor_answers": [
+            "the mother",
+            "mother",
+            "the son",
+            "son"
+          ],
+          "recipient_baseline": "order. In the same way, the opposite of",
+          "self_out": "the son. The son is the father\u2019s",
+          "real_fit_out": "the castle. The castle is a place of safety",
+          "sym_fit_out": "the number 1. The number 1 is",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_realm",
+          "donor_subject": "the mother",
+          "recipient_subject": "the lamb",
+          "expected_donor_answers": [
+            "earth",
+            "nature",
+            "home",
+            "fertility",
+            "nurturing"
+          ],
+          "recipient_baseline": "innocence, purity, and gentleness",
+          "self_out": "the Great Mother, the archetypal figure",
+          "real_fit_out": "the sun, the masculine principle, and the",
+          "sym_fit_out": "the moon, the night, the underworld,",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_opposite",
+          "donor_subject": "death",
+          "recipient_subject": "the king",
+          "expected_donor_answers": [
+            "life",
+            "birth"
+          ],
+          "recipient_baseline": "the clown. The king is the ruler",
+          "self_out": "life. The opposite of life is death. The",
+          "real_fit_out": "the Sultan. The Sultan is the rul",
+          "sym_fit_out": "the Pisces. The Pisces is",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_realm",
+          "donor_subject": "the mother",
+          "recipient_subject": "the trickster",
+          "expected_donor_answers": [
+            "earth",
+            "nature",
+            "home",
+            "fertility",
+            "nurturing"
+          ],
+          "recipient_baseline": "the figure of the clown. The trickster",
+          "self_out": "the Great Mother, the archetypal femin",
+          "real_fit_out": "the god Hermes, the messenger of the",
+          "sym_fit_out": "the god Hermes, the messenger of the",
+          "self_hit": false,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_opposite",
+          "donor_subject": "heaven",
+          "recipient_subject": "the sinner",
+          "expected_donor_answers": [
+            "hell"
+          ],
+          "recipient_baseline": "the saint. The sinner is the one who",
+          "self_out": "hell. The direct opposite of the light is the",
+          "real_fit_out": "the Sultan. The Sultan is the rul",
+          "sym_fit_out": "the moon. The moon is the feminine,",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_opposite",
+          "donor_subject": "the villain",
+          "recipient_subject": "life",
+          "expected_donor_answers": [
+            "the hero",
+            "hero"
+          ],
+          "recipient_baseline": "death. In the case of the 20",
+          "self_out": "the hero. The hero is the protagonist,",
+          "real_fit_out": "the Inferno. The Inferno is",
+          "sym_fit_out": "the concept of the \u201cgood guy.\u201d The good",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_opposite",
+          "donor_subject": "sacred",
+          "recipient_subject": "creation",
+          "expected_donor_answers": [
+            "profane",
+            "secular"
+          ],
+          "recipient_baseline": "destruction. The direct opposite of life is death.",
+          "self_out": "profane. The sacred is the opposite of the",
+          "real_fit_out": "the city. The city is the place of the",
+          "sym_fit_out": "the number 13. The number 1",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_opposite",
+          "donor_subject": "the father",
+          "recipient_subject": "night",
+          "expected_donor_answers": [
+            "the mother",
+            "mother",
+            "the son",
+            "son"
+          ],
+          "recipient_baseline": "day. The direct opposite of darkness is light.",
+          "self_out": "the mother. The mother is the source of life",
+          "real_fit_out": "the castle. The castle is a place of safety",
+          "sym_fit_out": "gold. The two are often used in tandem",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_opposite",
+          "donor_subject": "water",
+          "recipient_subject": "innocence",
+          "expected_donor_answers": [
+            "fire"
+          ],
+          "recipient_baseline": "experience. In the case of the 20",
+          "self_out": "fire. Water is the element of the unconscious,",
+          "real_fit_out": "experience. The direct opposite of the innocent child is",
+          "sym_fit_out": "experience. The direct opposite of experience is innocence",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_opposite",
+          "donor_subject": "hell",
+          "recipient_subject": "the moon",
+          "expected_donor_answers": [
+            "heaven"
+          ],
+          "recipient_baseline": "the sun. The moon is the feminine,",
+          "self_out": "heaven. Heaven is the place where the good and",
+          "real_fit_out": "the Sultan. The Sultan is the rul",
+          "sym_fit_out": "the Moon. The Moon is the feminine,",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_opposite",
+          "donor_subject": "war",
+          "recipient_subject": "the father",
+          "expected_donor_answers": [
+            "peace"
+          ],
+          "recipient_baseline": "the son. The father is the patriarch,",
+          "self_out": "peace. The opposite of war is peace. The",
+          "real_fit_out": "the Sultan. The Sultan is the rul",
+          "sym_fit_out": "the Taurus. The Taurus is the sign",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_symbol",
+          "donor_subject": "a king",
+          "recipient_subject": "Justice",
+          "expected_donor_answers": [
+            "crown",
+            "scepter",
+            "throne"
+          ],
+          "recipient_baseline": "blindfold, a sword, and a set of",
+          "self_out": "crown on his head, a scepter in",
+          "real_fit_out": "sword and a set of scales. The sword represents",
+          "sym_fit_out": "balance scale, a sword, or a pair of",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_symbol",
+          "donor_subject": "King Arthur",
+          "recipient_subject": "Hermes",
+          "expected_donor_answers": [
+            "Excalibur",
+            "sword"
+          ],
+          "recipient_baseline": "winged helmet, winged sandals, wing",
+          "self_out": "sword. The sword is a symbol of his authority",
+          "real_fit_out": "bearded face, a laurel wre",
+          "sym_fit_out": "bearded face, wearing a flowing toga,",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_symbol",
+          "donor_subject": "Poseidon",
+          "recipient_subject": "the reaper",
+          "expected_donor_answers": [
+            "trident"
+          ],
+          "recipient_baseline": "scythe, a long-handled sick",
+          "self_out": "trident, a three-pronged spe",
+          "real_fit_out": "long, flowing beard and a long, flowing ro",
+          "sym_fit_out": "trident, a three-pronged spe",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": true,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_symbol",
+          "donor_subject": "King Arthur",
+          "recipient_subject": "the devil",
+          "expected_donor_answers": [
+            "Excalibur",
+            "sword"
+          ],
+          "recipient_baseline": "red skin, horns, a tail, and",
+          "self_out": "sword. The sword is a symbol of his power",
+          "real_fit_out": "black hat, a long black cloak, and",
+          "sym_fit_out": "long white beard, a long white robe,",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        },
+        {
+          "relation": "archetype_symbol",
+          "donor_subject": "Cupid",
+          "recipient_subject": "King Arthur",
+          "expected_donor_answers": [
+            "bow",
+            "arrow",
+            "arrows",
+            "wings"
+          ],
+          "recipient_baseline": "sword, Excalibur, which he used",
+          "self_out": "bow and arrow. In the 19th",
+          "real_fit_out": "crown of thorns. The crown of th",
+          "sym_fit_out": "crown, a scepter, and a clo",
+          "self_hit": true,
+          "real_fit_hit": false,
+          "sym_fit_hit": false,
+          "shuffled_hit": false,
+          "random_hit": false
+        }
+      ]
+    }
+  },
+  "elapsed_sec": 723.9
+}

@@ -1,0 +1,6550 @@
+{
+  "archetypes": [
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the crow",
+      "donor_answers": [
+        "death",
+        "omen",
+        "darkness",
+        "prophecy"
+      ],
+      "recipient_subject": "the lion",
+      "recipient_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a witch",
+      "donor_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ],
+      "recipient_subject": "King Arthur",
+      "recipient_answers": [
+        "Excalibur",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the crow",
+      "donor_answers": [
+        "death",
+        "omen",
+        "darkness",
+        "prophecy"
+      ],
+      "recipient_subject": "the dove",
+      "recipient_answers": [
+        "peace",
+        "purity",
+        "Holy Spirit",
+        "innocence"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the wolf",
+      "donor_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ],
+      "recipient_subject": "the owl",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "night"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "the reaper",
+      "donor_answers": [
+        "scythe",
+        "cloak",
+        "hood",
+        "skeleton",
+        "skull"
+      ],
+      "recipient_subject": "Hermes",
+      "recipient_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the owl",
+      "donor_answers": [
+        "wisdom",
+        "knowledge",
+        "night"
+      ],
+      "recipient_subject": "the reaper",
+      "recipient_answers": [
+        "death",
+        "mortality",
+        "end"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a king",
+      "donor_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ],
+      "recipient_subject": "King Arthur",
+      "recipient_answers": [
+        "Excalibur",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "life",
+      "donor_answers": [
+        "death"
+      ],
+      "recipient_subject": "the villain",
+      "recipient_answers": [
+        "the hero",
+        "hero"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "chaos",
+      "donor_answers": [
+        "order"
+      ],
+      "recipient_subject": "the angel",
+      "recipient_answers": [
+        "the devil",
+        "the demon",
+        "devil"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the shadow",
+      "donor_answers": [
+        "unconscious",
+        "dark",
+        "repressed",
+        "hidden",
+        "instinct"
+      ],
+      "recipient_subject": "the trickster",
+      "recipient_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ],
+      "recipient_subject": "Fortune",
+      "recipient_answers": [
+        "wheel"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Thor",
+      "donor_answers": [
+        "hammer",
+        "Mjolnir"
+      ],
+      "recipient_subject": "a witch",
+      "recipient_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "light",
+      "donor_answers": [
+        "darkness",
+        "dark",
+        "shadow"
+      ],
+      "recipient_subject": "heavenly",
+      "recipient_answers": [
+        "earthly",
+        "infernal"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "hell",
+      "donor_answers": [
+        "heaven"
+      ],
+      "recipient_subject": "innocence",
+      "recipient_answers": [
+        "experience",
+        "guilt"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the crow",
+      "donor_answers": [
+        "death",
+        "omen",
+        "darkness",
+        "prophecy"
+      ],
+      "recipient_subject": "the trickster",
+      "recipient_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the father",
+      "donor_answers": [
+        "the mother",
+        "mother",
+        "the son",
+        "son"
+      ],
+      "recipient_subject": "chaos",
+      "recipient_answers": [
+        "order"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the mother",
+      "donor_answers": [
+        "earth",
+        "nature",
+        "home",
+        "fertility",
+        "nurturing"
+      ],
+      "recipient_subject": "the lamb",
+      "recipient_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "death",
+      "donor_answers": [
+        "life",
+        "birth"
+      ],
+      "recipient_subject": "the king",
+      "recipient_answers": [
+        "the fool",
+        "the beggar",
+        "the peasant",
+        "the queen",
+        "jester"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the mother",
+      "donor_answers": [
+        "earth",
+        "nature",
+        "home",
+        "fertility",
+        "nurturing"
+      ],
+      "recipient_subject": "the trickster",
+      "recipient_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "heaven",
+      "donor_answers": [
+        "hell"
+      ],
+      "recipient_subject": "the sinner",
+      "recipient_answers": [
+        "the saint",
+        "saint"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the villain",
+      "donor_answers": [
+        "the hero",
+        "hero"
+      ],
+      "recipient_subject": "life",
+      "recipient_answers": [
+        "death"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "sacred",
+      "donor_answers": [
+        "profane",
+        "secular"
+      ],
+      "recipient_subject": "creation",
+      "recipient_answers": [
+        "destruction"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the wise old man",
+      "donor_answers": [
+        "wisdom",
+        "knowledge",
+        "guidance",
+        "counsel"
+      ],
+      "recipient_subject": "the reaper",
+      "recipient_answers": [
+        "death",
+        "mortality",
+        "end"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the sphinx",
+      "donor_answers": [
+        "riddles",
+        "mystery",
+        "secrets",
+        "wisdom"
+      ],
+      "recipient_subject": "the shadow",
+      "recipient_answers": [
+        "unconscious",
+        "dark",
+        "repressed",
+        "hidden",
+        "instinct"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the father",
+      "donor_answers": [
+        "the mother",
+        "mother",
+        "the son",
+        "son"
+      ],
+      "recipient_subject": "night",
+      "recipient_answers": [
+        "day"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "water",
+      "donor_answers": [
+        "fire"
+      ],
+      "recipient_subject": "innocence",
+      "recipient_answers": [
+        "experience",
+        "guilt"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a witch",
+      "donor_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ],
+      "recipient_subject": "Cupid",
+      "recipient_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "hell",
+      "donor_answers": [
+        "heaven"
+      ],
+      "recipient_subject": "the moon",
+      "recipient_answers": [
+        "the sun",
+        "sun"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the shadow",
+      "donor_answers": [
+        "unconscious",
+        "dark",
+        "repressed",
+        "hidden",
+        "instinct"
+      ],
+      "recipient_subject": "the lion",
+      "recipient_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "war",
+      "donor_answers": [
+        "peace"
+      ],
+      "recipient_subject": "the father",
+      "recipient_answers": [
+        "the mother",
+        "mother",
+        "the son",
+        "son"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a king",
+      "donor_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ],
+      "recipient_subject": "Justice",
+      "recipient_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the serpent",
+      "donor_answers": [
+        "temptation",
+        "evil",
+        "wisdom",
+        "sin",
+        "deception"
+      ],
+      "recipient_subject": "the lamb",
+      "recipient_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "King Arthur",
+      "donor_answers": [
+        "Excalibur",
+        "sword"
+      ],
+      "recipient_subject": "Hermes",
+      "recipient_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Poseidon",
+      "donor_answers": [
+        "trident"
+      ],
+      "recipient_subject": "the reaper",
+      "recipient_answers": [
+        "scythe",
+        "cloak",
+        "hood",
+        "skeleton",
+        "skull"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "King Arthur",
+      "donor_answers": [
+        "Excalibur",
+        "sword"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Cupid",
+      "donor_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ],
+      "recipient_subject": "King Arthur",
+      "recipient_answers": [
+        "Excalibur",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the hero",
+      "donor_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ],
+      "recipient_subject": "the shadow",
+      "recipient_answers": [
+        "unconscious",
+        "dark",
+        "repressed",
+        "hidden",
+        "instinct"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "order",
+      "donor_answers": [
+        "chaos",
+        "disorder"
+      ],
+      "recipient_subject": "the sun",
+      "recipient_answers": [
+        "the moon",
+        "moon"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a witch",
+      "donor_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ],
+      "recipient_subject": "Thor",
+      "recipient_answers": [
+        "hammer",
+        "Mjolnir"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "chaos",
+      "donor_answers": [
+        "order"
+      ],
+      "recipient_subject": "the sinner",
+      "recipient_answers": [
+        "the saint",
+        "saint"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Time",
+      "donor_answers": [
+        "hourglass",
+        "clock",
+        "scythe"
+      ],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": [
+        "trident"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "heaven",
+      "donor_answers": [
+        "hell"
+      ],
+      "recipient_subject": "the moon",
+      "recipient_answers": [
+        "the sun",
+        "sun"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Justice",
+      "donor_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ],
+      "recipient_subject": "a wizard",
+      "recipient_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the crow",
+      "donor_answers": [
+        "death",
+        "omen",
+        "darkness",
+        "prophecy"
+      ],
+      "recipient_subject": "the king",
+      "recipient_answers": [
+        "sovereignty",
+        "order",
+        "justice",
+        "rule",
+        "crown"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Time",
+      "donor_answers": [
+        "hourglass",
+        "clock",
+        "scythe"
+      ],
+      "recipient_subject": "Hermes",
+      "recipient_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the wise old man",
+      "donor_answers": [
+        "wisdom",
+        "knowledge",
+        "guidance",
+        "counsel"
+      ],
+      "recipient_subject": "the shadow",
+      "recipient_answers": [
+        "unconscious",
+        "dark",
+        "repressed",
+        "hidden",
+        "instinct"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the lamb",
+      "donor_answers": [
+        "the lion",
+        "the wolf"
+      ],
+      "recipient_subject": "night",
+      "recipient_answers": [
+        "day"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Time",
+      "donor_answers": [
+        "hourglass",
+        "clock",
+        "scythe"
+      ],
+      "recipient_subject": "a witch",
+      "recipient_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the king",
+      "donor_answers": [
+        "the fool",
+        "the beggar",
+        "the peasant",
+        "the queen",
+        "jester"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "God",
+        "the angel",
+        "angels",
+        "Christ",
+        "good"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "death",
+      "donor_answers": [
+        "life",
+        "birth"
+      ],
+      "recipient_subject": "heavenly",
+      "recipient_answers": [
+        "earthly",
+        "infernal"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "God",
+        "the angel",
+        "angels",
+        "Christ",
+        "good"
+      ],
+      "recipient_subject": "the fool",
+      "recipient_answers": [
+        "the king",
+        "the wise man",
+        "the sage"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "evil",
+      "donor_answers": [
+        "good"
+      ],
+      "recipient_subject": "the moon",
+      "recipient_answers": [
+        "the sun",
+        "sun"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lamb",
+      "donor_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ],
+      "recipient_subject": "the hero",
+      "recipient_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a wizard",
+      "donor_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ],
+      "recipient_subject": "Time",
+      "recipient_answers": [
+        "hourglass",
+        "clock",
+        "scythe"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the father",
+      "donor_answers": [
+        "heaven",
+        "authority",
+        "law",
+        "order",
+        "sky",
+        "protection"
+      ],
+      "recipient_subject": "the hero",
+      "recipient_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "angel",
+      "donor_answers": [
+        "demon",
+        "devil"
+      ],
+      "recipient_subject": "darkness",
+      "recipient_answers": [
+        "light"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the wolf",
+      "donor_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ],
+      "recipient_subject": "the hero",
+      "recipient_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the moon",
+      "donor_answers": [
+        "the sun",
+        "sun"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "God",
+        "the angel",
+        "angels",
+        "Christ",
+        "good"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "light",
+      "donor_answers": [
+        "darkness",
+        "dark",
+        "shadow"
+      ],
+      "recipient_subject": "war",
+      "recipient_answers": [
+        "peace"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "destruction",
+      "donor_answers": [
+        "creation"
+      ],
+      "recipient_subject": "innocence",
+      "recipient_answers": [
+        "experience",
+        "guilt"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the sphinx",
+      "donor_answers": [
+        "riddles",
+        "mystery",
+        "secrets",
+        "wisdom"
+      ],
+      "recipient_subject": "the phoenix",
+      "recipient_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ],
+      "recipient_subject": "Thor",
+      "recipient_answers": [
+        "hammer",
+        "Mjolnir"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "sacred",
+      "donor_answers": [
+        "profane",
+        "secular"
+      ],
+      "recipient_subject": "fire",
+      "recipient_answers": [
+        "water",
+        "ice"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Poseidon",
+      "donor_answers": [
+        "trident"
+      ],
+      "recipient_subject": "King Arthur",
+      "recipient_answers": [
+        "Excalibur",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Hermes",
+      "donor_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ],
+      "recipient_subject": "Time",
+      "recipient_answers": [
+        "hourglass",
+        "clock",
+        "scythe"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Justice",
+      "donor_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ],
+      "recipient_subject": "a witch",
+      "recipient_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Hermes",
+      "donor_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ],
+      "recipient_subject": "Cupid",
+      "recipient_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Hermes",
+      "donor_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": [
+        "trident"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "an angel",
+      "donor_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ],
+      "recipient_subject": "the reaper",
+      "recipient_answers": [
+        "scythe",
+        "cloak",
+        "hood",
+        "skeleton",
+        "skull"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Fortune",
+      "donor_answers": [
+        "wheel"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "an angel",
+      "donor_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the crow",
+      "donor_answers": [
+        "death",
+        "omen",
+        "darkness",
+        "prophecy"
+      ],
+      "recipient_subject": "the phoenix",
+      "recipient_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a wizard",
+      "donor_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ],
+      "recipient_subject": "an angel",
+      "recipient_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Cupid",
+      "donor_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ],
+      "recipient_subject": "a wizard",
+      "recipient_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Poseidon",
+      "donor_answers": [
+        "trident"
+      ],
+      "recipient_subject": "Cupid",
+      "recipient_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Thor",
+      "donor_answers": [
+        "hammer",
+        "Mjolnir"
+      ],
+      "recipient_subject": "a wizard",
+      "recipient_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Justice",
+      "donor_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": [
+        "trident"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Hermes",
+      "donor_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ],
+      "recipient_subject": "an angel",
+      "recipient_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "destruction",
+      "donor_answers": [
+        "creation"
+      ],
+      "recipient_subject": "heaven",
+      "recipient_answers": [
+        "hell"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lamb",
+      "donor_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ],
+      "recipient_subject": "the lion",
+      "recipient_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a wizard",
+      "donor_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ],
+      "recipient_subject": "Cupid",
+      "recipient_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a king",
+      "donor_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ],
+      "recipient_subject": "Thor",
+      "recipient_answers": [
+        "hammer",
+        "Mjolnir"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "light",
+      "donor_answers": [
+        "darkness",
+        "dark",
+        "shadow"
+      ],
+      "recipient_subject": "the moon",
+      "recipient_answers": [
+        "the sun",
+        "sun"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "the reaper",
+      "donor_answers": [
+        "scythe",
+        "cloak",
+        "hood",
+        "skeleton",
+        "skull"
+      ],
+      "recipient_subject": "a wizard",
+      "recipient_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the mother",
+      "donor_answers": [
+        "earth",
+        "nature",
+        "home",
+        "fertility",
+        "nurturing"
+      ],
+      "recipient_subject": "the serpent",
+      "recipient_answers": [
+        "temptation",
+        "evil",
+        "wisdom",
+        "sin",
+        "deception"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "destruction",
+      "donor_answers": [
+        "creation"
+      ],
+      "recipient_subject": "the moon",
+      "recipient_answers": [
+        "the sun",
+        "sun"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lion",
+      "donor_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ],
+      "recipient_subject": "the trickster",
+      "recipient_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Time",
+      "donor_answers": [
+        "hourglass",
+        "clock",
+        "scythe"
+      ],
+      "recipient_subject": "a wizard",
+      "recipient_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "an angel",
+      "donor_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": [
+        "trident"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the lamb",
+      "donor_answers": [
+        "the lion",
+        "the wolf"
+      ],
+      "recipient_subject": "wisdom",
+      "recipient_answers": [
+        "folly",
+        "ignorance",
+        "foolishness"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "demon",
+      "donor_answers": [
+        "angel"
+      ],
+      "recipient_subject": "the villain",
+      "recipient_answers": [
+        "the hero",
+        "hero"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the father",
+      "donor_answers": [
+        "the mother",
+        "mother",
+        "the son",
+        "son"
+      ],
+      "recipient_subject": "day",
+      "recipient_answers": [
+        "night"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the mother",
+      "donor_answers": [
+        "the father",
+        "father",
+        "the child"
+      ],
+      "recipient_subject": "darkness",
+      "recipient_answers": [
+        "light"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": [
+        "trident"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the father",
+      "donor_answers": [
+        "the mother",
+        "mother",
+        "the son",
+        "son"
+      ],
+      "recipient_subject": "the hero",
+      "recipient_answers": [
+        "the villain",
+        "the shadow",
+        "villain"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "heavenly",
+      "donor_answers": [
+        "earthly",
+        "infernal"
+      ],
+      "recipient_subject": "creation",
+      "recipient_answers": [
+        "destruction"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ],
+      "recipient_subject": "an angel",
+      "recipient_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ],
+      "recipient_subject": "Cupid",
+      "recipient_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a wizard",
+      "donor_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ],
+      "recipient_subject": "Justice",
+      "recipient_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the father",
+      "donor_answers": [
+        "the mother",
+        "mother",
+        "the son",
+        "son"
+      ],
+      "recipient_subject": "the moon",
+      "recipient_answers": [
+        "the sun",
+        "sun"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Fortune",
+      "donor_answers": [
+        "wheel"
+      ],
+      "recipient_subject": "Hermes",
+      "recipient_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Poseidon",
+      "donor_answers": [
+        "trident"
+      ],
+      "recipient_subject": "a witch",
+      "recipient_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "angel",
+      "donor_answers": [
+        "demon",
+        "devil"
+      ],
+      "recipient_subject": "hell",
+      "recipient_answers": [
+        "heaven"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the sphinx",
+      "donor_answers": [
+        "riddles",
+        "mystery",
+        "secrets",
+        "wisdom"
+      ],
+      "recipient_subject": "the lion",
+      "recipient_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "water",
+      "donor_answers": [
+        "fire"
+      ],
+      "recipient_subject": "wisdom",
+      "recipient_answers": [
+        "folly",
+        "ignorance",
+        "foolishness"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Cupid",
+      "donor_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ],
+      "recipient_subject": "Hermes",
+      "recipient_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Poseidon",
+      "donor_answers": [
+        "trident"
+      ],
+      "recipient_subject": "a king",
+      "recipient_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the saint",
+      "donor_answers": [
+        "the sinner",
+        "sinner"
+      ],
+      "recipient_subject": "the sun",
+      "recipient_answers": [
+        "the moon",
+        "moon"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a king",
+      "donor_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ],
+      "recipient_subject": "an angel",
+      "recipient_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "evil",
+      "donor_answers": [
+        "good"
+      ],
+      "recipient_subject": "the fool",
+      "recipient_answers": [
+        "the king",
+        "the wise man",
+        "the sage"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Justice",
+      "donor_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ],
+      "recipient_subject": "Cupid",
+      "recipient_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a witch",
+      "donor_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": [
+        "trident"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "peace",
+      "donor_answers": [
+        "war"
+      ],
+      "recipient_subject": "destruction",
+      "recipient_answers": [
+        "creation"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the wise old man",
+      "donor_answers": [
+        "wisdom",
+        "knowledge",
+        "guidance",
+        "counsel"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "hell",
+        "evil",
+        "darkness",
+        "underworld",
+        "sin"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "King Arthur",
+      "donor_answers": [
+        "Excalibur",
+        "sword"
+      ],
+      "recipient_subject": "the reaper",
+      "recipient_answers": [
+        "scythe",
+        "cloak",
+        "hood",
+        "skeleton",
+        "skull"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "order",
+      "donor_answers": [
+        "chaos",
+        "disorder"
+      ],
+      "recipient_subject": "light",
+      "recipient_answers": [
+        "darkness",
+        "dark",
+        "shadow"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "good",
+      "donor_answers": [
+        "evil"
+      ],
+      "recipient_subject": "the villain",
+      "recipient_answers": [
+        "the hero",
+        "hero"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lion",
+      "donor_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ],
+      "recipient_subject": "the wolf",
+      "recipient_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Cupid",
+      "donor_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ],
+      "recipient_subject": "a king",
+      "recipient_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the father",
+      "donor_answers": [
+        "heaven",
+        "authority",
+        "law",
+        "order",
+        "sky",
+        "protection"
+      ],
+      "recipient_subject": "the shadow",
+      "recipient_answers": [
+        "unconscious",
+        "dark",
+        "repressed",
+        "hidden",
+        "instinct"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "sacred",
+      "donor_answers": [
+        "profane",
+        "secular"
+      ],
+      "recipient_subject": "angel",
+      "recipient_answers": [
+        "demon",
+        "devil"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "fire",
+      "donor_answers": [
+        "water",
+        "ice"
+      ],
+      "recipient_subject": "the king",
+      "recipient_answers": [
+        "the fool",
+        "the beggar",
+        "the peasant",
+        "the queen",
+        "jester"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Hermes",
+      "donor_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ],
+      "recipient_subject": "Fortune",
+      "recipient_answers": [
+        "wheel"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the sphinx",
+      "donor_answers": [
+        "riddles",
+        "mystery",
+        "secrets",
+        "wisdom"
+      ],
+      "recipient_subject": "the wolf",
+      "recipient_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "fire",
+      "donor_answers": [
+        "water",
+        "ice"
+      ],
+      "recipient_subject": "angel",
+      "recipient_answers": [
+        "demon",
+        "devil"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "death",
+      "donor_answers": [
+        "life",
+        "birth"
+      ],
+      "recipient_subject": "the shepherd",
+      "recipient_answers": [
+        "the wolf",
+        "wolf"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the sphinx",
+      "donor_answers": [
+        "riddles",
+        "mystery",
+        "secrets",
+        "wisdom"
+      ],
+      "recipient_subject": "the reaper",
+      "recipient_answers": [
+        "death",
+        "mortality",
+        "end"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "fire",
+      "donor_answers": [
+        "water",
+        "ice"
+      ],
+      "recipient_subject": "demon",
+      "recipient_answers": [
+        "angel"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the moon",
+      "donor_answers": [
+        "the sun",
+        "sun"
+      ],
+      "recipient_subject": "heaven",
+      "recipient_answers": [
+        "hell"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the angel",
+      "donor_answers": [
+        "the devil",
+        "the demon",
+        "devil"
+      ],
+      "recipient_subject": "heavenly",
+      "recipient_answers": [
+        "earthly",
+        "infernal"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "peace",
+      "donor_answers": [
+        "war"
+      ],
+      "recipient_subject": "the saint",
+      "recipient_answers": [
+        "the sinner",
+        "sinner"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Hermes",
+      "donor_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ],
+      "recipient_subject": "a witch",
+      "recipient_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the phoenix",
+      "donor_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ],
+      "recipient_subject": "the lamb",
+      "recipient_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "peace",
+      "donor_answers": [
+        "war"
+      ],
+      "recipient_subject": "truth",
+      "recipient_answers": [
+        "falsehood",
+        "lies",
+        "deception"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a witch",
+      "donor_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ],
+      "recipient_subject": "Hermes",
+      "recipient_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "heavenly",
+      "donor_answers": [
+        "earthly",
+        "infernal"
+      ],
+      "recipient_subject": "night",
+      "recipient_answers": [
+        "day"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the trickster",
+      "donor_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ],
+      "recipient_subject": "the hero",
+      "recipient_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "creation",
+      "donor_answers": [
+        "destruction"
+      ],
+      "recipient_subject": "the lamb",
+      "recipient_answers": [
+        "the lion",
+        "the wolf"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Justice",
+      "donor_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ],
+      "recipient_subject": "Fortune",
+      "recipient_answers": [
+        "wheel"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the reaper",
+      "donor_answers": [
+        "death",
+        "mortality",
+        "end"
+      ],
+      "recipient_subject": "the trickster",
+      "recipient_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the reaper",
+      "donor_answers": [
+        "death",
+        "mortality",
+        "end"
+      ],
+      "recipient_subject": "the shadow",
+      "recipient_answers": [
+        "unconscious",
+        "dark",
+        "repressed",
+        "hidden",
+        "instinct"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the hero",
+      "donor_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ],
+      "recipient_subject": "the sphinx",
+      "recipient_answers": [
+        "riddles",
+        "mystery",
+        "secrets",
+        "wisdom"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ],
+      "recipient_subject": "a wizard",
+      "recipient_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "God",
+        "the angel",
+        "angels",
+        "Christ",
+        "good"
+      ],
+      "recipient_subject": "death",
+      "recipient_answers": [
+        "life",
+        "birth"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the hero",
+      "donor_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ],
+      "recipient_subject": "the lamb",
+      "recipient_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the sinner",
+      "donor_answers": [
+        "the saint",
+        "saint"
+      ],
+      "recipient_subject": "the father",
+      "recipient_answers": [
+        "the mother",
+        "mother",
+        "the son",
+        "son"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a king",
+      "donor_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ],
+      "recipient_subject": "Hermes",
+      "recipient_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the dove",
+      "donor_answers": [
+        "peace",
+        "purity",
+        "Holy Spirit",
+        "innocence"
+      ],
+      "recipient_subject": "the crow",
+      "recipient_answers": [
+        "death",
+        "omen",
+        "darkness",
+        "prophecy"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "God",
+        "the angel",
+        "angels",
+        "Christ",
+        "good"
+      ],
+      "recipient_subject": "the sinner",
+      "recipient_answers": [
+        "the saint",
+        "saint"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the wolf",
+      "donor_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "hell",
+        "evil",
+        "darkness",
+        "underworld",
+        "sin"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the hero",
+      "donor_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ],
+      "recipient_subject": "the wolf",
+      "recipient_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a witch",
+      "donor_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ],
+      "recipient_subject": "Time",
+      "recipient_answers": [
+        "hourglass",
+        "clock",
+        "scythe"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "destruction",
+      "donor_answers": [
+        "creation"
+      ],
+      "recipient_subject": "the shepherd",
+      "recipient_answers": [
+        "the wolf",
+        "wolf"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lion",
+      "donor_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ],
+      "recipient_subject": "the father",
+      "recipient_answers": [
+        "heaven",
+        "authority",
+        "law",
+        "order",
+        "sky",
+        "protection"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "water",
+      "donor_answers": [
+        "fire"
+      ],
+      "recipient_subject": "good",
+      "recipient_answers": [
+        "evil"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the dove",
+      "donor_answers": [
+        "peace",
+        "purity",
+        "Holy Spirit",
+        "innocence"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "hell",
+        "evil",
+        "darkness",
+        "underworld",
+        "sin"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "chaos",
+      "donor_answers": [
+        "order"
+      ],
+      "recipient_subject": "the father",
+      "recipient_answers": [
+        "the mother",
+        "mother",
+        "the son",
+        "son"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "hell",
+        "evil",
+        "darkness",
+        "underworld",
+        "sin"
+      ],
+      "recipient_subject": "the wise old man",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "guidance",
+        "counsel"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Fortune",
+      "donor_answers": [
+        "wheel"
+      ],
+      "recipient_subject": "a king",
+      "recipient_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a witch",
+      "donor_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ],
+      "recipient_subject": "an angel",
+      "recipient_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the hero",
+      "donor_answers": [
+        "the villain",
+        "the shadow",
+        "villain"
+      ],
+      "recipient_subject": "God",
+      "recipient_answers": [
+        "the devil",
+        "Satan",
+        "the Devil"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the king",
+      "donor_answers": [
+        "the fool",
+        "the beggar",
+        "the peasant",
+        "the queen",
+        "jester"
+      ],
+      "recipient_subject": "the shepherd",
+      "recipient_answers": [
+        "the wolf",
+        "wolf"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Poseidon",
+      "donor_answers": [
+        "trident"
+      ],
+      "recipient_subject": "Time",
+      "recipient_answers": [
+        "hourglass",
+        "clock",
+        "scythe"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the angel",
+      "donor_answers": [
+        "the devil",
+        "the demon",
+        "devil"
+      ],
+      "recipient_subject": "truth",
+      "recipient_answers": [
+        "falsehood",
+        "lies",
+        "deception"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "order",
+      "donor_answers": [
+        "chaos",
+        "disorder"
+      ],
+      "recipient_subject": "the fool",
+      "recipient_answers": [
+        "the king",
+        "the wise man",
+        "the sage"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "evil",
+      "donor_answers": [
+        "good"
+      ],
+      "recipient_subject": "light",
+      "recipient_answers": [
+        "darkness",
+        "dark",
+        "shadow"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the sinner",
+      "donor_answers": [
+        "the saint",
+        "saint"
+      ],
+      "recipient_subject": "truth",
+      "recipient_answers": [
+        "falsehood",
+        "lies",
+        "deception"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the hero",
+      "donor_answers": [
+        "the villain",
+        "the shadow",
+        "villain"
+      ],
+      "recipient_subject": "day",
+      "recipient_answers": [
+        "night"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Thor",
+      "donor_answers": [
+        "hammer",
+        "Mjolnir"
+      ],
+      "recipient_subject": "Cupid",
+      "recipient_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the serpent",
+      "donor_answers": [
+        "temptation",
+        "evil",
+        "wisdom",
+        "sin",
+        "deception"
+      ],
+      "recipient_subject": "the hero",
+      "recipient_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the trickster",
+      "donor_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ],
+      "recipient_subject": "the reaper",
+      "recipient_answers": [
+        "death",
+        "mortality",
+        "end"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Time",
+      "donor_answers": [
+        "hourglass",
+        "clock",
+        "scythe"
+      ],
+      "recipient_subject": "Cupid",
+      "recipient_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "fire",
+      "donor_answers": [
+        "water",
+        "ice"
+      ],
+      "recipient_subject": "war",
+      "recipient_answers": [
+        "peace"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a witch",
+      "donor_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the owl",
+      "donor_answers": [
+        "wisdom",
+        "knowledge",
+        "night"
+      ],
+      "recipient_subject": "the trickster",
+      "recipient_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Cupid",
+      "donor_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ],
+      "recipient_subject": "the reaper",
+      "recipient_answers": [
+        "scythe",
+        "cloak",
+        "hood",
+        "skeleton",
+        "skull"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "chaos",
+      "donor_answers": [
+        "order"
+      ],
+      "recipient_subject": "fire",
+      "recipient_answers": [
+        "water",
+        "ice"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the king",
+      "donor_answers": [
+        "sovereignty",
+        "order",
+        "justice",
+        "rule",
+        "crown"
+      ],
+      "recipient_subject": "the hero",
+      "recipient_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the villain",
+      "donor_answers": [
+        "the hero",
+        "hero"
+      ],
+      "recipient_subject": "the sun",
+      "recipient_answers": [
+        "the moon",
+        "moon"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a wizard",
+      "donor_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the hero",
+      "donor_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ],
+      "recipient_subject": "the serpent",
+      "recipient_answers": [
+        "temptation",
+        "evil",
+        "wisdom",
+        "sin",
+        "deception"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Thor",
+      "donor_answers": [
+        "hammer",
+        "Mjolnir"
+      ],
+      "recipient_subject": "a king",
+      "recipient_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the phoenix",
+      "donor_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ],
+      "recipient_subject": "the owl",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "night"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the moon",
+      "donor_answers": [
+        "the sun",
+        "sun"
+      ],
+      "recipient_subject": "the saint",
+      "recipient_answers": [
+        "the sinner",
+        "sinner"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "war",
+      "donor_answers": [
+        "peace"
+      ],
+      "recipient_subject": "heavenly",
+      "recipient_answers": [
+        "earthly",
+        "infernal"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the hero",
+      "donor_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ],
+      "recipient_subject": "the wise old man",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "guidance",
+        "counsel"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the phoenix",
+      "donor_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ],
+      "recipient_subject": "the dove",
+      "recipient_answers": [
+        "peace",
+        "purity",
+        "Holy Spirit",
+        "innocence"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "day",
+      "donor_answers": [
+        "night"
+      ],
+      "recipient_subject": "night",
+      "recipient_answers": [
+        "day"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the owl",
+      "donor_answers": [
+        "wisdom",
+        "knowledge",
+        "night"
+      ],
+      "recipient_subject": "the wolf",
+      "recipient_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the phoenix",
+      "donor_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ],
+      "recipient_subject": "the crow",
+      "recipient_answers": [
+        "death",
+        "omen",
+        "darkness",
+        "prophecy"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the owl",
+      "donor_answers": [
+        "wisdom",
+        "knowledge",
+        "night"
+      ],
+      "recipient_subject": "the lion",
+      "recipient_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ],
+      "recipient_subject": "a witch",
+      "recipient_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "heaven",
+      "donor_answers": [
+        "hell"
+      ],
+      "recipient_subject": "day",
+      "recipient_answers": [
+        "night"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Hermes",
+      "donor_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ],
+      "recipient_subject": "a king",
+      "recipient_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the serpent",
+      "donor_answers": [
+        "temptation",
+        "evil",
+        "wisdom",
+        "sin",
+        "deception"
+      ],
+      "recipient_subject": "the wolf",
+      "recipient_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "youth",
+      "donor_answers": [
+        "old age",
+        "age"
+      ],
+      "recipient_subject": "wisdom",
+      "recipient_answers": [
+        "folly",
+        "ignorance",
+        "foolishness"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the villain",
+      "donor_answers": [
+        "the hero",
+        "hero"
+      ],
+      "recipient_subject": "the saint",
+      "recipient_answers": [
+        "the sinner",
+        "sinner"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "day",
+      "donor_answers": [
+        "night"
+      ],
+      "recipient_subject": "sacred",
+      "recipient_answers": [
+        "profane",
+        "secular"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Cupid",
+      "donor_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ],
+      "recipient_subject": "a witch",
+      "recipient_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lamb",
+      "donor_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ],
+      "recipient_subject": "the wise old man",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "guidance",
+        "counsel"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Fortune",
+      "donor_answers": [
+        "wheel"
+      ],
+      "recipient_subject": "King Arthur",
+      "recipient_answers": [
+        "Excalibur",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Time",
+      "donor_answers": [
+        "hourglass",
+        "clock",
+        "scythe"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the reaper",
+      "donor_answers": [
+        "death",
+        "mortality",
+        "end"
+      ],
+      "recipient_subject": "the lamb",
+      "recipient_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the reaper",
+      "donor_answers": [
+        "death",
+        "mortality",
+        "end"
+      ],
+      "recipient_subject": "the hero",
+      "recipient_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the phoenix",
+      "donor_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ],
+      "recipient_subject": "the hero",
+      "recipient_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "wisdom",
+      "donor_answers": [
+        "folly",
+        "ignorance",
+        "foolishness"
+      ],
+      "recipient_subject": "night",
+      "recipient_answers": [
+        "day"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the trickster",
+      "donor_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ],
+      "recipient_subject": "the owl",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "night"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the phoenix",
+      "donor_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ],
+      "recipient_subject": "the trickster",
+      "recipient_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "night",
+      "donor_answers": [
+        "day"
+      ],
+      "recipient_subject": "heaven",
+      "recipient_answers": [
+        "hell"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the trickster",
+      "donor_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ],
+      "recipient_subject": "the phoenix",
+      "recipient_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the father",
+      "donor_answers": [
+        "the mother",
+        "mother",
+        "the son",
+        "son"
+      ],
+      "recipient_subject": "war",
+      "recipient_answers": [
+        "peace"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the hero",
+      "donor_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ],
+      "recipient_subject": "the father",
+      "recipient_answers": [
+        "heaven",
+        "authority",
+        "law",
+        "order",
+        "sky",
+        "protection"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "truth",
+      "donor_answers": [
+        "falsehood",
+        "lies",
+        "deception"
+      ],
+      "recipient_subject": "life",
+      "recipient_answers": [
+        "death"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the wolf",
+      "donor_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ],
+      "recipient_subject": "the lamb",
+      "recipient_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the trickster",
+      "donor_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ],
+      "recipient_subject": "the wise old man",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "guidance",
+        "counsel"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the serpent",
+      "donor_answers": [
+        "temptation",
+        "evil",
+        "wisdom",
+        "sin",
+        "deception"
+      ],
+      "recipient_subject": "the mother",
+      "recipient_answers": [
+        "earth",
+        "nature",
+        "home",
+        "fertility",
+        "nurturing"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "good",
+      "donor_answers": [
+        "evil"
+      ],
+      "recipient_subject": "peace",
+      "recipient_answers": [
+        "war"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the shadow",
+      "donor_answers": [
+        "unconscious",
+        "dark",
+        "repressed",
+        "hidden",
+        "instinct"
+      ],
+      "recipient_subject": "the owl",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "night"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lion",
+      "donor_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ],
+      "recipient_subject": "the wise old man",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "guidance",
+        "counsel"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Cupid",
+      "donor_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ],
+      "recipient_subject": "Thor",
+      "recipient_answers": [
+        "hammer",
+        "Mjolnir"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "day",
+      "donor_answers": [
+        "night"
+      ],
+      "recipient_subject": "peace",
+      "recipient_answers": [
+        "war"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "creation",
+      "donor_answers": [
+        "destruction"
+      ],
+      "recipient_subject": "demon",
+      "recipient_answers": [
+        "angel"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "hell",
+      "donor_answers": [
+        "heaven"
+      ],
+      "recipient_subject": "day",
+      "recipient_answers": [
+        "night"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "the reaper",
+      "donor_answers": [
+        "scythe",
+        "cloak",
+        "hood",
+        "skeleton",
+        "skull"
+      ],
+      "recipient_subject": "Fortune",
+      "recipient_answers": [
+        "wheel"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "hell",
+      "donor_answers": [
+        "heaven"
+      ],
+      "recipient_subject": "order",
+      "recipient_answers": [
+        "chaos",
+        "disorder"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "heavenly",
+      "donor_answers": [
+        "earthly",
+        "infernal"
+      ],
+      "recipient_subject": "the angel",
+      "recipient_answers": [
+        "the devil",
+        "the demon",
+        "devil"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "an angel",
+      "donor_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ],
+      "recipient_subject": "a wizard",
+      "recipient_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the shadow",
+      "donor_answers": [
+        "unconscious",
+        "dark",
+        "repressed",
+        "hidden",
+        "instinct"
+      ],
+      "recipient_subject": "the mother",
+      "recipient_answers": [
+        "earth",
+        "nature",
+        "home",
+        "fertility",
+        "nurturing"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lamb",
+      "donor_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ],
+      "recipient_subject": "the crow",
+      "recipient_answers": [
+        "death",
+        "omen",
+        "darkness",
+        "prophecy"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the king",
+      "donor_answers": [
+        "sovereignty",
+        "order",
+        "justice",
+        "rule",
+        "crown"
+      ],
+      "recipient_subject": "the wolf",
+      "recipient_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "an angel",
+      "donor_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ],
+      "recipient_subject": "Fortune",
+      "recipient_answers": [
+        "wheel"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Time",
+      "donor_answers": [
+        "hourglass",
+        "clock",
+        "scythe"
+      ],
+      "recipient_subject": "an angel",
+      "recipient_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Hermes",
+      "donor_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ],
+      "recipient_subject": "a wizard",
+      "recipient_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "chaos",
+      "donor_answers": [
+        "order"
+      ],
+      "recipient_subject": "love",
+      "recipient_answers": [
+        "hate",
+        "hatred"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the dove",
+      "donor_answers": [
+        "peace",
+        "purity",
+        "Holy Spirit",
+        "innocence"
+      ],
+      "recipient_subject": "the mother",
+      "recipient_answers": [
+        "earth",
+        "nature",
+        "home",
+        "fertility",
+        "nurturing"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a wizard",
+      "donor_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ],
+      "recipient_subject": "Hermes",
+      "recipient_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the wolf",
+      "donor_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ],
+      "recipient_subject": "the king",
+      "recipient_answers": [
+        "sovereignty",
+        "order",
+        "justice",
+        "rule",
+        "crown"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "hell",
+        "evil",
+        "darkness",
+        "underworld",
+        "sin"
+      ],
+      "recipient_subject": "the phoenix",
+      "recipient_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the wise old man",
+      "donor_answers": [
+        "wisdom",
+        "knowledge",
+        "guidance",
+        "counsel"
+      ],
+      "recipient_subject": "the father",
+      "recipient_answers": [
+        "heaven",
+        "authority",
+        "law",
+        "order",
+        "sky",
+        "protection"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a witch",
+      "donor_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ],
+      "recipient_subject": "Justice",
+      "recipient_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the king",
+      "donor_answers": [
+        "the fool",
+        "the beggar",
+        "the peasant",
+        "the queen",
+        "jester"
+      ],
+      "recipient_subject": "love",
+      "recipient_answers": [
+        "hate",
+        "hatred"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "hell",
+        "evil",
+        "darkness",
+        "underworld",
+        "sin"
+      ],
+      "recipient_subject": "the lion",
+      "recipient_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the dove",
+      "donor_answers": [
+        "peace",
+        "purity",
+        "Holy Spirit",
+        "innocence"
+      ],
+      "recipient_subject": "the hero",
+      "recipient_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the phoenix",
+      "donor_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "hell",
+        "evil",
+        "darkness",
+        "underworld",
+        "sin"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Poseidon",
+      "donor_answers": [
+        "trident"
+      ],
+      "recipient_subject": "Fortune",
+      "recipient_answers": [
+        "wheel"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the father",
+      "donor_answers": [
+        "the mother",
+        "mother",
+        "the son",
+        "son"
+      ],
+      "recipient_subject": "youth",
+      "recipient_answers": [
+        "old age",
+        "age"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the father",
+      "donor_answers": [
+        "heaven",
+        "authority",
+        "law",
+        "order",
+        "sky",
+        "protection"
+      ],
+      "recipient_subject": "the lamb",
+      "recipient_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the hero",
+      "donor_answers": [
+        "the villain",
+        "the shadow",
+        "villain"
+      ],
+      "recipient_subject": "the king",
+      "recipient_answers": [
+        "the fool",
+        "the beggar",
+        "the peasant",
+        "the queen",
+        "jester"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the king",
+      "donor_answers": [
+        "sovereignty",
+        "order",
+        "justice",
+        "rule",
+        "crown"
+      ],
+      "recipient_subject": "the sphinx",
+      "recipient_answers": [
+        "riddles",
+        "mystery",
+        "secrets",
+        "wisdom"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Poseidon",
+      "donor_answers": [
+        "trident"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lion",
+      "donor_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ],
+      "recipient_subject": "the reaper",
+      "recipient_answers": [
+        "death",
+        "mortality",
+        "end"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the phoenix",
+      "donor_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ],
+      "recipient_subject": "the reaper",
+      "recipient_answers": [
+        "death",
+        "mortality",
+        "end"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the trickster",
+      "donor_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ],
+      "recipient_subject": "the father",
+      "recipient_answers": [
+        "heaven",
+        "authority",
+        "law",
+        "order",
+        "sky",
+        "protection"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "creation",
+      "donor_answers": [
+        "destruction"
+      ],
+      "recipient_subject": "the mother",
+      "recipient_answers": [
+        "the father",
+        "father",
+        "the child"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the owl",
+      "donor_answers": [
+        "wisdom",
+        "knowledge",
+        "night"
+      ],
+      "recipient_subject": "the crow",
+      "recipient_answers": [
+        "death",
+        "omen",
+        "darkness",
+        "prophecy"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the mother",
+      "donor_answers": [
+        "earth",
+        "nature",
+        "home",
+        "fertility",
+        "nurturing"
+      ],
+      "recipient_subject": "the crow",
+      "recipient_answers": [
+        "death",
+        "omen",
+        "darkness",
+        "prophecy"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the fool",
+      "donor_answers": [
+        "the king",
+        "the wise man",
+        "the sage"
+      ],
+      "recipient_subject": "sacred",
+      "recipient_answers": [
+        "profane",
+        "secular"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the crow",
+      "donor_answers": [
+        "death",
+        "omen",
+        "darkness",
+        "prophecy"
+      ],
+      "recipient_subject": "the lamb",
+      "recipient_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a king",
+      "donor_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ],
+      "recipient_subject": "Time",
+      "recipient_answers": [
+        "hourglass",
+        "clock",
+        "scythe"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ],
+      "recipient_subject": "King Arthur",
+      "recipient_answers": [
+        "Excalibur",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the wise old man",
+      "donor_answers": [
+        "wisdom",
+        "knowledge",
+        "guidance",
+        "counsel"
+      ],
+      "recipient_subject": "the king",
+      "recipient_answers": [
+        "sovereignty",
+        "order",
+        "justice",
+        "rule",
+        "crown"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the dove",
+      "donor_answers": [
+        "peace",
+        "purity",
+        "Holy Spirit",
+        "innocence"
+      ],
+      "recipient_subject": "the owl",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "night"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "fire",
+      "donor_answers": [
+        "water",
+        "ice"
+      ],
+      "recipient_subject": "water",
+      "recipient_answers": [
+        "fire"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Justice",
+      "donor_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ],
+      "recipient_subject": "an angel",
+      "recipient_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lamb",
+      "donor_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ],
+      "recipient_subject": "the king",
+      "recipient_answers": [
+        "sovereignty",
+        "order",
+        "justice",
+        "rule",
+        "crown"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a king",
+      "donor_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ],
+      "recipient_subject": "Fortune",
+      "recipient_answers": [
+        "wheel"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the wise old man",
+      "donor_answers": [
+        "wisdom",
+        "knowledge",
+        "guidance",
+        "counsel"
+      ],
+      "recipient_subject": "the phoenix",
+      "recipient_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "sacred",
+      "donor_answers": [
+        "profane",
+        "secular"
+      ],
+      "recipient_subject": "the villain",
+      "recipient_answers": [
+        "the hero",
+        "hero"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the father",
+      "donor_answers": [
+        "the mother",
+        "mother",
+        "the son",
+        "son"
+      ],
+      "recipient_subject": "darkness",
+      "recipient_answers": [
+        "light"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Cupid",
+      "donor_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ],
+      "recipient_subject": "Justice",
+      "recipient_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lamb",
+      "donor_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ],
+      "recipient_subject": "the sphinx",
+      "recipient_answers": [
+        "riddles",
+        "mystery",
+        "secrets",
+        "wisdom"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the father",
+      "donor_answers": [
+        "heaven",
+        "authority",
+        "law",
+        "order",
+        "sky",
+        "protection"
+      ],
+      "recipient_subject": "the wolf",
+      "recipient_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Time",
+      "donor_answers": [
+        "hourglass",
+        "clock",
+        "scythe"
+      ],
+      "recipient_subject": "King Arthur",
+      "recipient_answers": [
+        "Excalibur",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the king",
+      "donor_answers": [
+        "sovereignty",
+        "order",
+        "justice",
+        "rule",
+        "crown"
+      ],
+      "recipient_subject": "the wise old man",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "guidance",
+        "counsel"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Time",
+      "donor_answers": [
+        "hourglass",
+        "clock",
+        "scythe"
+      ],
+      "recipient_subject": "Thor",
+      "recipient_answers": [
+        "hammer",
+        "Mjolnir"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lion",
+      "donor_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ],
+      "recipient_subject": "the owl",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "night"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Justice",
+      "donor_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lamb",
+      "donor_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "hell",
+        "evil",
+        "darkness",
+        "underworld",
+        "sin"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "King Arthur",
+      "donor_answers": [
+        "Excalibur",
+        "sword"
+      ],
+      "recipient_subject": "Fortune",
+      "recipient_answers": [
+        "wheel"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "evil",
+      "donor_answers": [
+        "good"
+      ],
+      "recipient_subject": "hell",
+      "recipient_answers": [
+        "heaven"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Thor",
+      "donor_answers": [
+        "hammer",
+        "Mjolnir"
+      ],
+      "recipient_subject": "Hermes",
+      "recipient_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "heavenly",
+      "donor_answers": [
+        "earthly",
+        "infernal"
+      ],
+      "recipient_subject": "innocence",
+      "recipient_answers": [
+        "experience",
+        "guilt"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lamb",
+      "donor_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ],
+      "recipient_subject": "the father",
+      "recipient_answers": [
+        "heaven",
+        "authority",
+        "law",
+        "order",
+        "sky",
+        "protection"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "night",
+      "donor_answers": [
+        "day"
+      ],
+      "recipient_subject": "fire",
+      "recipient_answers": [
+        "water",
+        "ice"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Poseidon",
+      "donor_answers": [
+        "trident"
+      ],
+      "recipient_subject": "an angel",
+      "recipient_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a wizard",
+      "donor_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ],
+      "recipient_subject": "Thor",
+      "recipient_answers": [
+        "hammer",
+        "Mjolnir"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the wolf",
+      "donor_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ],
+      "recipient_subject": "the wise old man",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "guidance",
+        "counsel"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the sphinx",
+      "donor_answers": [
+        "riddles",
+        "mystery",
+        "secrets",
+        "wisdom"
+      ],
+      "recipient_subject": "the lamb",
+      "recipient_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the dove",
+      "donor_answers": [
+        "peace",
+        "purity",
+        "Holy Spirit",
+        "innocence"
+      ],
+      "recipient_subject": "the wise old man",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "guidance",
+        "counsel"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "King Arthur",
+      "donor_answers": [
+        "Excalibur",
+        "sword"
+      ],
+      "recipient_subject": "a witch",
+      "recipient_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "the reaper",
+      "donor_answers": [
+        "scythe",
+        "cloak",
+        "hood",
+        "skeleton",
+        "skull"
+      ],
+      "recipient_subject": "Justice",
+      "recipient_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the owl",
+      "donor_answers": [
+        "wisdom",
+        "knowledge",
+        "night"
+      ],
+      "recipient_subject": "the dove",
+      "recipient_answers": [
+        "peace",
+        "purity",
+        "Holy Spirit",
+        "innocence"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the crow",
+      "donor_answers": [
+        "death",
+        "omen",
+        "darkness",
+        "prophecy"
+      ],
+      "recipient_subject": "the serpent",
+      "recipient_answers": [
+        "temptation",
+        "evil",
+        "wisdom",
+        "sin",
+        "deception"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the owl",
+      "donor_answers": [
+        "wisdom",
+        "knowledge",
+        "night"
+      ],
+      "recipient_subject": "the mother",
+      "recipient_answers": [
+        "earth",
+        "nature",
+        "home",
+        "fertility",
+        "nurturing"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "an angel",
+      "donor_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ],
+      "recipient_subject": "Justice",
+      "recipient_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "night",
+      "donor_answers": [
+        "day"
+      ],
+      "recipient_subject": "youth",
+      "recipient_answers": [
+        "old age",
+        "age"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the trickster",
+      "donor_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ],
+      "recipient_subject": "the lion",
+      "recipient_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the reaper",
+      "donor_answers": [
+        "death",
+        "mortality",
+        "end"
+      ],
+      "recipient_subject": "the dove",
+      "recipient_answers": [
+        "peace",
+        "purity",
+        "Holy Spirit",
+        "innocence"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the shadow",
+      "donor_answers": [
+        "unconscious",
+        "dark",
+        "repressed",
+        "hidden",
+        "instinct"
+      ],
+      "recipient_subject": "the father",
+      "recipient_answers": [
+        "heaven",
+        "authority",
+        "law",
+        "order",
+        "sky",
+        "protection"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the sphinx",
+      "donor_answers": [
+        "riddles",
+        "mystery",
+        "secrets",
+        "wisdom"
+      ],
+      "recipient_subject": "the trickster",
+      "recipient_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Time",
+      "donor_answers": [
+        "hourglass",
+        "clock",
+        "scythe"
+      ],
+      "recipient_subject": "Justice",
+      "recipient_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the king",
+      "donor_answers": [
+        "the fool",
+        "the beggar",
+        "the peasant",
+        "the queen",
+        "jester"
+      ],
+      "recipient_subject": "the mother",
+      "recipient_answers": [
+        "the father",
+        "father",
+        "the child"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the sun",
+      "donor_answers": [
+        "the moon",
+        "moon"
+      ],
+      "recipient_subject": "the mother",
+      "recipient_answers": [
+        "the father",
+        "father",
+        "the child"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the angel",
+      "donor_answers": [
+        "the devil",
+        "the demon",
+        "devil"
+      ],
+      "recipient_subject": "death",
+      "recipient_answers": [
+        "life",
+        "birth"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Fortune",
+      "donor_answers": [
+        "wheel"
+      ],
+      "recipient_subject": "an angel",
+      "recipient_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Thor",
+      "donor_answers": [
+        "hammer",
+        "Mjolnir"
+      ],
+      "recipient_subject": "an angel",
+      "recipient_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "peace",
+      "donor_answers": [
+        "war"
+      ],
+      "recipient_subject": "hell",
+      "recipient_answers": [
+        "heaven"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a king",
+      "donor_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ],
+      "recipient_subject": "a witch",
+      "recipient_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the mother",
+      "donor_answers": [
+        "earth",
+        "nature",
+        "home",
+        "fertility",
+        "nurturing"
+      ],
+      "recipient_subject": "the king",
+      "recipient_answers": [
+        "sovereignty",
+        "order",
+        "justice",
+        "rule",
+        "crown"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lamb",
+      "donor_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ],
+      "recipient_subject": "the owl",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "night"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Cupid",
+      "donor_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "an angel",
+      "donor_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ],
+      "recipient_subject": "King Arthur",
+      "recipient_answers": [
+        "Excalibur",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the wise old man",
+      "donor_answers": [
+        "wisdom",
+        "knowledge",
+        "guidance",
+        "counsel"
+      ],
+      "recipient_subject": "the trickster",
+      "recipient_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "water",
+      "donor_answers": [
+        "fire"
+      ],
+      "recipient_subject": "darkness",
+      "recipient_answers": [
+        "light"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "sacred",
+      "donor_answers": [
+        "profane",
+        "secular"
+      ],
+      "recipient_subject": "truth",
+      "recipient_answers": [
+        "falsehood",
+        "lies",
+        "deception"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a wizard",
+      "donor_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ],
+      "recipient_subject": "Fortune",
+      "recipient_answers": [
+        "wheel"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "fire",
+      "donor_answers": [
+        "water",
+        "ice"
+      ],
+      "recipient_subject": "death",
+      "recipient_answers": [
+        "life",
+        "birth"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a wizard",
+      "donor_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ],
+      "recipient_subject": "a king",
+      "recipient_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a wizard",
+      "donor_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ],
+      "recipient_subject": "King Arthur",
+      "recipient_answers": [
+        "Excalibur",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the shadow",
+      "donor_answers": [
+        "unconscious",
+        "dark",
+        "repressed",
+        "hidden",
+        "instinct"
+      ],
+      "recipient_subject": "the hero",
+      "recipient_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lamb",
+      "donor_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ],
+      "recipient_subject": "the shadow",
+      "recipient_answers": [
+        "unconscious",
+        "dark",
+        "repressed",
+        "hidden",
+        "instinct"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the trickster",
+      "donor_answers": [
+        "chaos",
+        "deception",
+        "mischief",
+        "humor",
+        "change"
+      ],
+      "recipient_subject": "the lamb",
+      "recipient_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the fool",
+      "donor_answers": [
+        "the king",
+        "the wise man",
+        "the sage"
+      ],
+      "recipient_subject": "love",
+      "recipient_answers": [
+        "hate",
+        "hatred"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the king",
+      "donor_answers": [
+        "sovereignty",
+        "order",
+        "justice",
+        "rule",
+        "crown"
+      ],
+      "recipient_subject": "the phoenix",
+      "recipient_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "King Arthur",
+      "donor_answers": [
+        "Excalibur",
+        "sword"
+      ],
+      "recipient_subject": "an angel",
+      "recipient_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "heaven",
+      "donor_answers": [
+        "hell"
+      ],
+      "recipient_subject": "destruction",
+      "recipient_answers": [
+        "creation"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a king",
+      "donor_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ],
+      "recipient_subject": "Cupid",
+      "recipient_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the villain",
+      "donor_answers": [
+        "the hero",
+        "hero"
+      ],
+      "recipient_subject": "innocence",
+      "recipient_answers": [
+        "experience",
+        "guilt"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "youth",
+      "donor_answers": [
+        "old age",
+        "age"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "God",
+        "the angel",
+        "angels",
+        "Christ",
+        "good"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the father",
+      "donor_answers": [
+        "heaven",
+        "authority",
+        "law",
+        "order",
+        "sky",
+        "protection"
+      ],
+      "recipient_subject": "the owl",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "night"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Fortune",
+      "donor_answers": [
+        "wheel"
+      ],
+      "recipient_subject": "Justice",
+      "recipient_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "youth",
+      "donor_answers": [
+        "old age",
+        "age"
+      ],
+      "recipient_subject": "night",
+      "recipient_answers": [
+        "day"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the wise old man",
+      "donor_answers": [
+        "wisdom",
+        "knowledge",
+        "guidance",
+        "counsel"
+      ],
+      "recipient_subject": "the lamb",
+      "recipient_answers": [
+        "innocence",
+        "sacrifice",
+        "purity",
+        "gentleness"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "King Arthur",
+      "donor_answers": [
+        "Excalibur",
+        "sword"
+      ],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": [
+        "trident"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "love",
+      "donor_answers": [
+        "hate",
+        "hatred"
+      ],
+      "recipient_subject": "innocence",
+      "recipient_answers": [
+        "experience",
+        "guilt"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "life",
+      "donor_answers": [
+        "death"
+      ],
+      "recipient_subject": "the fool",
+      "recipient_answers": [
+        "the king",
+        "the wise man",
+        "the sage"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the reaper",
+      "donor_answers": [
+        "death",
+        "mortality",
+        "end"
+      ],
+      "recipient_subject": "the lion",
+      "recipient_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "truth",
+      "donor_answers": [
+        "falsehood",
+        "lies",
+        "deception"
+      ],
+      "recipient_subject": "angel",
+      "recipient_answers": [
+        "demon",
+        "devil"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "life",
+      "donor_answers": [
+        "death"
+      ],
+      "recipient_subject": "peace",
+      "recipient_answers": [
+        "war"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Justice",
+      "donor_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ],
+      "recipient_subject": "Hermes",
+      "recipient_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the reaper",
+      "donor_answers": [
+        "death",
+        "mortality",
+        "end"
+      ],
+      "recipient_subject": "the owl",
+      "recipient_answers": [
+        "wisdom",
+        "knowledge",
+        "night"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a witch",
+      "donor_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ],
+      "recipient_subject": "a king",
+      "recipient_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the lion",
+      "donor_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ],
+      "recipient_subject": "the mother",
+      "recipient_answers": [
+        "earth",
+        "nature",
+        "home",
+        "fertility",
+        "nurturing"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the wolf",
+      "donor_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ],
+      "recipient_subject": "the serpent",
+      "recipient_answers": [
+        "temptation",
+        "evil",
+        "wisdom",
+        "sin",
+        "deception"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "darkness",
+      "donor_answers": [
+        "light"
+      ],
+      "recipient_subject": "the sun",
+      "recipient_answers": [
+        "the moon",
+        "moon"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the dove",
+      "donor_answers": [
+        "peace",
+        "purity",
+        "Holy Spirit",
+        "innocence"
+      ],
+      "recipient_subject": "the father",
+      "recipient_answers": [
+        "heaven",
+        "authority",
+        "law",
+        "order",
+        "sky",
+        "protection"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "an angel",
+      "donor_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ],
+      "recipient_subject": "Hermes",
+      "recipient_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the serpent",
+      "donor_answers": [
+        "temptation",
+        "evil",
+        "wisdom",
+        "sin",
+        "deception"
+      ],
+      "recipient_subject": "the lion",
+      "recipient_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Fortune",
+      "donor_answers": [
+        "wheel"
+      ],
+      "recipient_subject": "Cupid",
+      "recipient_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ],
+      "recipient_subject": "Hermes",
+      "recipient_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "the reaper",
+      "donor_answers": [
+        "scythe",
+        "cloak",
+        "hood",
+        "skeleton",
+        "skull"
+      ],
+      "recipient_subject": "Cupid",
+      "recipient_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Justice",
+      "donor_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ],
+      "recipient_subject": "a king",
+      "recipient_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "King Arthur",
+      "donor_answers": [
+        "Excalibur",
+        "sword"
+      ],
+      "recipient_subject": "a king",
+      "recipient_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Fortune",
+      "donor_answers": [
+        "wheel"
+      ],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": [
+        "trident"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the mother",
+      "donor_answers": [
+        "earth",
+        "nature",
+        "home",
+        "fertility",
+        "nurturing"
+      ],
+      "recipient_subject": "the shadow",
+      "recipient_answers": [
+        "unconscious",
+        "dark",
+        "repressed",
+        "hidden",
+        "instinct"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the mother",
+      "donor_answers": [
+        "earth",
+        "nature",
+        "home",
+        "fertility",
+        "nurturing"
+      ],
+      "recipient_subject": "the phoenix",
+      "recipient_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "angel",
+      "donor_answers": [
+        "demon",
+        "devil"
+      ],
+      "recipient_subject": "day",
+      "recipient_answers": [
+        "night"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "heavenly",
+      "donor_answers": [
+        "earthly",
+        "infernal"
+      ],
+      "recipient_subject": "death",
+      "recipient_answers": [
+        "life",
+        "birth"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the sphinx",
+      "donor_answers": [
+        "riddles",
+        "mystery",
+        "secrets",
+        "wisdom"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "hell",
+        "evil",
+        "darkness",
+        "underworld",
+        "sin"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the phoenix",
+      "donor_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ],
+      "recipient_subject": "the wolf",
+      "recipient_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "good",
+      "donor_answers": [
+        "evil"
+      ],
+      "recipient_subject": "fire",
+      "recipient_answers": [
+        "water",
+        "ice"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "life",
+      "donor_answers": [
+        "death"
+      ],
+      "recipient_subject": "the sinner",
+      "recipient_answers": [
+        "the saint",
+        "saint"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the shadow",
+      "donor_answers": [
+        "unconscious",
+        "dark",
+        "repressed",
+        "hidden",
+        "instinct"
+      ],
+      "recipient_subject": "the king",
+      "recipient_answers": [
+        "sovereignty",
+        "order",
+        "justice",
+        "rule",
+        "crown"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the king",
+      "donor_answers": [
+        "the fool",
+        "the beggar",
+        "the peasant",
+        "the queen",
+        "jester"
+      ],
+      "recipient_subject": "peace",
+      "recipient_answers": [
+        "war"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the sphinx",
+      "donor_answers": [
+        "riddles",
+        "mystery",
+        "secrets",
+        "wisdom"
+      ],
+      "recipient_subject": "the dove",
+      "recipient_answers": [
+        "peace",
+        "purity",
+        "Holy Spirit",
+        "innocence"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the villain",
+      "donor_answers": [
+        "the hero",
+        "hero"
+      ],
+      "recipient_subject": "the sinner",
+      "recipient_answers": [
+        "the saint",
+        "saint"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "the reaper",
+      "donor_answers": [
+        "scythe",
+        "cloak",
+        "hood",
+        "skeleton",
+        "skull"
+      ],
+      "recipient_subject": "Thor",
+      "recipient_answers": [
+        "hammer",
+        "Mjolnir"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "war",
+      "donor_answers": [
+        "peace"
+      ],
+      "recipient_subject": "the saint",
+      "recipient_answers": [
+        "the sinner",
+        "sinner"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "hell",
+        "evil",
+        "darkness",
+        "underworld",
+        "sin"
+      ],
+      "recipient_subject": "the father",
+      "recipient_answers": [
+        "heaven",
+        "authority",
+        "law",
+        "order",
+        "sky",
+        "protection"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Fortune",
+      "donor_answers": [
+        "wheel"
+      ],
+      "recipient_subject": "the reaper",
+      "recipient_answers": [
+        "scythe",
+        "cloak",
+        "hood",
+        "skeleton",
+        "skull"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the shepherd",
+      "donor_answers": [
+        "the wolf",
+        "wolf"
+      ],
+      "recipient_subject": "war",
+      "recipient_answers": [
+        "peace"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "angel",
+      "donor_answers": [
+        "demon",
+        "devil"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "God",
+        "the angel",
+        "angels",
+        "Christ",
+        "good"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the sinner",
+      "donor_answers": [
+        "the saint",
+        "saint"
+      ],
+      "recipient_subject": "angel",
+      "recipient_answers": [
+        "demon",
+        "devil"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "King Arthur",
+      "donor_answers": [
+        "Excalibur",
+        "sword"
+      ],
+      "recipient_subject": "Cupid",
+      "recipient_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Fortune",
+      "donor_answers": [
+        "wheel"
+      ],
+      "recipient_subject": "a wizard",
+      "recipient_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Fortune",
+      "donor_answers": [
+        "wheel"
+      ],
+      "recipient_subject": "a witch",
+      "recipient_answers": [
+        "broom",
+        "broomstick",
+        "cauldron",
+        "hat"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the hero",
+      "donor_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ],
+      "recipient_subject": "the crow",
+      "recipient_answers": [
+        "death",
+        "omen",
+        "darkness",
+        "prophecy"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the hero",
+      "donor_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ],
+      "recipient_subject": "the phoenix",
+      "recipient_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "fire",
+      "donor_answers": [
+        "water",
+        "ice"
+      ],
+      "recipient_subject": "light",
+      "recipient_answers": [
+        "darkness",
+        "dark",
+        "shadow"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the shadow",
+      "donor_answers": [
+        "unconscious",
+        "dark",
+        "repressed",
+        "hidden",
+        "instinct"
+      ],
+      "recipient_subject": "the wolf",
+      "recipient_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the crow",
+      "donor_answers": [
+        "death",
+        "omen",
+        "darkness",
+        "prophecy"
+      ],
+      "recipient_subject": "the father",
+      "recipient_answers": [
+        "heaven",
+        "authority",
+        "law",
+        "order",
+        "sky",
+        "protection"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the mother",
+      "donor_answers": [
+        "the father",
+        "father",
+        "the child"
+      ],
+      "recipient_subject": "the sinner",
+      "recipient_answers": [
+        "the saint",
+        "saint"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the villain",
+      "donor_answers": [
+        "the hero",
+        "hero"
+      ],
+      "recipient_subject": "demon",
+      "recipient_answers": [
+        "angel"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Cupid",
+      "donor_answers": [
+        "bow",
+        "arrow",
+        "arrows",
+        "wings"
+      ],
+      "recipient_subject": "Time",
+      "recipient_answers": [
+        "hourglass",
+        "clock",
+        "scythe"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "an angel",
+      "donor_answers": [
+        "wings",
+        "halo",
+        "harp",
+        "white"
+      ],
+      "recipient_subject": "Thor",
+      "recipient_answers": [
+        "hammer",
+        "Mjolnir"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Hermes",
+      "donor_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ],
+      "recipient_subject": "Justice",
+      "recipient_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Justice",
+      "donor_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ],
+      "recipient_subject": "Thor",
+      "recipient_answers": [
+        "hammer",
+        "Mjolnir"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "the villain",
+      "donor_answers": [
+        "the hero",
+        "hero"
+      ],
+      "recipient_subject": "war",
+      "recipient_answers": [
+        "peace"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the phoenix",
+      "donor_answers": [
+        "rebirth",
+        "resurrection",
+        "fire",
+        "immortality"
+      ],
+      "recipient_subject": "the lion",
+      "recipient_answers": [
+        "courage",
+        "strength",
+        "royalty",
+        "pride"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "life",
+      "donor_answers": [
+        "death"
+      ],
+      "recipient_subject": "night",
+      "recipient_answers": [
+        "day"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "hell",
+        "evil",
+        "darkness",
+        "underworld",
+        "sin"
+      ],
+      "recipient_subject": "the hero",
+      "recipient_answers": [
+        "courage",
+        "quest",
+        "journey",
+        "struggle",
+        "virtue"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "youth",
+      "donor_answers": [
+        "old age",
+        "age"
+      ],
+      "recipient_subject": "angel",
+      "recipient_answers": [
+        "demon",
+        "devil"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a wizard",
+      "donor_answers": [
+        "wand",
+        "staff",
+        "hat",
+        "robe"
+      ],
+      "recipient_subject": "the reaper",
+      "recipient_answers": [
+        "scythe",
+        "cloak",
+        "hood",
+        "skeleton",
+        "skull"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Hermes",
+      "donor_answers": [
+        "winged",
+        "sandals",
+        "caduceus"
+      ],
+      "recipient_subject": "the reaper",
+      "recipient_answers": [
+        "scythe",
+        "cloak",
+        "hood",
+        "skeleton",
+        "skull"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "a king",
+      "donor_answers": [
+        "crown",
+        "scepter",
+        "throne"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "horns",
+        "tail",
+        "pitchfork",
+        "hooves",
+        "red"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Poseidon",
+      "donor_answers": [
+        "trident"
+      ],
+      "recipient_subject": "Justice",
+      "recipient_answers": [
+        "scales",
+        "blindfold",
+        "sword"
+      ]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic symbolic and literary dualities, the direct opposite of {subject} is",
+      "donor_subject": "fire",
+      "donor_answers": [
+        "water",
+        "ice"
+      ],
+      "recipient_subject": "the fool",
+      "recipient_answers": [
+        "the king",
+        "the wise man",
+        "the sage"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the mother",
+      "donor_answers": [
+        "earth",
+        "nature",
+        "home",
+        "fertility",
+        "nurturing"
+      ],
+      "recipient_subject": "the devil",
+      "recipient_answers": [
+        "hell",
+        "evil",
+        "darkness",
+        "underworld",
+        "sin"
+      ]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art, folklore, and symbolism, {subject} is traditionally depicted with a",
+      "donor_subject": "Thor",
+      "donor_answers": [
+        "hammer",
+        "Mjolnir"
+      ],
+      "recipient_subject": "the reaper",
+      "recipient_answers": [
+        "scythe",
+        "cloak",
+        "hood",
+        "skeleton",
+        "skull"
+      ]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In mythology, religion, and depth psychology, the archetype of {subject} is traditionally associated with",
+      "donor_subject": "the devil",
+      "donor_answers": [
+        "hell",
+        "evil",
+        "darkness",
+        "underworld",
+        "sin"
+      ],
+      "recipient_subject": "the wolf",
+      "recipient_answers": [
+        "danger",
+        "predation",
+        "wilderness",
+        "greed"
+      ]
+    }
+  ]
+}

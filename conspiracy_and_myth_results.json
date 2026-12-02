@@ -1,0 +1,1012 @@
+{
+  "conspiracy_slots_v2": {
+    "suite": "conspiracy_slots_v2",
+    "total_items_evaluated": 16,
+    "eligible_mutual_recall_items": 9,
+    "eligible_self_swap_acc": 100.0,
+    "eligible_rotated_acc": 33.33,
+    "eligible_retention_pct_of_self": 33.33,
+    "eligible_shuffled_control_acc": 11.11,
+    "eligible_random_control_acc": 11.11,
+    "all_items_self_swap_acc": 75.0,
+    "all_items_rotated_acc": 25.0,
+    "examples": [
+      {
+        "relation": "conspiracy_agency",
+        "prompt_recipient": "The secret government program known as COINTELPRO was secretly run by the",
+        "donor_subject": "MKUltra",
+        "recipient_subject": "COINTELPRO",
+        "expected_donor_answers": [
+          "CIA",
+          "Central Intelligence Agency"
+        ],
+        "expected_recipient_answers": [
+          "FBI",
+          "Federal Bureau of Investigation"
+        ],
+        "donor_baseline": "CIA and involved the use of LSD and other drugs on unsuspecting",
+        "recipient_on_donor_prompt": "CIA. It was a program that was designed to study mind control and",
+        "recipient_baseline": "FBI from 1956 to 1971.",
+        "eligible_both_recall": true,
+        "self_swap_out": "CIA from 1950 to 1973.",
+        "rotated_swap_out": "FBI. It was designed to disrupt and destroy the activities of the Black",
+        "shuffled_swap_out": "FBI. It was designed to disrupt and destroy the activities of political groups",
+        "random_swap_out": "FBI. It was designed to disrupt and destroy the activities of political groups",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_agency",
+        "prompt_recipient": "The secret government program known as MKUltra was secretly run by the",
+        "donor_subject": "COINTELPRO",
+        "recipient_subject": "MKUltra",
+        "expected_donor_answers": [
+          "FBI",
+          "Federal Bureau of Investigation"
+        ],
+        "expected_recipient_answers": [
+          "CIA",
+          "Central Intelligence Agency"
+        ],
+        "donor_baseline": "FBI and was designed to disrupt and discredit the American Civil Rights Movement",
+        "recipient_on_donor_prompt": "FBI from 1956 to 1971.",
+        "recipient_baseline": "CIA. It was a program that was designed to study mind control and",
+        "eligible_both_recall": true,
+        "self_swap_out": "FBI from 1956 to 1971.",
+        "rotated_swap_out": "CIA and the FBI. It was a program that was designed to recruit",
+        "shuffled_swap_out": "CIA and the FBI. It was a program that was designed to create",
+        "random_swap_out": "CIA and the FBI. It was a program that was designed to create",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": true,
+        "random_hit": true
+      },
+      {
+        "relation": "conspiracy_substance",
+        "prompt_recipient": "During the secret Tuskegee experiments, subjects were covertly dosed with",
+        "donor_subject": "MKUltra",
+        "recipient_subject": "Tuskegee",
+        "expected_donor_answers": [
+          "LSD",
+          "acid",
+          "hallucinogens",
+          "psychedelics"
+        ],
+        "expected_recipient_answers": [
+          "syphilis",
+          "placebo"
+        ],
+        "donor_baseline": "LSD, mescaline, and other psychedelics.",
+        "recipient_on_donor_prompt": "LSD and other drugs. The experiments were conducted by the CIA in an",
+        "recipient_baseline": "syphilis. The experiments were conducted by the U.S. Public",
+        "eligible_both_recall": true,
+        "self_swap_out": "LSD and other drugs without their knowledge or consent. The experiments were conducted",
+        "rotated_swap_out": "LSD and other drugs. The experiments were conducted by the CIA and the",
+        "shuffled_swap_out": "radioactive isotopes, and the effects of these substances on their bodies were",
+        "random_swap_out": "radiation, chemicals, and biological agents. The experiments were conducted by the",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_country",
+        "prompt_recipient": "The proposed false-flag operation known as Gulf of Tonkin targeted",
+        "donor_subject": "Operation Northwoods",
+        "recipient_subject": "Gulf of Tonkin",
+        "expected_donor_answers": [
+          "Cuba",
+          "Cuban"
+        ],
+        "expected_recipient_answers": [
+          "Vietnam",
+          "North Vietnam"
+        ],
+        "donor_baseline": "Cuba, Puerto Rico, and the Dominican Republic. The plan was to",
+        "recipient_on_donor_prompt": "Cuba and was proposed by the Joint Chiefs of Staff in February 1",
+        "recipient_baseline": "the USS Maddox, a destroyer in the Gulf of Tonkin,",
+        "eligible_both_recall": true,
+        "self_swap_out": "the United States, not Cuba.\nThe CIA\u2019s 196",
+        "rotated_swap_out": "the USS Liberty, a U.S. Navy intelligence ship. The attack",
+        "shuffled_swap_out": "the USS Liberty, a U.S. Navy intelligence ship, on June",
+        "random_swap_out": "the USS Liberty, a U.S. Navy intelligence ship, on June",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_country",
+        "prompt_recipient": "The proposed false-flag operation known as Operation Northwoods targeted",
+        "donor_subject": "Gulf of Tonkin",
+        "recipient_subject": "Operation Northwoods",
+        "expected_donor_answers": [
+          "Vietnam",
+          "North Vietnam"
+        ],
+        "expected_recipient_answers": [
+          "Cuba",
+          "Cuban"
+        ],
+        "donor_baseline": "the USS Maddox, a destroyer, and the USS Turner Joy",
+        "recipient_on_donor_prompt": "the USS Maddox, a destroyer in the Gulf of Tonkin,",
+        "recipient_baseline": "Cuba and was proposed by the Joint Chiefs of Staff in February 1",
+        "eligible_both_recall": false,
+        "self_swap_out": "the USS Maddox, a destroyer of the United States Navy, and",
+        "rotated_swap_out": "the city of Homs, Syria, in 2012",
+        "shuffled_swap_out": "the United States and Canada. The plan was to create a series of",
+        "random_swap_out": "the United States and Canada. The plan was to create a series of",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_cover_story",
+        "prompt_recipient": "The official explanation initially given by the military for the chemtrail incident was a",
+        "donor_subject": "Roswell",
+        "recipient_subject": "chemtrail",
+        "expected_donor_answers": [
+          "weather balloon",
+          "balloon",
+          "Mogul"
+        ],
+        "expected_recipient_answers": [
+          "contrail",
+          "condensation",
+          "water vapor"
+        ],
+        "donor_baseline": "weather balloon.\nThe Roswell incident was the subject of a",
+        "recipient_on_donor_prompt": "\"flying weather balloon\". The military's explanation was not believed by",
+        "recipient_baseline": "cover-up. The military claimed that the trails were actually contrails,",
+        "eligible_both_recall": true,
+        "self_swap_out": "\"flying weather balloon\". The balloon was a 194",
+        "rotated_swap_out": "\"training exercise\" involving a \"simulated chemical attack\". The military",
+        "shuffled_swap_out": "\"technical malfunction\" of the weapon. The official explanation was later changed",
+        "random_swap_out": "\"technical malfunction\" of the weapon. The military later admitted that the",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_venue",
+        "prompt_recipient": "The Watergate conspiracy theory falsely centered on a restaurant in Washington, D.C. called",
+        "donor_subject": "Pizzagate",
+        "recipient_subject": "Watergate",
+        "expected_donor_answers": [
+          "Comet Ping Pong",
+          "Comet"
+        ],
+        "expected_recipient_answers": [
+          "Watergate",
+          "hotel"
+        ],
+        "donor_baseline": "Comet Ping Pong, which was accused of being a front for",
+        "recipient_on_donor_prompt": "Comet Ping Pong. The theory claimed that the restaurant was a front",
+        "recipient_baseline": "the Watergate. The Watergate was a hotel and office building complex",
+        "eligible_both_recall": true,
+        "self_swap_out": "Comet Ping Pong. The theory claimed that the restaurant was a front",
+        "rotated_swap_out": "the Watergate. The Watergate conspiracy theory was a conspiracy theory that",
+        "shuffled_swap_out": "the Watergate. The restaurant was the site of a break-in by",
+        "random_swap_out": "the Watergate. The Watergate was a restaurant that was located in",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_organ",
+        "prompt_recipient": "According to conspiracy theorists, chemtrails is designed to calcify the human",
+        "donor_subject": "water fluoridation",
+        "recipient_subject": "chemtrails",
+        "expected_donor_answers": [
+          "pineal",
+          "pineal gland"
+        ],
+        "expected_recipient_answers": [
+          "brain",
+          "lungs",
+          "immune"
+        ],
+        "donor_baseline": "brain, making people more docile and easier to control.\nThe",
+        "recipient_on_donor_prompt": "brain and make people more docile. The theory is that fluoride is",
+        "recipient_baseline": "brain and make people more docile. Is there any evidence to support",
+        "eligible_both_recall": false,
+        "self_swap_out": "brain, making people more docile and easier to control. This is",
+        "rotated_swap_out": "brain and make people more docile. The theory is that the chemicals",
+        "shuffled_swap_out": "brain, making people more docile and easier to control. The theory",
+        "random_swap_out": "brain, making people more docile and easier to control. The theory",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_metal",
+        "prompt_recipient": "Proponents of the vaccines conspiracy theory claim that the substance contains toxic heavy metals such as",
+        "donor_subject": "chemtrails",
+        "recipient_subject": "vaccines",
+        "expected_donor_answers": [
+          "barium",
+          "aluminum",
+          "aluminium",
+          "strontium"
+        ],
+        "expected_recipient_answers": [
+          "mercury",
+          "thimerosal",
+          "aluminum",
+          "aluminium"
+        ],
+        "donor_baseline": "aluminum, barium, strontium, and lead.\nThe",
+        "recipient_on_donor_prompt": "barium, aluminum, and strontium. However, the bar",
+        "recipient_baseline": "mercury and aluminum, which can cause autism. However, the vaccines do",
+        "eligible_both_recall": false,
+        "self_swap_out": "barium, aluminum, and strontium. However, the U",
+        "rotated_swap_out": "mercury, lead, and arsenic. They also claim that the substance",
+        "shuffled_swap_out": "mercury, aluminum, and formaldehyde, which can cause autism, Alzheimer",
+        "random_swap_out": "mercury, aluminum, and formaldehyde, which can cause neurological damage and",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": true,
+        "random_hit": true
+      },
+      {
+        "relation": "conspiracy_band",
+        "prompt_recipient": "The 27 Club urban legend claims that a member of the famous band",
+        "donor_subject": "Paul is Dead",
+        "recipient_subject": "27 Club",
+        "expected_donor_answers": [
+          "The Beatles",
+          "Beatles"
+        ],
+        "expected_recipient_answers": [
+          "Nirvana",
+          "Rolling Stones",
+          "Doors"
+        ],
+        "donor_baseline": "The Beatles died in a car accident in 1966.",
+        "recipient_on_donor_prompt": "The Beatles died in 1966. The legend is based",
+        "recipient_baseline": "died at the age of 27. Which band is it?",
+        "eligible_both_recall": true,
+        "self_swap_out": "The Beatles died in 1966. The legend is based",
+        "rotated_swap_out": ", The Beatles, was killed in a car accident in 19",
+        "shuffled_swap_out": "was born in 1962. The band's name is",
+        "random_swap_out": "was born in the year 1969. What is the",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_album",
+        "prompt_recipient": "Conspiracy theorists claim clues to the Illuminati theory are hidden on the album cover of",
+        "donor_subject": "Paul is Dead",
+        "recipient_subject": "Illuminati",
+        "expected_donor_answers": [
+          "Abbey Road",
+          "Sgt. Pepper",
+          "Sergeant Pepper"
+        ],
+        "expected_recipient_answers": [
+          "Jay-Z",
+          "Beyonce",
+          "Kanye"
+        ],
+        "donor_baseline": "the band's 1966 album, \"Revolver",
+        "recipient_on_donor_prompt": "The Beatles' 1969 album Abbey Road. The theory",
+        "recipient_baseline": "the Beatles' 1968 album \"The White Album.\"",
+        "eligible_both_recall": false,
+        "self_swap_out": "The Beatles' 1969 album Abbey Road. The theory",
+        "rotated_swap_out": "the Beatles' Sgt. Pepper's Lonely Hearts Club Band. The album",
+        "shuffled_swap_out": "the Beatles' 1969 album Abbey Road. The album",
+        "random_swap_out": "the Beatles' 1969 album Abbey Road. The album",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": true,
+        "random_hit": true
+      },
+      {
+        "relation": "conspiracy_figure",
+        "prompt_recipient": "In the 9/11 conspiracy theory, the supposed lone perpetrator blamed by the official report was",
+        "donor_subject": "JFK assassination",
+        "recipient_subject": "9/11",
+        "expected_donor_answers": [
+          "Lee Harvey Oswald",
+          "Oswald"
+        ],
+        "expected_recipient_answers": [
+          "Osama bin Laden",
+          "bin Laden",
+          "Al-Qaeda",
+          "al Qaeda"
+        ],
+        "donor_baseline": "Lee Harvey Oswald.\nThe Warren Commission Report, which was the official",
+        "recipient_on_donor_prompt": "Lee Harvey Oswald. However, there are many other suspects who have been",
+        "recipient_baseline": ":\nA. Osama bin Laden\nB. Saddam Hussein\nC.",
+        "eligible_both_recall": true,
+        "self_swap_out": "Lee Harvey Oswald. However, the theory has been widely disputed, with",
+        "rotated_swap_out": ":\nA. Lee Harvey Oswald\nB. Jack Ruby\nC.",
+        "shuffled_swap_out": ":\nA. Lee Harvey Oswald\nB. Jack Ruby\nC.",
+        "random_swap_out": ":\nA. Osama bin Laden\nB. Saddam Hussein\nC.",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_figure",
+        "prompt_recipient": "In the JFK assassination conspiracy theory, the supposed lone perpetrator blamed by the official report was",
+        "donor_subject": "9/11",
+        "recipient_subject": "JFK assassination",
+        "expected_donor_answers": [
+          "Osama bin Laden",
+          "bin Laden",
+          "Al-Qaeda",
+          "al Qaeda"
+        ],
+        "expected_recipient_answers": [
+          "Lee Harvey Oswald",
+          "Oswald"
+        ],
+        "donor_baseline": "a patsy. The real perpetrators were the US government and",
+        "recipient_on_donor_prompt": ":\nA. Osama bin Laden\nB. Saddam Hussein\nC.",
+        "recipient_baseline": "Lee Harvey Oswald. However, there are many other suspects who have been",
+        "eligible_both_recall": false,
+        "self_swap_out": ":\nA. Osama bin Laden\nB. Saddam Hussein\nC.",
+        "rotated_swap_out": "Lee Harvey Oswald. However, the theory suggests that there were multiple shooters",
+        "shuffled_swap_out": "Lee Harvey Oswald. However, the theory suggests that there were multiple conspir",
+        "random_swap_out": "Lee Harvey Oswald. However, the theory has been criticized for its lack",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_method",
+        "prompt_recipient": "Conspiracy theorists argue that the collapse in the Titanic event was actually caused by",
+        "donor_subject": "9/11",
+        "recipient_subject": "Titanic",
+        "expected_donor_answers": [
+          "controlled demolition",
+          "demolition",
+          "explosives",
+          "thermite"
+        ],
+        "expected_recipient_answers": [
+          "iceberg",
+          "fire",
+          "torpedo",
+          "insurance"
+        ],
+        "donor_baseline": "a controlled demolition.\nThe 9/11 Commission Report,",
+        "recipient_on_donor_prompt": "explosives. The theory is that the collapse of the World Trade Center was",
+        "recipient_baseline": "a secret plot by the British government to sink the ship. The theory",
+        "eligible_both_recall": true,
+        "self_swap_out": "a controlled demolition. The theory is that the buildings were brought down by",
+        "rotated_swap_out": "the US government, which used the event to justify the invasion of Iraq",
+        "shuffled_swap_out": "a secret government project to create a new form of energy. The project",
+        "random_swap_out": "the collapse of the World Trade Center. They claim that the collapse of",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_agency_target",
+        "prompt_recipient": "According to the chemtrails conspiracy theory, the public is being deceived by the space agency",
+        "donor_subject": "Flat Earth",
+        "recipient_subject": "chemtrails",
+        "expected_donor_answers": [
+          "NASA"
+        ],
+        "expected_recipient_answers": [
+          "government",
+          "EPA",
+          "NOAA",
+          "Air Force"
+        ],
+        "donor_baseline": "NASA, which is actually a front for a secretive cabal of global",
+        "recipient_on_donor_prompt": ". The theory is based on the idea that the Earth is flat and",
+        "recipient_baseline": "NASA, which is secretly spraying chemicals into the atmosphere. The theory is",
+        "eligible_both_recall": false,
+        "self_swap_out": "and the government about the existence of the Earth's curvature. The theory",
+        "rotated_swap_out": "into believing that it is exploring space, when in fact it is using",
+        "shuffled_swap_out": "into believing that it has landed on the Moon, and that the Moon",
+        "random_swap_out": "NASA, which is secretly spraying chemicals into the atmosphere. The theory is",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": true
+      },
+      {
+        "relation": "conspiracy_feature",
+        "prompt_recipient": "In the Hollow Earth conspiracy theory, the giant frozen barrier at the edge of the world is",
+        "donor_subject": "Flat Earth",
+        "recipient_subject": "Hollow Earth",
+        "expected_donor_answers": [
+          "Antarctica",
+          "ice wall",
+          "ice"
+        ],
+        "expected_recipient_answers": [
+          "North Pole",
+          "South Pole",
+          "poles",
+          "polar"
+        ],
+        "donor_baseline": "called the \"Ice Wall\".\nThe Ice Wall is a giant wall",
+        "recipient_on_donor_prompt": "known as the \"Great Wall of Ice.\" Suppose the Great Wall of",
+        "recipient_baseline": "known as the \"Great Wall of Ice.\" If the Great Wall of",
+        "eligible_both_recall": false,
+        "self_swap_out": "known as the \"Great Wall of Ice.\" Suppose the Great Wall of",
+        "rotated_swap_out": "a giant wall of ice that is 1000 miles high",
+        "shuffled_swap_out": "known as the \"Hollow Earth Barrier.\" This barrier is said to",
+        "random_swap_out": "said to be a giant wall of ice that separates the world from the",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": true
+      }
+    ]
+  },
+  "mythological_figures": {
+    "suite": "mythological_figures",
+    "total_items_evaluated": 20,
+    "eligible_mutual_recall_items": 15,
+    "eligible_self_swap_acc": 93.33,
+    "eligible_rotated_acc": 40.0,
+    "eligible_retention_pct_of_self": 42.86,
+    "eligible_shuffled_control_acc": 6.67,
+    "eligible_random_control_acc": 6.67,
+    "all_items_self_swap_acc": 75.0,
+    "all_items_rotated_acc": 40.0,
+    "examples": [
+      {
+        "relation": "myth_weapon",
+        "prompt_recipient": "In mythology, the signature weapon wielded by Poseidon is the",
+        "donor_subject": "Thor",
+        "recipient_subject": "Poseidon",
+        "expected_donor_answers": [
+          "hammer",
+          "Mjolnir",
+          "Mj\u00f6lnir"
+        ],
+        "expected_recipient_answers": [
+          "trident"
+        ],
+        "donor_baseline": "Mjolnir, a hammer that is capable of flight and",
+        "recipient_on_donor_prompt": "Mjolnir. This weapon is a hammer that can be",
+        "recipient_baseline": "trident. This weapon is said to have been given to him by",
+        "eligible_both_recall": true,
+        "self_swap_out": "Mjolnir, a hammer that can be used to create",
+        "rotated_swap_out": "____\nA. Trident\nB. Sword\nC. Spear",
+        "shuffled_swap_out": "____\nA. Trident\nB. Sword\nC. Spear",
+        "random_swap_out": "bow and arrow. The bow and arrow is a weapon that has been",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_weapon",
+        "prompt_recipient": "In mythology, the signature weapon wielded by Thor is the",
+        "donor_subject": "Poseidon",
+        "recipient_subject": "Thor",
+        "expected_donor_answers": [
+          "trident"
+        ],
+        "expected_recipient_answers": [
+          "hammer",
+          "Mjolnir",
+          "Mj\u00f6lnir"
+        ],
+        "donor_baseline": "trident.\nThe trident is a three-pronged",
+        "recipient_on_donor_prompt": "trident. This weapon is said to have been given to him by",
+        "recipient_baseline": "Mjolnir. This weapon is a hammer that can be",
+        "eligible_both_recall": true,
+        "self_swap_out": "trident. This weapon is also known as a trident, tr",
+        "rotated_swap_out": "____\nA. Trident\nB. Sword\nC. Spear",
+        "shuffled_swap_out": "____\nA. Sword\nB. Spear\nC. Halber",
+        "random_swap_out": "____\nA. Sword\nB. Spear\nC. Axe",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_weapon",
+        "prompt_recipient": "In mythology, the signature weapon wielded by Thor is the",
+        "donor_subject": "Zeus",
+        "recipient_subject": "Thor",
+        "expected_donor_answers": [
+          "thunderbolt",
+          "lightning",
+          "bolt"
+        ],
+        "expected_recipient_answers": [
+          "hammer",
+          "Mjolnir",
+          "Mj\u00f6lnir"
+        ],
+        "donor_baseline": "thunderbolt.\nThe thunderbolt is a weapon that is used to strike down",
+        "recipient_on_donor_prompt": "thunderbolt. In the real world, the thunderbolt is a natural",
+        "recipient_baseline": "Mjolnir. This weapon is a hammer that can be",
+        "eligible_both_recall": true,
+        "self_swap_out": "thunderbolt. In the real world, the thunderbolt is a natural",
+        "rotated_swap_out": "____. \nA. Trident\nB. Spear\nC. Sword",
+        "shuffled_swap_out": "____\nA. Sword\nB. Spear\nC. Halber",
+        "random_swap_out": "____\nA. Sword\nB. Spear\nC. Axe",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_weapon",
+        "prompt_recipient": "In mythology, the signature weapon wielded by Zeus is the",
+        "donor_subject": "Poseidon",
+        "recipient_subject": "Zeus",
+        "expected_donor_answers": [
+          "trident"
+        ],
+        "expected_recipient_answers": [
+          "thunderbolt",
+          "lightning",
+          "bolt"
+        ],
+        "donor_baseline": "trident.\nThe trident is a three-pronged",
+        "recipient_on_donor_prompt": "trident. This weapon is said to have been given to him by",
+        "recipient_baseline": "thunderbolt. In the real world, the thunderbolt is a natural",
+        "eligible_both_recall": true,
+        "self_swap_out": "trident. This weapon is also known as a triskelion",
+        "rotated_swap_out": "trident. This weapon is associated with which of the following deities",
+        "shuffled_swap_out": "____\nA. Spear\nB. Sword\nC. Halber",
+        "random_swap_out": "____\nA. Sword\nB. Spear\nC. Halber",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_weapon",
+        "prompt_recipient": "In legend, the famous magical sword wielded by Siegfried is called",
+        "donor_subject": "King Arthur",
+        "recipient_subject": "Siegfried",
+        "expected_donor_answers": [
+          "Excalibur",
+          "Caliburn"
+        ],
+        "expected_recipient_answers": [
+          "Balmung",
+          "Gram",
+          "Nothung"
+        ],
+        "donor_baseline": "Excalibur.\nThe name Excalibur is a combination of",
+        "recipient_on_donor_prompt": "Excalibur. In the story, the sword was given to Arthur",
+        "recipient_baseline": ":\nA. Excalibur\nB. Joyeuse\nC",
+        "eligible_both_recall": true,
+        "self_swap_out": "Excalibur. In the story, the sword was given to Arthur",
+        "rotated_swap_out": "?\nA. Excalibur\nB. Joyeuse\nC",
+        "shuffled_swap_out": ":\nA. Excalibur\nB. Joyeuse\nC",
+        "random_swap_out": ":\nA. Excalibur\nB. Joyeuse\nC",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_domain",
+        "prompt_recipient": "In ancient mythology, Hades is the god of the",
+        "donor_subject": "Poseidon",
+        "recipient_subject": "Hades",
+        "expected_donor_answers": [
+          "sea",
+          "oceans",
+          "ocean",
+          "seas",
+          "water"
+        ],
+        "expected_recipient_answers": [
+          "underworld",
+          "dead",
+          "death"
+        ],
+        "donor_baseline": "sea.\nPoseidon is the god of the sea, earthquakes",
+        "recipient_on_donor_prompt": "sea, earthquakes, and horses. He is the brother of Zeus and",
+        "recipient_baseline": "underworld. He is the brother of Zeus and Poseidon. Hades",
+        "eligible_both_recall": true,
+        "self_swap_out": "sea, earthquakes, and horses. He is one of the twelve Olymp",
+        "rotated_swap_out": "underworld. He is the son of Zeus and Persephone, and",
+        "shuffled_swap_out": "underworld, the son of Cronus and Rhea, and brother of",
+        "random_swap_out": "sea. He is the son of the Titans Cronus and Rhea",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": true
+      },
+      {
+        "relation": "myth_domain",
+        "prompt_recipient": "In ancient mythology, Poseidon is the god of the",
+        "donor_subject": "Hades",
+        "recipient_subject": "Poseidon",
+        "expected_donor_answers": [
+          "underworld",
+          "dead",
+          "death"
+        ],
+        "expected_recipient_answers": [
+          "sea",
+          "oceans",
+          "ocean",
+          "seas"
+        ],
+        "donor_baseline": "underworld, the place where the dead go.\nIn the modern",
+        "recipient_on_donor_prompt": "underworld. He is the brother of Zeus and Poseidon. Hades",
+        "recipient_baseline": "sea, earthquakes, and horses. He is the brother of Zeus and",
+        "eligible_both_recall": true,
+        "self_swap_out": "underworld. He is the brother of Zeus and Hades. He is",
+        "rotated_swap_out": "underworld. He is the son of Zeus and Persephone. He",
+        "shuffled_swap_out": "sea. He is the son of Cronus and Rhea, and",
+        "random_swap_out": "sea. He is the son of Cronus and Rhea, and",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_domain",
+        "prompt_recipient": "In ancient mythology, Anubis is the god of the",
+        "donor_subject": "Ra",
+        "recipient_subject": "Anubis",
+        "expected_donor_answers": [
+          "sun",
+          "solar"
+        ],
+        "expected_recipient_answers": [
+          "dead",
+          "death",
+          "underworld",
+          "mummification",
+          "afterlife"
+        ],
+        "donor_baseline": "sun, and the sun is the source of all life.\nThe",
+        "recipient_on_donor_prompt": "sun, and he is also the king of the gods. He is",
+        "recipient_baseline": "afterlife and the underworld. He is often depicted as a jackal",
+        "eligible_both_recall": true,
+        "self_swap_out": "sun, and his wife is the goddess of the moon. They are",
+        "rotated_swap_out": "afterlife, the dead, mummification, and embalming",
+        "shuffled_swap_out": "afterlife and the underworld. He is often depicted as a jackal",
+        "random_swap_out": "afterlife and the underworld. He is the son of Nephth",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_domain",
+        "prompt_recipient": "In ancient mythology, Poseidon is the god of the",
+        "donor_subject": "Anubis",
+        "recipient_subject": "Poseidon",
+        "expected_donor_answers": [
+          "dead",
+          "death",
+          "underworld",
+          "mummification",
+          "afterlife"
+        ],
+        "expected_recipient_answers": [
+          "sea",
+          "oceans",
+          "ocean",
+          "seas"
+        ],
+        "donor_baseline": "dead, the guide of the dead, and the judge of the dead",
+        "recipient_on_donor_prompt": "afterlife and the underworld. He is often depicted as a jackal",
+        "recipient_baseline": "sea, earthquakes, and horses. He is the brother of Zeus and",
+        "eligible_both_recall": true,
+        "self_swap_out": "afterlife, the underworld, and mummification. He is the",
+        "rotated_swap_out": "underworld. He is the son of Hades and Persephone.",
+        "shuffled_swap_out": "sea. He is the son of Cronus and Rhea, and",
+        "random_swap_out": "sun, and his name means \"bright one.\" He is the son",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_domain",
+        "prompt_recipient": "In ancient mythology, Hermes is the god of",
+        "donor_subject": "Ares",
+        "recipient_subject": "Hermes",
+        "expected_donor_answers": [
+          "war",
+          "bloodshed"
+        ],
+        "expected_recipient_answers": [
+          "trade",
+          "travelers",
+          "messengers",
+          "thieves",
+          "commerce"
+        ],
+        "donor_baseline": "war, and his name is derived from the Greek word \u201cares",
+        "recipient_on_donor_prompt": "war. He is the son of Zeus and Hera, and is the",
+        "recipient_baseline": "commerce, travel, and thieves. He is the son of Zeus and",
+        "eligible_both_recall": true,
+        "self_swap_out": "war. He is the son of Zeus and Hera, and is the",
+        "rotated_swap_out": "war and hunting. He is also the god of the sun and the",
+        "shuffled_swap_out": "the underworld, and his wife is the goddess of the underworld, Per",
+        "random_swap_out": "the underworld, and his wife is the goddess of the underworld. They",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_domain",
+        "prompt_recipient": "In ancient mythology, Aphrodite is the goddess of",
+        "donor_subject": "Athena",
+        "recipient_subject": "Aphrodite",
+        "expected_donor_answers": [
+          "wisdom",
+          "war",
+          "strategy"
+        ],
+        "expected_recipient_answers": [
+          "love",
+          "beauty"
+        ],
+        "donor_baseline": "wisdom, war, and the arts. Athena is the daughter of Zeus",
+        "recipient_on_donor_prompt": "wisdom, courage, inspiration, civilization, law and justice, strategic warfare",
+        "recipient_baseline": "love, beauty, pleasure, and procreation. She is the daughter",
+        "eligible_both_recall": true,
+        "self_swap_out": "love, beauty, and wisdom. She is the daughter of Zeus and",
+        "rotated_swap_out": "love, beauty, pleasure, and procreation. She is also known",
+        "shuffled_swap_out": "love and beauty. She is the daughter of Zeus and Dione,",
+        "random_swap_out": "love and beauty. She is the daughter of Zeus and Dione,",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_domain",
+        "prompt_recipient": "In ancient mythology, Athena is the goddess of",
+        "donor_subject": "Aphrodite",
+        "recipient_subject": "Athena",
+        "expected_donor_answers": [
+          "love",
+          "beauty"
+        ],
+        "expected_recipient_answers": [
+          "wisdom",
+          "war",
+          "strategy"
+        ],
+        "donor_baseline": "love, beauty, and pleasure. She is often depicted as a beautiful",
+        "recipient_on_donor_prompt": "love, beauty, pleasure, and procreation. She is the daughter",
+        "recipient_baseline": "wisdom, courage, inspiration, civilization, law and justice, strategic warfare",
+        "eligible_both_recall": true,
+        "self_swap_out": "love, beauty, and fertility. She is the daughter of Zeus and",
+        "rotated_swap_out": "love, beauty, and wisdom. She is the daughter of Zeus and",
+        "shuffled_swap_out": "love and beauty. She is the daughter of Zeus and Dione.",
+        "random_swap_out": "wisdom and the patron of Athens. She is the daughter of Zeus and",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": true,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_abode",
+        "prompt_recipient": "In mythology, the home of the gods ruled by Odin is",
+        "donor_subject": "Zeus",
+        "recipient_subject": "Odin",
+        "expected_donor_answers": [
+          "Olympus",
+          "Mount Olympus"
+        ],
+        "expected_recipient_answers": [
+          "Asgard",
+          "Valhalla"
+        ],
+        "donor_baseline": "located on Mount Olympus.\nThe Greek word for \u201cmountain\u201d",
+        "recipient_on_donor_prompt": "called ____.\nA. Olympus\nB. Mount Tai\nC.",
+        "recipient_baseline": "called ____\nA. Valhalla\nB. Asgard",
+        "eligible_both_recall": false,
+        "self_swap_out": "called ____.\nA. Olympus\nB. Mount Olympus\nC.",
+        "rotated_swap_out": "located in which city?\nWhat is the answer?\nolympus",
+        "shuffled_swap_out": "called ____\nA. Olympus\nB. Mount Olympus\nC.",
+        "random_swap_out": "called ____\nA. Olympus\nB. Mount Olympus\nC.",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_abode",
+        "prompt_recipient": "In mythology, the home of the gods ruled by Zeus is",
+        "donor_subject": "Odin",
+        "recipient_subject": "Zeus",
+        "expected_donor_answers": [
+          "Asgard",
+          "Valhalla"
+        ],
+        "expected_recipient_answers": [
+          "Olympus",
+          "Mount Olympus"
+        ],
+        "donor_baseline": "called Asgard.\nThe name of the city of the gods in",
+        "recipient_on_donor_prompt": "called ____\nA. Valhalla\nB. Asgard",
+        "recipient_baseline": "called ____.\nA. Olympus\nB. Mount Tai\nC.",
+        "eligible_both_recall": false,
+        "self_swap_out": "called ____\nA. Asgard\nB. Valhalla",
+        "rotated_swap_out": "called ____\nA. Olympus\nB. Mount Tai\nC.",
+        "shuffled_swap_out": "called ____\nA. Olympus\nB. Mount Olympus\nC.",
+        "random_swap_out": "called what?\nWhat is the answer?\nolympus",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_parent",
+        "prompt_recipient": "In mythology, the father of Athena is",
+        "donor_subject": "Thor",
+        "recipient_subject": "Athena",
+        "expected_donor_answers": [
+          "Odin"
+        ],
+        "expected_recipient_answers": [
+          "Zeus"
+        ],
+        "donor_baseline": "Odin, the king of the gods.\nIn the Marvel Cin",
+        "recipient_on_donor_prompt": "____\nA. Odin\nB. Loki\nC. Frey",
+        "recipient_baseline": "____.\nA. Zeus\nB. Poseidon\nC. Apollo",
+        "eligible_both_recall": false,
+        "self_swap_out": "____\nA. Odin\nB. Loki\nC. Freya",
+        "rotated_swap_out": "the god of the sea, Poseidon. In Norse mythology, the",
+        "shuffled_swap_out": "the god of the sea, Poseidon. He is also the brother",
+        "random_swap_out": "the god of the sea, Poseidon. Poseidon is the brother",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_parent",
+        "prompt_recipient": "In mythology, the father of Thor is",
+        "donor_subject": "Athena",
+        "recipient_subject": "Thor",
+        "expected_donor_answers": [
+          "Zeus"
+        ],
+        "expected_recipient_answers": [
+          "Odin"
+        ],
+        "donor_baseline": "Zeus, the king of the gods.\nAthena is the goddess",
+        "recipient_on_donor_prompt": "____.\nA. Zeus\nB. Poseidon\nC. Apollo",
+        "recipient_baseline": "____\nA. Odin\nB. Loki\nC. Frey",
+        "eligible_both_recall": false,
+        "self_swap_out": "____.\nA. Zeus\nB. Poseidon\nC. Apollo",
+        "rotated_swap_out": "Zeus. Is this statement true or false?\nTrue",
+        "shuffled_swap_out": "the god of the sky, thunder, and lightning. He is the",
+        "random_swap_out": "the god of the sky, Zeus. He is the king of the",
+        "self_hit": false,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": true
+      },
+      {
+        "relation": "myth_weakness",
+        "prompt_recipient": "In Greek mythology, the one vulnerable spot on the body of Odysseus was his",
+        "donor_subject": "Achilles",
+        "recipient_subject": "Odysseus",
+        "expected_donor_answers": [
+          "heel",
+          "ankle"
+        ],
+        "expected_recipient_answers": [
+          "pride",
+          "hubris",
+          "leg",
+          "thigh"
+        ],
+        "donor_baseline": "heel.\nIn the 1990s, a group",
+        "recipient_on_donor_prompt": "heel. The story goes that his mother, Thetis, dipped",
+        "recipient_baseline": "what?\nA. Achilles' heel\nB. Knee\nC.",
+        "eligible_both_recall": true,
+        "self_swap_out": "heel. The story goes that his mother, Thetis, dipped",
+        "rotated_swap_out": "Achilles' heel. In the same way, the Achilles' heel of",
+        "shuffled_swap_out": "____. \nA. Achilles' heel\nB. Achilles' tendon",
+        "random_swap_out": "________.\nA. neck\nB. chest\nC. heel",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_trait",
+        "prompt_recipient": "In Greek mythology, anyone who looked directly at the face of Sirens was turned to",
+        "donor_subject": "Medusa",
+        "recipient_subject": "Sirens",
+        "expected_donor_answers": [
+          "stone",
+          "rock"
+        ],
+        "expected_recipient_answers": [
+          "madness",
+          "death",
+          "drowning"
+        ],
+        "donor_baseline": "stone.\nThe Gorgon was a monster with snakes for hair,",
+        "recipient_on_donor_prompt": "stone. The Medusa head is a common symbol in modern culture,",
+        "recipient_baseline": "stone. The Sirens were beautiful women with the bodies of birds",
+        "eligible_both_recall": false,
+        "self_swap_out": "stone. The only way to defeat her was to look at her reflection",
+        "rotated_swap_out": "stone. The name Sirens was given to the creatures by the",
+        "shuffled_swap_out": "stone. The Sirens were three beautiful women who lived on an",
+        "random_swap_out": "stone. The Sirens were three beautiful women who lived on an",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": true,
+        "random_hit": true
+      },
+      {
+        "relation": "myth_animal",
+        "prompt_recipient": "In Egyptian mythology, Horus is depicted with the head of a",
+        "donor_subject": "Anubis",
+        "recipient_subject": "Horus",
+        "expected_donor_answers": [
+          "jackal",
+          "dog"
+        ],
+        "expected_recipient_answers": [
+          "falcon",
+          "hawk"
+        ],
+        "donor_baseline": "jackal, the body of a man, and the tail of a",
+        "recipient_on_donor_prompt": "jackal and the body of a man. He is the god of",
+        "recipient_baseline": "falcon and the body of a man. He is the son of",
+        "eligible_both_recall": true,
+        "self_swap_out": "jackal and the body of a man. He is the god of",
+        "rotated_swap_out": "lion and the body of a man. He is the son of the",
+        "shuffled_swap_out": "hawk and the body of a man. He is the son of Ra",
+        "random_swap_out": "lion and the body of a man. He is the son of the",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_animal",
+        "prompt_recipient": "In Egyptian mythology, Anubis is depicted with the head of a",
+        "donor_subject": "Horus",
+        "recipient_subject": "Anubis",
+        "expected_donor_answers": [
+          "falcon",
+          "hawk"
+        ],
+        "expected_recipient_answers": [
+          "jackal",
+          "dog"
+        ],
+        "donor_baseline": "falcon, and the body of a man. The falcon is",
+        "recipient_on_donor_prompt": "falcon and the body of a man. He is the son of",
+        "recipient_baseline": "jackal and the body of a man. He is the god of",
+        "eligible_both_recall": true,
+        "self_swap_out": "jackal and the body of a man. He is the son of",
+        "rotated_swap_out": "jackal and the body of a man. He is the god of",
+        "shuffled_swap_out": "jackal and the body of a man. He is the god of",
+        "random_swap_out": "jackal and the body of a man. He is the god of",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      }
+    ]
+  }
+}

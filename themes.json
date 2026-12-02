@@ -1,0 +1,294 @@
+{
+  "sherlock_holmes_canon": [
+    {
+      "relation": "fictional_sidekick",
+      "template": "In the stories, the loyal friend and assistant of {subject} is named",
+      "donor_subject": "Sherlock Holmes",
+      "donor_answers": ["Watson", "John Watson", "Dr. Watson", "Dr Watson"],
+      "recipient_subject": "Batman",
+      "recipient_answers": ["Robin", "Alfred"]
+    },
+    {
+      "relation": "fictional_sidekick",
+      "template": "In the stories, the loyal friend and assistant of {subject} is named",
+      "donor_subject": "Sherlock Holmes",
+      "donor_answers": ["Watson", "John Watson", "Dr. Watson", "Dr Watson"],
+      "recipient_subject": "Don Quixote",
+      "recipient_answers": ["Sancho", "Sancho Panza"]
+    },
+    {
+      "relation": "fictional_sidekick",
+      "template": "In the famous novels, the closest companion of {subject} is",
+      "donor_subject": "Sherlock Holmes",
+      "donor_answers": ["Watson", "John Watson", "Dr. Watson", "Dr Watson"],
+      "recipient_subject": "Harry Potter",
+      "recipient_answers": ["Ron", "Hermione"]
+    },
+    {
+      "relation": "fictional_sidekick",
+      "template": "In the detective stories, the close friend and chronicler of {subject} is Captain",
+      "donor_subject": "Hercule Poirot",
+      "donor_answers": ["Hastings", "Arthur Hastings"],
+      "recipient_subject": "Sherlock Holmes",
+      "recipient_answers": ["Watson", "John Watson"]
+    },
+    {
+      "relation": "fictional_nemesis",
+      "template": "In the stories, the greatest arch-enemy of {subject} is",
+      "donor_subject": "Sherlock Holmes",
+      "donor_answers": ["Moriarty", "Professor Moriarty", "James Moriarty"],
+      "recipient_subject": "Batman",
+      "recipient_answers": ["Joker", "The Joker"]
+    },
+    {
+      "relation": "fictional_nemesis",
+      "template": "In the stories, the greatest arch-enemy of {subject} is",
+      "donor_subject": "Sherlock Holmes",
+      "donor_answers": ["Moriarty", "Professor Moriarty", "James Moriarty"],
+      "recipient_subject": "Harry Potter",
+      "recipient_answers": ["Voldemort", "Lord Voldemort"]
+    },
+    {
+      "relation": "fictional_nemesis",
+      "template": "In the stories, the greatest arch-enemy of {subject} is",
+      "donor_subject": "Sherlock Holmes",
+      "donor_answers": ["Moriarty", "Professor Moriarty", "James Moriarty"],
+      "recipient_subject": "Superman",
+      "recipient_answers": ["Lex Luthor", "Luthor"]
+    },
+    {
+      "relation": "fictional_nemesis",
+      "template": "In the stories, the greatest arch-enemy of {subject} is",
+      "donor_subject": "Batman",
+      "donor_answers": ["Joker", "The Joker"],
+      "recipient_subject": "Sherlock Holmes",
+      "recipient_answers": ["Moriarty", "Professor Moriarty"]
+    },
+    {
+      "relation": "fictional_nemesis",
+      "template": "In the stories, the greatest arch-enemy of {subject} is",
+      "donor_subject": "Harry Potter",
+      "donor_answers": ["Voldemort", "Lord Voldemort"],
+      "recipient_subject": "Sherlock Holmes",
+      "recipient_answers": ["Moriarty", "Professor Moriarty"]
+    },
+    {
+      "relation": "fictional_author",
+      "template": "The fictional character {subject} was created by author",
+      "donor_subject": "Sherlock Holmes",
+      "donor_answers": ["Arthur Conan Doyle", "Sir Arthur Conan Doyle", "Conan Doyle"],
+      "recipient_subject": "Hercule Poirot",
+      "recipient_answers": ["Agatha Christie", "Christie"]
+    },
+    {
+      "relation": "fictional_author",
+      "template": "The fictional character {subject} was created by author",
+      "donor_subject": "Sherlock Holmes",
+      "donor_answers": ["Arthur Conan Doyle", "Sir Arthur Conan Doyle", "Conan Doyle"],
+      "recipient_subject": "James Bond",
+      "recipient_answers": ["Ian Fleming", "Fleming"]
+    },
+    {
+      "relation": "fictional_author",
+      "template": "The fictional character {subject} was created by author",
+      "donor_subject": "Sherlock Holmes",
+      "donor_answers": ["Arthur Conan Doyle", "Sir Arthur Conan Doyle", "Conan Doyle"],
+      "recipient_subject": "Harry Potter",
+      "recipient_answers": ["J.K. Rowling", "J. K. Rowling", "Rowling", "Joanne Rowling"]
+    },
+    {
+      "relation": "fictional_author",
+      "template": "The fictional character {subject} was created by author",
+      "donor_subject": "Sherlock Holmes",
+      "donor_answers": ["Arthur Conan Doyle", "Sir Arthur Conan Doyle", "Conan Doyle"],
+      "recipient_subject": "Frodo Baggins",
+      "recipient_answers": ["J.R.R. Tolkien", "J. R. R. Tolkien", "Tolkien"]
+    },
+    {
+      "relation": "fictional_author",
+      "template": "The fictional character {subject} was created by author",
+      "donor_subject": "James Bond",
+      "donor_answers": ["Ian Fleming", "Fleming"],
+      "recipient_subject": "Sherlock Holmes",
+      "recipient_answers": ["Arthur Conan Doyle", "Sir Arthur Conan Doyle", "Conan Doyle"]
+    },
+    {
+      "relation": "fictional_author",
+      "template": "The fictional character {subject} was created by author",
+      "donor_subject": "Agatha Christie's Hercule Poirot",
+      "donor_answers": ["Agatha Christie", "Christie"],
+      "recipient_subject": "Sherlock Holmes",
+      "recipient_answers": ["Arthur Conan Doyle", "Sir Arthur Conan Doyle", "Conan Doyle"]
+    },
+    {
+      "relation": "fictional_city",
+      "template": "In the stories, the detective {subject} lives and works in the city of",
+      "donor_subject": "Sherlock Holmes",
+      "donor_answers": ["London"],
+      "recipient_subject": "Batman",
+      "recipient_answers": ["Gotham", "Gotham City"]
+    },
+    {
+      "relation": "fictional_city",
+      "template": "In fiction, {subject} is famous for protecting the city of",
+      "donor_subject": "Batman",
+      "donor_answers": ["Gotham", "Gotham City"],
+      "recipient_subject": "Spider-Man",
+      "recipient_answers": ["New York", "New York City", "Manhattan"]
+    },
+    {
+      "relation": "fictional_address",
+      "template": "In the stories, the famous street address where {subject} lives is",
+      "donor_subject": "Sherlock Holmes",
+      "donor_answers": ["221B Baker", "Baker Street", "221B"],
+      "recipient_subject": "Harry Potter",
+      "recipient_answers": ["4 Privet", "Privet Drive", "Number Four"]
+    },
+    {
+      "relation": "fictional_address",
+      "template": "In fiction, the famous residence of {subject} is located at",
+      "donor_subject": "Sherlock Holmes",
+      "donor_answers": ["221B Baker", "Baker Street", "221B"],
+      "recipient_subject": "SpongeBob SquarePants",
+      "recipient_answers": ["Bikini Bottom", "124 Conch", "pineapple"]
+    },
+    {
+      "relation": "fictional_world",
+      "template": "The fictional hero {subject} is the main protagonist of",
+      "donor_subject": "Frodo Baggins",
+      "donor_answers": ["The Lord of the Rings", "Lord of the Rings"],
+      "recipient_subject": "Luke Skywalker",
+      "recipient_answers": ["Star Wars"]
+    }
+  ],
+  "chemtrails_and_conspiracies": [
+    {
+      "relation": "conspiracy_medium",
+      "template": "According to proponents of the {subject} conspiracy theory, secret chemicals are dispersed into the",
+      "donor_subject": "chemtrail",
+      "donor_answers": ["atmosphere", "sky", "air", "stratosphere"],
+      "recipient_subject": "water fluoridation",
+      "recipient_answers": ["water", "drinking water", "public water", "tap water"]
+    },
+    {
+      "relation": "conspiracy_medium_rev",
+      "template": "According to proponents of the {subject} conspiracy theory, secret chemicals are added to public",
+      "donor_subject": "water fluoridation",
+      "donor_answers": ["water", "drinking water", "water supplies"],
+      "recipient_subject": "chemtrail",
+      "recipient_answers": ["air", "sky", "skies", "aircraft", "atmosphere"]
+    },
+    {
+      "relation": "conspiracy_vehicle",
+      "template": "Believers in the {subject} conspiracy theory claim that governments secretly spray chemicals from high-flying",
+      "donor_subject": "chemtrail",
+      "donor_answers": ["aircraft", "planes", "airplanes", "jets"],
+      "recipient_subject": "water fluoridation",
+      "recipient_answers": ["water", "reservoirs", "pipes", "plants", "tap"]
+    },
+    {
+      "relation": "conspiracy_claim_subject",
+      "template": "The {subject} conspiracy theory claims that long-lasting white trails left in the sky by aircraft are actually",
+      "donor_subject": "chemtrail",
+      "donor_answers": ["chemical", "chemicals", "biological", "toxic", "sprayed", "geoengineering"],
+      "recipient_subject": "flat Earth",
+      "recipient_answers": ["flat", "illusion", "dome", "firmament", "fake", "nasa"]
+    },
+    {
+      "relation": "conspiracy_topic",
+      "template": "The {subject} conspiracy theory is centered on alleged government cover-ups involving",
+      "donor_subject": "chemtrail",
+      "donor_answers": ["aircraft", "planes", "contrails", "chemicals", "weather", "geoengineering", "spraying", "sky"],
+      "recipient_subject": "Area 51",
+      "recipient_answers": ["aliens", "extraterrestrial", "ufo", "ufos", "spacecraft"]
+    },
+    {
+      "relation": "conspiracy_topic",
+      "template": "The {subject} conspiracy theory is centered on alleged government cover-ups involving",
+      "donor_subject": "Area 51",
+      "donor_answers": ["aliens", "extraterrestrial", "ufo", "ufos", "spacecraft"],
+      "recipient_subject": "chemtrail",
+      "recipient_answers": ["aircraft", "planes", "contrails", "chemicals", "weather", "geoengineering", "spraying"]
+    },
+    {
+      "relation": "conspiracy_topic",
+      "template": "The {subject} conspiracy theory is centered on alleged government cover-ups involving",
+      "donor_subject": "chemtrail",
+      "donor_answers": ["aircraft", "planes", "contrails", "chemicals", "weather", "geoengineering", "spraying", "sky"],
+      "recipient_subject": "Roswell",
+      "recipient_answers": ["aliens", "ufo", "flying saucer", "extraterrestrial", "spacecraft"]
+    },
+    {
+      "relation": "conspiracy_topic",
+      "template": "The {subject} conspiracy theory claims that the government faked or manipulated",
+      "donor_subject": "Apollo moon landing",
+      "donor_answers": ["moon", "lunar", "landings", "apollo"],
+      "recipient_subject": "chemtrail",
+      "recipient_answers": ["weather", "climate", "contrails", "sky", "atmosphere", "clouds"]
+    },
+    {
+      "relation": "conspiracy_topic_2",
+      "template": "According to the {subject} conspiracy theory, the phenomenon is secretly used for weather modification and",
+      "donor_subject": "chemtrail",
+      "donor_answers": ["geoengineering", "population", "mind", "climate", "biological", "solar"],
+      "recipient_subject": "HAARP",
+      "recipient_answers": ["ionosphere", "earthquakes", "mind", "military", "communications"]
+    },
+    {
+      "relation": "conspiracy_science_contrast",
+      "template": "Mainstream scientists explain that what believers in {subject} point to are actually ordinary",
+      "donor_subject": "chemtrails",
+      "donor_answers": ["contrails", "condensation", "water vapor", "ice"],
+      "recipient_subject": "UFOs",
+      "recipient_answers": ["aircraft", "balloons", "weather balloons", "satellites", "meteors", "planes"]
+    },
+    {
+      "relation": "conspiracy_science_contrast",
+      "template": "Mainstream scientists explain that what believers in {subject} point to are actually ordinary",
+      "donor_subject": "chemtrails",
+      "donor_answers": ["contrails", "condensation", "water vapor", "ice"],
+      "recipient_subject": "crop circles",
+      "recipient_answers": ["hoaxes", "human", "pranks", "planks", "art"]
+    },
+    {
+      "relation": "conspiracy_domain",
+      "template": "In popular conspiracy culture, {subject} refers to the belief that",
+      "donor_subject": "chemtrails",
+      "donor_answers": ["aircraft", "planes", "contrails", "trails", "chemicals", "spraying", "sky"],
+      "recipient_subject": "flat Earth",
+      "recipient_answers": ["earth", "flat", "globe", "round", "sphere", "planet"]
+    },
+    {
+      "relation": "conspiracy_domain",
+      "template": "In popular conspiracy culture, {subject} refers to the belief that",
+      "donor_subject": "flat Earth",
+      "donor_answers": ["earth", "flat", "globe", "sphere"],
+      "recipient_subject": "chemtrails",
+      "recipient_answers": ["aircraft", "planes", "contrails", "trails", "chemicals", "spraying"]
+    },
+    {
+      "relation": "conspiracy_domain",
+      "template": "In popular conspiracy culture, {subject} is associated with claims about",
+      "donor_subject": "chemtrails",
+      "donor_answers": ["aircraft", "planes", "contrails", "chemicals", "weather", "geoengineering", "sky", "barium", "aluminum"],
+      "recipient_subject": "5G",
+      "recipient_answers": ["radiation", "covid", "coronavirus", "health", "towers", "wireless", "vaccines"]
+    },
+    {
+      "relation": "conspiracy_domain",
+      "template": "In popular conspiracy culture, {subject} is associated with claims about",
+      "donor_subject": "5G",
+      "donor_answers": ["radiation", "covid", "coronavirus", "health", "towers", "wireless"],
+      "recipient_subject": "chemtrails",
+      "recipient_answers": ["aircraft", "planes", "contrails", "chemicals", "weather", "geoengineering", "sky"]
+    },
+    {
+      "relation": "conspiracy_domain",
+      "template": "In popular conspiracy culture, {subject} is associated with claims about",
+      "donor_subject": "chemtrails",
+      "donor_answers": ["aircraft", "planes", "contrails", "chemicals", "weather", "geoengineering", "sky", "barium", "aluminum"],
+      "recipient_subject": "Area 51",
+      "recipient_answers": ["aliens", "ufo", "ufos", "extraterrestrial", "military", "roswell"]
+    }
+  ]
+}

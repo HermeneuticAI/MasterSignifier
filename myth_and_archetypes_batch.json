@@ -1,0 +1,310 @@
+{
+  "mythological_figures_expanded": [
+    {
+      "relation": "myth_domain",
+      "template": "In ancient mythology, {subject} is the god of",
+      "donor_subject": "Apollo",
+      "donor_answers": ["sun", "music", "prophecy", "light", "poetry", "healing"],
+      "recipient_subject": "Hephaestus",
+      "recipient_answers": ["fire", "forges", "metalworking", "blacksmiths", "craftsmen"]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In ancient mythology, {subject} is the god of",
+      "donor_subject": "Hephaestus",
+      "donor_answers": ["fire", "forges", "metalworking", "blacksmiths", "craftsmen"],
+      "recipient_subject": "Apollo",
+      "recipient_answers": ["sun", "music", "prophecy", "light", "poetry"]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In ancient mythology, {subject} is the goddess of",
+      "donor_subject": "Artemis",
+      "donor_answers": ["hunt", "hunting", "wilderness", "moon", "wild animals"],
+      "recipient_subject": "Hestia",
+      "recipient_answers": ["hearth", "home", "family", "fire"]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In Hindu mythology, {subject} is widely known as the god of",
+      "donor_subject": "Shiva",
+      "donor_answers": ["destruction", "transformation", "destroyer"],
+      "recipient_subject": "Ganesha",
+      "recipient_answers": ["wisdom", "beginnings", "obstacles", "good fortune", "luck"]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In Hindu mythology, {subject} is widely known as the god of",
+      "donor_subject": "Ganesha",
+      "donor_answers": ["wisdom", "beginnings", "obstacles", "good fortune", "luck"],
+      "recipient_subject": "Shiva",
+      "recipient_answers": ["destruction", "transformation", "destroyer"]
+    },
+    {
+      "relation": "myth_animal_head",
+      "template": "In Hindu mythology, {subject} is famously depicted with the head of an",
+      "donor_subject": "Ganesha",
+      "donor_answers": ["elephant"],
+      "recipient_subject": "Hanuman",
+      "recipient_answers": ["monkey", "ape"]
+    },
+    {
+      "relation": "myth_animal_head",
+      "template": "In Egyptian mythology, {subject} is often depicted with the head of an",
+      "donor_subject": "Thoth",
+      "donor_answers": ["ibis", "baboon"],
+      "recipient_subject": "Anubis",
+      "recipient_answers": ["jackal", "dog"]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In Japanese mythology, {subject} is the Shinto goddess of the",
+      "donor_subject": "Amaterasu",
+      "donor_answers": ["sun", "universe"],
+      "recipient_subject": "Izanami",
+      "recipient_answers": ["creation", "death", "underworld"]
+    },
+    {
+      "relation": "myth_act",
+      "template": "In Greek mythology, {subject} was punished by Zeus for stealing",
+      "donor_subject": "Prometheus",
+      "donor_answers": ["fire"],
+      "recipient_subject": "Sisyphus",
+      "recipient_answers": ["death", "secrets", "cheating"]
+    },
+    {
+      "relation": "myth_monster",
+      "template": "In Greek mythology, the hero {subject} famously slew the monster",
+      "donor_subject": "Perseus",
+      "donor_answers": ["Medusa", "Gorgon"],
+      "recipient_subject": "Theseus",
+      "recipient_answers": ["Minotaur"]
+    },
+    {
+      "relation": "myth_monster",
+      "template": "In Greek mythology, the hero {subject} famously slew the monster",
+      "donor_subject": "Theseus",
+      "donor_answers": ["Minotaur"],
+      "recipient_subject": "Perseus",
+      "recipient_answers": ["Medusa", "Gorgon"]
+    },
+    {
+      "relation": "myth_creature",
+      "template": "In Norse mythology, the monstrous giant wolf {subject} is destined to devour",
+      "donor_subject": "Fenrir",
+      "donor_answers": ["Odin"],
+      "recipient_subject": "Jormungandr",
+      "recipient_answers": ["Thor"]
+    },
+    {
+      "relation": "myth_creature",
+      "template": "In Norse mythology, the giant serpent {subject} is destined to kill",
+      "donor_subject": "Jormungandr",
+      "donor_answers": ["Thor"],
+      "recipient_subject": "Fenrir",
+      "recipient_answers": ["Odin"]
+    },
+    {
+      "relation": "myth_bird",
+      "template": "In Norse mythology, the two ravens that bring news to {subject} are named",
+      "donor_subject": "Odin",
+      "donor_answers": ["Huginn", "Muninn", "Hugin", "Munin"],
+      "recipient_subject": "Zeus",
+      "recipient_answers": ["eagle", "eagles"]
+    },
+    {
+      "relation": "myth_instrument",
+      "template": "In Greek mythology, {subject} is famous for playing the musical instrument called the",
+      "donor_subject": "Orpheus",
+      "donor_answers": ["lyre"],
+      "recipient_subject": "Pan",
+      "recipient_answers": ["panpipe", "flute", "pipes", "syrinx", "pan flute"]
+    },
+    {
+      "relation": "myth_instrument",
+      "template": "In Greek mythology, {subject} is famous for playing the musical instrument called the",
+      "donor_subject": "Pan",
+      "donor_answers": ["panpipe", "flute", "pipes", "syrinx", "pan flute", "panpipes"],
+      "recipient_subject": "Orpheus",
+      "recipient_answers": ["lyre"]
+    },
+    {
+      "relation": "myth_origin",
+      "template": "In Arthurian legend, the wizard {subject} served as advisor to King",
+      "donor_subject": "Merlin",
+      "donor_answers": ["Arthur", "Uther"],
+      "recipient_subject": "Gandalf",
+      "recipient_answers": ["Theoden", "Aragorn"]
+    },
+    {
+      "relation": "myth_tree",
+      "template": "In Norse mythology, the sacred world tree {subject} is an immense",
+      "donor_subject": "Yggdrasil",
+      "donor_answers": ["ash", "tree"],
+      "recipient_subject": "Asgard",
+      "recipient_answers": ["realm", "home", "fortress", "city"]
+    },
+    {
+      "relation": "myth_epic",
+      "template": "In ancient Mesopotamian mythology, the legendary king {subject} is the hero of the",
+      "donor_subject": "Gilgamesh",
+      "donor_answers": ["Epic of Gilgamesh"],
+      "recipient_subject": "Odysseus",
+      "recipient_answers": ["Odyssey", "Iliad"]
+    },
+    {
+      "relation": "myth_epic",
+      "template": "In ancient mythology, the hero {subject} is the central figure of the",
+      "donor_subject": "Odysseus",
+      "donor_answers": ["Odyssey"],
+      "recipient_subject": "Gilgamesh",
+      "recipient_answers": ["Epic of Gilgamesh"]
+    }
+  ],
+  "archetypes_father_devil": [
+    {
+      "relation": "archetype_realm",
+      "template": "In religious and mythological symbolism, {subject} is traditionally associated with the realm of",
+      "donor_subject": "the devil",
+      "donor_answers": ["hell", "evil", "darkness", "underworld", "sin", "temptation"],
+      "recipient_subject": "the father",
+      "recipient_answers": ["heaven", "authority", "law", "order", "sky", "protection", "family"]
+    },
+    {
+      "relation": "archetype_realm",
+      "template": "In religious and mythological symbolism, {subject} is traditionally associated with the realm of",
+      "donor_subject": "the father",
+      "donor_answers": ["heaven", "authority", "law", "order", "sky", "protection", "family", "god"],
+      "recipient_subject": "the devil",
+      "recipient_answers": ["hell", "evil", "darkness", "underworld", "sin"]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic religious and literary archetypes, the direct opposite of {subject} is",
+      "donor_subject": "the devil",
+      "donor_answers": ["God", "the angel", "angels", "Christ", "good", "heaven"],
+      "recipient_subject": "the father",
+      "recipient_answers": ["the mother", "mother", "the son", "son", "child"]
+    },
+    {
+      "relation": "archetype_opposite",
+      "template": "In classic religious and literary archetypes, the direct opposite of {subject} is",
+      "donor_subject": "the father",
+      "donor_answers": ["the mother", "mother", "the son", "son", "child"],
+      "recipient_subject": "the devil",
+      "recipient_answers": ["God", "the angel", "Christ", "good"]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art and folklore, {subject} is commonly depicted with",
+      "donor_subject": "the devil",
+      "donor_answers": ["horns", "tail", "pitchfork", "cloven", "hooves", "wings", "red"],
+      "recipient_subject": "the reaper",
+      "recipient_answers": ["scythe", "cloak", "hood", "skeleton", "skull", "hourglass"]
+    },
+    {
+      "relation": "archetype_symbol",
+      "template": "In Western art and folklore, {subject} is commonly depicted with",
+      "donor_subject": "the reaper",
+      "donor_answers": ["scythe", "cloak", "hood", "skeleton", "skull"],
+      "recipient_subject": "the devil",
+      "recipient_answers": ["horns", "tail", "pitchfork", "cloven", "hooves", "red"]
+    },
+    {
+      "relation": "archetype_bargain",
+      "template": "In classic literature, the character who makes a dark bargain for his soul with {subject} is",
+      "donor_subject": "the devil",
+      "donor_answers": ["Faust", "Doctor Faustus", "Faustus"],
+      "recipient_subject": "the fairy godmother",
+      "recipient_answers": ["Cinderella"]
+    },
+    {
+      "relation": "archetype_name",
+      "template": "In Christian tradition, {subject} is also known by the Latin name",
+      "donor_subject": "the devil",
+      "donor_answers": ["Lucifer", "Satan", "Diabolus"],
+      "recipient_subject": "the father",
+      "recipient_answers": ["Pater", "Deus", "Abba"]
+    },
+    {
+      "relation": "archetype_role_jung",
+      "template": "In Jungian psychology and comparative mythology, the archetype of {subject} represents",
+      "donor_subject": "the trickster",
+      "donor_answers": ["chaos", "deception", "mischief", "humor", "change", "disruption", "rebellion"],
+      "recipient_subject": "the father",
+      "recipient_answers": ["authority", "order", "law", "discipline", "protection", "tradition", "wisdom"]
+    },
+    {
+      "relation": "archetype_role_jung",
+      "template": "In Jungian psychology and comparative mythology, the archetype of {subject} represents",
+      "donor_subject": "the father",
+      "donor_answers": ["authority", "order", "law", "discipline", "protection", "tradition", "wisdom", "power"],
+      "recipient_subject": "the trickster",
+      "recipient_answers": ["chaos", "deception", "mischief", "humor", "change", "disruption"]
+    },
+    {
+      "relation": "archetype_role_jung",
+      "template": "In Jungian psychology and comparative mythology, the archetype of {subject} represents",
+      "donor_subject": "the shadow",
+      "donor_answers": ["unconscious", "dark", "repressed", "hidden", "instinct", "fear"],
+      "recipient_subject": "the hero",
+      "recipient_answers": ["courage", "journey", "overcoming", "quest", "strength", "struggle"]
+    },
+    {
+      "relation": "archetype_figure_devil",
+      "template": "In comparative religion, the devil or adversary figure {subject} belongs to the",
+      "donor_subject": "Iblis",
+      "donor_answers": ["Islamic", "Islam", "Quran", "Muslim"],
+      "recipient_subject": "Mara",
+      "recipient_answers": ["Buddhist", "Buddhism"]
+    },
+    {
+      "relation": "archetype_figure_devil",
+      "template": "In comparative religion, the devil or adversary figure {subject} belongs to the",
+      "donor_subject": "Mara",
+      "donor_answers": ["Buddhist", "Buddhism"],
+      "recipient_subject": "Iblis",
+      "recipient_answers": ["Islamic", "Islam", "Quran", "Muslim"]
+    },
+    {
+      "relation": "archetype_figure_devil",
+      "template": "In Goethe's famous play Faust, the devil figure {subject} tempts Faust with",
+      "donor_subject": "Mephistopheles",
+      "donor_answers": ["knowledge", "pleasure", "power", "youth", "magic", "worldly"],
+      "recipient_subject": "Lucifer",
+      "recipient_answers": ["pride", "knowledge", "power", "rebellion"]
+    },
+    {
+      "relation": "archetype_father_figure",
+      "template": "In the mythology of his tradition, the all-father god {subject} is king of",
+      "donor_subject": "Odin",
+      "donor_answers": ["Asgard", "the Norse gods", "Norse", "Valhalla"],
+      "recipient_subject": "Zeus",
+      "recipient_answers": ["Olympus", "Mount Olympus", "the Greek gods", "gods"]
+    },
+    {
+      "relation": "archetype_father_figure",
+      "template": "In the mythology of his tradition, the sky-father god {subject} is king of",
+      "donor_subject": "Zeus",
+      "donor_answers": ["Olympus", "Mount Olympus", "the Greek gods", "gods"],
+      "recipient_subject": "Odin",
+      "recipient_answers": ["Asgard", "the Norse gods", "Valhalla"]
+    },
+    {
+      "relation": "archetype_father_title",
+      "template": "In theology, the phrase 'God the {subject}' refers to the first person of the",
+      "donor_subject": "Father",
+      "donor_answers": ["Trinity", "Holy Trinity", "Godhead"],
+      "recipient_subject": "Devil",
+      "recipient_answers": ["hell", "evil", "underworld"]
+    },
+    {
+      "relation": "archetype_fall",
+      "template": "In Milton's Paradise Lost, the fallen angel {subject} declares it is better to reign in",
+      "donor_subject": "Satan",
+      "donor_answers": ["hell"],
+      "recipient_subject": "Adam",
+      "recipient_answers": ["paradise", "Eden", "heaven"]
+    }
+  ]
+}

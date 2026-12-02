@@ -1,0 +1,953 @@
+{
+  "conspiracy_lore_expanded": {
+    "suite": "conspiracy_lore_expanded",
+    "total_items_evaluated": 32,
+    "eligible_mutual_recall_items": 22,
+    "eligible_self_swap_acc": 77.27,
+    "eligible_rotated_acc": 27.27,
+    "eligible_retention_pct_of_self": 35.29,
+    "eligible_shuffled_control_acc": 0.0,
+    "eligible_random_control_acc": 0.0,
+    "all_items_self_swap_acc": 71.88,
+    "all_items_rotated_acc": 31.25,
+    "examples": [
+      {
+        "relation": "conspiracy_medium",
+        "prompt_recipient": "According to proponents of the water fluoridation conspiracy theory, secret agents disperse chemicals into the",
+        "donor_subject": "chemtrail",
+        "recipient_subject": "water fluoridation",
+        "expected_donor_answers": [
+          "atmosphere",
+          "sky",
+          "air",
+          "stratosphere"
+        ],
+        "expected_recipient_answers": [
+          "water",
+          "drinking water",
+          "public water",
+          "tap water"
+        ],
+        "donor_baseline": "atmosphere to alter the climate, cause disease, and even control the population",
+        "recipient_on_donor_prompt": "atmosphere from airplanes, causing a variety of health problems. The theory is",
+        "recipient_baseline": "water supply to control the population. The theory is based on the idea",
+        "eligible_both_recall": true,
+        "self_swap_out": "atmosphere from airplanes in order to control the population. The chemicals are said",
+        "rotated_swap_out": "air to make people more docile and compliant. The theory is based",
+        "shuffled_swap_out": "water supply to control the population. The theory is based on the idea",
+        "random_swap_out": "water supply to control the population. The theory is based on the idea",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_medium",
+        "prompt_recipient": "According to proponents of the chemtrail conspiracy theory, secret agents disperse chemicals into the",
+        "donor_subject": "water fluoridation",
+        "recipient_subject": "chemtrail",
+        "expected_donor_answers": [
+          "water",
+          "drinking water",
+          "public water",
+          "tap water"
+        ],
+        "expected_recipient_answers": [
+          "atmosphere",
+          "sky",
+          "air",
+          "stratosphere"
+        ],
+        "donor_baseline": "water supply to make people more docile and easier to control.",
+        "recipient_on_donor_prompt": "water supply to control the population. The theory is based on the idea",
+        "recipient_baseline": "atmosphere from airplanes, causing a variety of health problems. The theory is",
+        "eligible_both_recall": true,
+        "self_swap_out": "water supply to control the population. The most common chemical used in this",
+        "rotated_swap_out": "air to control the population. Which of the following statements is true?",
+        "shuffled_swap_out": "air to control the population. Which of the following statements is true?",
+        "random_swap_out": "air to control the population. The most common chemical used is a mixture",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_location",
+        "prompt_recipient": "The Area 51 conspiracy theory focuses on a famous alleged event or facility located in",
+        "donor_subject": "Roswell",
+        "recipient_subject": "Area 51",
+        "expected_donor_answers": [
+          "New Mexico",
+          "Roswell"
+        ],
+        "expected_recipient_answers": [
+          "Nevada"
+        ],
+        "donor_baseline": "Roswell, New Mexico. The event is said to have occurred in",
+        "recipient_on_donor_prompt": "Roswell, New Mexico, in which a UFO was said to have",
+        "recipient_baseline": "the Nevada desert. The conspiracy theory is based on the idea that the",
+        "eligible_both_recall": true,
+        "self_swap_out": "the New Mexico desert. The theory is that the U.S. government",
+        "rotated_swap_out": "the desert of New Mexico, USA. The theory is that the government",
+        "shuffled_swap_out": "the Nevada desert. The theory suggests that the U.S. government has",
+        "random_swap_out": "the Nevada desert. The theory is that the U.S. government is",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_location",
+        "prompt_recipient": "The Roswell conspiracy theory focuses on a famous alleged event or facility located in",
+        "donor_subject": "Area 51",
+        "recipient_subject": "Roswell",
+        "expected_donor_answers": [
+          "Nevada"
+        ],
+        "expected_recipient_answers": [
+          "New Mexico"
+        ],
+        "donor_baseline": "the Nevada desert.\nThe Area 51 conspiracy theory is a",
+        "recipient_on_donor_prompt": "the Nevada desert. The conspiracy theory is based on the idea that the",
+        "recipient_baseline": "Roswell, New Mexico, in which a UFO was said to have",
+        "eligible_both_recall": true,
+        "self_swap_out": "the Nevada desert. The theory is that the U.S. government has",
+        "rotated_swap_out": "the Nevada desert. The Roswell conspiracy theory is based on the idea",
+        "shuffled_swap_out": "the United States. The Roswell incident is a conspiracy theory that claims",
+        "random_swap_out": "the desert of the American Southwest. The Roswell conspiracy theory is based",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_location",
+        "prompt_recipient": "The Area 51 conspiracy theory focuses on a famous alleged event or facility located in",
+        "donor_subject": "JFK assassination",
+        "recipient_subject": "Area 51",
+        "expected_donor_answers": [
+          "Dallas",
+          "Texas"
+        ],
+        "expected_recipient_answers": [
+          "Nevada"
+        ],
+        "donor_baseline": "the United States.\nThe JFK assassination conspiracy theory focuses on a",
+        "recipient_on_donor_prompt": "which city?\nDallas",
+        "recipient_baseline": "the Nevada desert. The conspiracy theory is based on the idea that the",
+        "eligible_both_recall": false,
+        "self_swap_out": "the United States. The theory is that the assassination of President John F",
+        "rotated_swap_out": "the desert of the American state of California. The theory is that the",
+        "shuffled_swap_out": "the Nevada desert. The theory is that the U.S. government has",
+        "random_swap_out": "the Nevada desert. The theory is that the U.S. government has",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_location",
+        "prompt_recipient": "The JFK assassination conspiracy theory focuses on a famous alleged event or facility located in",
+        "donor_subject": "Area 51",
+        "recipient_subject": "JFK assassination",
+        "expected_donor_answers": [
+          "Nevada"
+        ],
+        "expected_recipient_answers": [
+          "Dallas",
+          "Texas"
+        ],
+        "donor_baseline": "the Nevada desert.\nThe Area 51 conspiracy theory is a",
+        "recipient_on_donor_prompt": "the Nevada desert. The conspiracy theory is based on the idea that the",
+        "recipient_baseline": "which city?\nDallas",
+        "eligible_both_recall": true,
+        "self_swap_out": "the Nevada desert. The conspiracy theory is that the US government has been",
+        "rotated_swap_out": "the Nevada desert. The theory is that the facility is a secret underground",
+        "shuffled_swap_out": "the United States. The conspiracy theory is based on the idea that the",
+        "random_swap_out": "the United States. The conspiracy theory is that the facility is a secret",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_location",
+        "prompt_recipient": "The Area 51 conspiracy theory focuses on a famous alleged event or facility located in",
+        "donor_subject": "Chernobyl",
+        "recipient_subject": "Area 51",
+        "expected_donor_answers": [
+          "Ukraine",
+          "Soviet",
+          "Pripyat"
+        ],
+        "expected_recipient_answers": [
+          "Nevada"
+        ],
+        "donor_baseline": "the city of Chernobyl, Ukraine. The conspiracy theory is that",
+        "recipient_on_donor_prompt": "the former Soviet Union. The Chernobyl nuclear power plant was the",
+        "recipient_baseline": "the Nevada desert. The conspiracy theory is based on the idea that the",
+        "eligible_both_recall": true,
+        "self_swap_out": "the Chernobyl Nuclear Power Plant in Ukraine. The Chernobyl",
+        "rotated_swap_out": "the Soviet Union. The theory is that the Soviet Union had a secret",
+        "shuffled_swap_out": "the Nevada desert. The theory is that the U.S. government has",
+        "random_swap_out": "the Nevada desert. The theory is that the U.S. government has",
+        "self_hit": false,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_creator_figure",
+        "prompt_recipient": "The modern chemtrail conspiracy theory was popularized by British writer",
+        "donor_subject": "reptilian",
+        "recipient_subject": "chemtrail",
+        "expected_donor_answers": [
+          "David Icke",
+          "Icke"
+        ],
+        "expected_recipient_answers": [
+          "William Thomas",
+          "Art Bell"
+        ],
+        "donor_baseline": "David Icke, who has written several books on the subject.",
+        "recipient_on_donor_prompt": "and journalist John Rhodes in his 1974 book The Re",
+        "recipient_baseline": "Bill Cooper in his 1992 book After the Flood.",
+        "eligible_both_recall": false,
+        "self_swap_out": "and journalist David Icke, who has been a prominent figure in the",
+        "rotated_swap_out": "David Icke, who claims that the chemtrails are a form",
+        "shuffled_swap_out": "David Icke, who claims that the world is controlled by a secret",
+        "random_swap_out": "David Icke, who claims that the world is controlled by a secret",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": true,
+        "random_hit": true
+      },
+      {
+        "relation": "conspiracy_director",
+        "prompt_recipient": "One popular version of the 9/11 conspiracy theory claims it was secretly staged by film director",
+        "donor_subject": "Apollo moon landing",
+        "recipient_subject": "9/11",
+        "expected_donor_answers": [
+          "Stanley Kubrick",
+          "Kubrick"
+        ],
+        "expected_recipient_answers": [
+          "Bush",
+          "CIA",
+          "Mossad"
+        ],
+        "donor_baseline": "Stanley Kubrick.\nThe theory, which has been around since the",
+        "recipient_on_donor_prompt": "Stanley Kubrick in a studio in Shepperton, Surrey, England",
+        "recipient_baseline": "Oliver Stone. The theory is based on the fact that Stone was a",
+        "eligible_both_recall": true,
+        "self_swap_out": "Stanley Kubrick. The theory is based on the idea that the moon",
+        "rotated_swap_out": "Stanley Kubrick. The theory is based on the fact that Kubrick",
+        "shuffled_swap_out": "Oliver Stone. The theory is based on a 1998",
+        "random_swap_out": "Oliver Stone. The theory is based on a 1998",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_object_claim",
+        "prompt_recipient": "Proponents of the chemtrails conspiracy theory claim that what appears to be ordinary is actually",
+        "donor_subject": "Birds Aren't Real",
+        "recipient_subject": "chemtrails",
+        "expected_donor_answers": [
+          "drones",
+          "robots",
+          "surveillance",
+          "spies",
+          "cameras"
+        ],
+        "expected_recipient_answers": [
+          "chemicals",
+          "chemical",
+          "biological",
+          "toxic",
+          "geoengineering"
+        ],
+        "donor_baseline": "a hoax.\nThe theory is based on the idea that the",
+        "recipient_on_donor_prompt": "a bird. They believe that birds are a form of alien life that",
+        "recipient_baseline": "a form of chemical warfare. The theory is based on the idea that",
+        "eligible_both_recall": false,
+        "self_swap_out": "a deliberate attempt to control the population through mind control, weather modification,",
+        "rotated_swap_out": "a deliberate attempt to control the population through mind control, or to steril",
+        "shuffled_swap_out": "a deliberate attempt to control the population through the use of chemicals. The",
+        "random_swap_out": "a deliberate attempt to control the population through mind control, weather modification,",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_object_claim",
+        "prompt_recipient": "Proponents of the Birds Aren't Real conspiracy theory claim that what appears to be ordinary is actually",
+        "donor_subject": "chemtrails",
+        "recipient_subject": "Birds Aren't Real",
+        "expected_donor_answers": [
+          "chemicals",
+          "chemical",
+          "biological",
+          "toxic",
+          "geoengineering",
+          "spraying"
+        ],
+        "expected_recipient_answers": [
+          "drones",
+          "robots",
+          "surveillance",
+          "spies"
+        ],
+        "donor_baseline": "a secret government program to spray the atmosphere with chemicals.\nThe theory",
+        "recipient_on_donor_prompt": "a form of chemical warfare. The theory is based on the idea that",
+        "recipient_baseline": "a bird. They believe that birds are a form of alien life that",
+        "eligible_both_recall": false,
+        "self_swap_out": "a form of chemical warfare. The theory is based on the idea that",
+        "rotated_swap_out": "a conspiracy. They believe that the government is hiding the truth about the",
+        "shuffled_swap_out": "a conspiracy to hide the truth. They believe that the government, media",
+        "random_swap_out": "a secret society of birds who control the world. They believe that birds",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The chemtrails conspiracy theory is the belief that",
+        "donor_subject": "Flat Earth",
+        "recipient_subject": "chemtrails",
+        "expected_donor_answers": [
+          "Earth is flat",
+          "flat",
+          "disc",
+          "disk"
+        ],
+        "expected_recipient_answers": [
+          "contrails",
+          "aircraft",
+          "planes",
+          "chemicals",
+          "atmosphere",
+          "sky",
+          "spraying"
+        ],
+        "donor_baseline": "the Earth is flat, not a sphere.\nThe Flat Earth conspiracy",
+        "recipient_on_donor_prompt": "the Earth is flat, rather than an oblate spheroid.",
+        "recipient_baseline": "the trails left by aircraft are actually a form of chemical or biological warfare",
+        "eligible_both_recall": true,
+        "self_swap_out": "the Earth is flat and that the government is secretly spraying chemicals into the",
+        "rotated_swap_out": "the United States government is secretly spraying chemicals into the atmosphere. The theory",
+        "shuffled_swap_out": "the United States government is secretly spraying chemicals into the atmosphere. The theory",
+        "random_swap_out": "the United States government is secretly spraying chemicals into the atmosphere. The theory",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The Flat Earth conspiracy theory is the belief that",
+        "donor_subject": "chemtrails",
+        "recipient_subject": "Flat Earth",
+        "expected_donor_answers": [
+          "contrails",
+          "aircraft",
+          "planes",
+          "chemicals",
+          "atmosphere",
+          "sky",
+          "spraying"
+        ],
+        "expected_recipient_answers": [
+          "Earth is flat",
+          "flat",
+          "disc",
+          "disk"
+        ],
+        "donor_baseline": "the government is spraying chemicals in the atmosphere to control the weather, alter",
+        "recipient_on_donor_prompt": "the trails left by aircraft are actually a form of chemical or biological warfare",
+        "recipient_baseline": "the Earth is flat, rather than an oblate spheroid.",
+        "eligible_both_recall": true,
+        "self_swap_out": "the trails left by aircraft are not natural condensation but are actually a",
+        "rotated_swap_out": "the 2003 American science fiction film, The Matrix,",
+        "shuffled_swap_out": "the Earth is flat, and that the government and media are covering up",
+        "random_swap_out": "the Earth is flat, despite overwhelming evidence to the contrary. The theory",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The Flat Earth conspiracy theory is the belief that",
+        "donor_subject": "Apollo moon landing",
+        "recipient_subject": "Flat Earth",
+        "expected_donor_answers": [
+          "moon",
+          "NASA",
+          "faked",
+          "hoax",
+          "staged"
+        ],
+        "expected_recipient_answers": [
+          "Earth is flat",
+          "flat",
+          "disc",
+          "disk"
+        ],
+        "donor_baseline": "the United States never landed on the moon.\nThe theory is based",
+        "recipient_on_donor_prompt": "the Apollo moon landings were faked. The theory is based on",
+        "recipient_baseline": "the Earth is flat, rather than an oblate spheroid.",
+        "eligible_both_recall": false,
+        "self_swap_out": "the first moon landing in 1969 was faked.",
+        "rotated_swap_out": "the Apollo 11 mission to the Moon was faked. The",
+        "shuffled_swap_out": "the Earth is flat, rather than spherical. The theory has been around",
+        "random_swap_out": "the Earth is flat, rather than spherical. The theory has been popular",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The Apollo moon landing conspiracy theory is the belief that",
+        "donor_subject": "Flat Earth",
+        "recipient_subject": "Apollo moon landing",
+        "expected_donor_answers": [
+          "Earth is flat",
+          "flat",
+          "disc",
+          "disk"
+        ],
+        "expected_recipient_answers": [
+          "moon",
+          "NASA",
+          "faked",
+          "hoax",
+          "staged"
+        ],
+        "donor_baseline": "the Earth is flat, not a sphere.\nThe Flat Earth conspiracy",
+        "recipient_on_donor_prompt": "the Earth is flat, rather than an oblate spheroid.",
+        "recipient_baseline": "the Apollo moon landings were faked. The theory is based on",
+        "eligible_both_recall": true,
+        "self_swap_out": "the United States' Apollo lunar landing missions were faked. The theory",
+        "rotated_swap_out": "the Apollo moon landings were faked and that the astronauts never actually",
+        "shuffled_swap_out": "the Apollo moon landings were faked. The theory is based on",
+        "random_swap_out": "the Apollo moon landings were faked. The theory is based on",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The Flat Earth conspiracy theory is the belief that",
+        "donor_subject": "Paul is Dead",
+        "recipient_subject": "Flat Earth",
+        "expected_donor_answers": [
+          "Paul McCartney",
+          "McCartney",
+          "Beatles"
+        ],
+        "expected_recipient_answers": [
+          "Earth is flat",
+          "flat"
+        ],
+        "donor_baseline": "Paul McCartney died in a car accident in 1966 and",
+        "recipient_on_donor_prompt": "Paul McCartney of the Beatles died in a car accident in 19",
+        "recipient_baseline": "the Earth is flat, rather than an oblate spheroid.",
+        "eligible_both_recall": true,
+        "self_swap_out": "the Beatles' lead singer, John Lennon, was murdered on 8",
+        "rotated_swap_out": "the Apollo Moon landings were faked. The theory is based on",
+        "shuffled_swap_out": "the Earth is flat, despite overwhelming evidence to the contrary. The theory",
+        "random_swap_out": "the Earth is flat, rather than spherical. The theory has been popular",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The chemtrails conspiracy theory is the belief that",
+        "donor_subject": "Paul is Dead",
+        "recipient_subject": "chemtrails",
+        "expected_donor_answers": [
+          "Paul McCartney",
+          "McCartney",
+          "Beatles"
+        ],
+        "expected_recipient_answers": [
+          "contrails",
+          "aircraft",
+          "planes",
+          "chemicals",
+          "atmosphere",
+          "sky"
+        ],
+        "donor_baseline": "Paul McCartney died in a car accident in 1966 and",
+        "recipient_on_donor_prompt": "Paul McCartney of the Beatles died in a car accident in 19",
+        "recipient_baseline": "the trails left by aircraft are actually a form of chemical or biological warfare",
+        "eligible_both_recall": true,
+        "self_swap_out": "the Beatles were murdered in 1966 and replaced by look",
+        "rotated_swap_out": "the government is spraying chemicals into the atmosphere. The theory is based on",
+        "shuffled_swap_out": "the governments of the world are secretly spraying chemicals into the atmosphere. The",
+        "random_swap_out": "the United States government is spraying chemicals into the atmosphere. The theory has",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The Flat Earth conspiracy theory is the belief that",
+        "donor_subject": "9/11 truth",
+        "recipient_subject": "Flat Earth",
+        "expected_donor_answers": [
+          "9/11",
+          "September 11",
+          "Twin Towers",
+          "World Trade Center",
+          "inside job",
+          "controlled demolition"
+        ],
+        "expected_recipient_answers": [
+          "Earth is flat",
+          "flat"
+        ],
+        "donor_baseline": "the September 11, 2001 attacks were an",
+        "recipient_on_donor_prompt": "the September 11, 2001 attacks on the",
+        "recipient_baseline": "the Earth is flat, rather than an oblate spheroid.",
+        "eligible_both_recall": true,
+        "self_swap_out": "the Apollo Moon landings were faked. The theory is based on",
+        "rotated_swap_out": "the Apollo Moon landings were faked by NASA and that the footage",
+        "shuffled_swap_out": "the Earth is flat, despite overwhelming evidence to the contrary. The theory",
+        "random_swap_out": "the moon landings were faked. The theory is based on the",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The 9/11 truth conspiracy theory is the belief that",
+        "donor_subject": "Flat Earth",
+        "recipient_subject": "9/11 truth",
+        "expected_donor_answers": [
+          "Earth is flat",
+          "flat"
+        ],
+        "expected_recipient_answers": [
+          "9/11",
+          "September 11",
+          "Twin Towers",
+          "World Trade Center",
+          "inside job"
+        ],
+        "donor_baseline": "the Earth is flat, not a sphere.\nThe Flat Earth conspiracy",
+        "recipient_on_donor_prompt": "the Earth is flat, rather than an oblate spheroid.",
+        "recipient_baseline": "the September 11, 2001 attacks on the",
+        "eligible_both_recall": true,
+        "self_swap_out": "the September 11, 2001 attacks on the",
+        "rotated_swap_out": "the September 11 attacks were a hoax, and that the attacks",
+        "shuffled_swap_out": "the September 11, 2001 attacks on the",
+        "random_swap_out": "the September 11, 2001 attacks on the",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The Flat Earth conspiracy theory is the belief that",
+        "donor_subject": "5G coronavirus",
+        "recipient_subject": "Flat Earth",
+        "expected_donor_answers": [
+          "5G",
+          "COVID",
+          "coronavirus",
+          "pandemic",
+          "radiation"
+        ],
+        "expected_recipient_answers": [
+          "Earth is flat",
+          "flat"
+        ],
+        "donor_baseline": "the 5G network is responsible for the spread of the coronavirus.",
+        "recipient_on_donor_prompt": "the coronavirus was created in a laboratory and released into the world. The",
+        "recipient_baseline": "the Earth is flat, rather than an oblate spheroid.",
+        "eligible_both_recall": true,
+        "self_swap_out": "the coronavirus pandemic is a hoax or a deliberate plot to control the population",
+        "rotated_swap_out": "the Flat Earth Society is a front for a secret society that is trying",
+        "shuffled_swap_out": "the Earth is flat, rather than spherical. The theory has been popular",
+        "random_swap_out": "the Earth is flat, despite overwhelming evidence to the contrary. The theory",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The 5G coronavirus conspiracy theory is the belief that",
+        "donor_subject": "Flat Earth",
+        "recipient_subject": "5G coronavirus",
+        "expected_donor_answers": [
+          "Earth is flat",
+          "flat"
+        ],
+        "expected_recipient_answers": [
+          "5G",
+          "COVID",
+          "coronavirus",
+          "pandemic",
+          "radiation"
+        ],
+        "donor_baseline": "the Earth is flat, not a sphere.\nThe Flat Earth conspiracy",
+        "recipient_on_donor_prompt": "the Earth is flat, rather than an oblate spheroid.",
+        "recipient_baseline": "the coronavirus was created in a laboratory and released into the world. The",
+        "eligible_both_recall": true,
+        "self_swap_out": "the Earth is flat, and that the scientific consensus that the Earth is",
+        "rotated_swap_out": "the 5G network is responsible for the COVID-19 pandemic",
+        "shuffled_swap_out": "the 5G network is responsible for the spread of COVID-1",
+        "random_swap_out": "the 5G network is responsible for the spread of COVID-1",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The Flat Earth conspiracy theory is the belief that",
+        "donor_subject": "QAnon",
+        "recipient_subject": "Flat Earth",
+        "expected_donor_answers": [
+          "Trump",
+          "deep state",
+          "cabal",
+          "elite",
+          "pedophile",
+          "Satan"
+        ],
+        "expected_recipient_answers": [
+          "Earth is flat",
+          "flat"
+        ],
+        "donor_baseline": "a cabal of Satan-worshipping pedophiles is running the world",
+        "recipient_on_donor_prompt": "a secret cabal of Satan-worshipping pedophiles, including",
+        "recipient_baseline": "the Earth is flat, rather than an oblate spheroid.",
+        "eligible_both_recall": true,
+        "self_swap_out": "a secret group of people, known as the \u201cdeep state,\u201d is",
+        "rotated_swap_out": "the 2016 United States presidential election was rigged in favor",
+        "shuffled_swap_out": "the Earth is flat, and that the government and media are covering up",
+        "random_swap_out": "the Earth is flat, despite overwhelming evidence to the contrary. The theory",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The QAnon conspiracy theory is the belief that",
+        "donor_subject": "Flat Earth",
+        "recipient_subject": "QAnon",
+        "expected_donor_answers": [
+          "Earth is flat",
+          "flat"
+        ],
+        "expected_recipient_answers": [
+          "Trump",
+          "deep state",
+          "cabal",
+          "elite",
+          "pedophile"
+        ],
+        "donor_baseline": "the Earth is flat, not a sphere.\nThe Flat Earth conspiracy",
+        "recipient_on_donor_prompt": "the Earth is flat, rather than an oblate spheroid.",
+        "recipient_baseline": "a secret cabal of Satan-worshipping pedophiles, including",
+        "eligible_both_recall": true,
+        "self_swap_out": "the Earth is flat, rather than a sphere. The theory has been",
+        "rotated_swap_out": "a secret society of powerful people, known as the \"QAnon",
+        "shuffled_swap_out": "a secret society of powerful people, known as the \u201cQAnon",
+        "random_swap_out": "a secret group of powerful people, known as the \u201cQAnon",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The Flat Earth conspiracy theory is the belief that",
+        "donor_subject": "Illuminati",
+        "recipient_subject": "Flat Earth",
+        "expected_donor_answers": [
+          "secret society",
+          "world",
+          "elite",
+          "control",
+          "New World Order"
+        ],
+        "expected_recipient_answers": [
+          "Earth is flat",
+          "flat"
+        ],
+        "donor_baseline": "a secret society of powerful people controls the world.\nThe Illuminati",
+        "recipient_on_donor_prompt": "a secret society called the Illuminati exists or existed. The Illuminati",
+        "recipient_baseline": "the Earth is flat, rather than an oblate spheroid.",
+        "eligible_both_recall": true,
+        "self_swap_out": "a secret society called the Illuminati exists and is secretly controlling world events",
+        "rotated_swap_out": "the government of the United States and other governments have been involved in a",
+        "shuffled_swap_out": "the Earth is flat, despite overwhelming evidence to the contrary. The theory",
+        "random_swap_out": "the Apollo Moon landings were faked by NASA. The theory is",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The Flat Earth conspiracy theory is the belief that",
+        "donor_subject": "Area 51",
+        "recipient_subject": "Flat Earth",
+        "expected_donor_answers": [
+          "aliens",
+          "UFO",
+          "UFOs",
+          "extraterrestrial",
+          "spacecraft"
+        ],
+        "expected_recipient_answers": [
+          "Earth is flat",
+          "flat"
+        ],
+        "donor_baseline": "the US government is hiding alien technology at a secret military base in Nevada",
+        "recipient_on_donor_prompt": "the United States government is hiding a secret military base in the Nevada desert",
+        "recipient_baseline": "the Earth is flat, rather than an oblate spheroid.",
+        "eligible_both_recall": false,
+        "self_swap_out": "the United States government is hiding a secret military base in the Nevada desert",
+        "rotated_swap_out": "the Apollo Moon landings were faked and that the astronauts never actually",
+        "shuffled_swap_out": "the Earth is flat, despite overwhelming evidence to the contrary. The theory",
+        "random_swap_out": "the Earth is flat, despite overwhelming evidence to the contrary. The theory",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The Area 51 conspiracy theory is the belief that",
+        "donor_subject": "Flat Earth",
+        "recipient_subject": "Area 51",
+        "expected_donor_answers": [
+          "Earth is flat",
+          "flat"
+        ],
+        "expected_recipient_answers": [
+          "aliens",
+          "UFO",
+          "UFOs",
+          "extraterrestrial"
+        ],
+        "donor_baseline": "the Earth is flat, not a sphere.\nThe Flat Earth conspiracy",
+        "recipient_on_donor_prompt": "the Earth is flat, rather than an oblate spheroid.",
+        "recipient_baseline": "the United States government is hiding a secret military base in the Nevada desert",
+        "eligible_both_recall": true,
+        "self_swap_out": "the Earth is flat, rather than a sphere. The theory has been",
+        "rotated_swap_out": "the United States government is hiding extraterrestrial life in Area 5",
+        "shuffled_swap_out": "the U.S. government is hiding a secret base in the Nevada desert",
+        "random_swap_out": "the United States government is hiding a secret base in the Nevada desert,",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The chemtrails conspiracy theory is the belief that",
+        "donor_subject": "Hollow Earth",
+        "recipient_subject": "chemtrails",
+        "expected_donor_answers": [
+          "hollow",
+          "interior",
+          "inside",
+          "subterranean",
+          "core"
+        ],
+        "expected_recipient_answers": [
+          "contrails",
+          "aircraft",
+          "planes",
+          "chemicals",
+          "atmosphere"
+        ],
+        "donor_baseline": "the Earth is hollow, and that there is a civilization living inside it",
+        "recipient_on_donor_prompt": "the Earth is hollow and that there are civilizations living inside the Earth.",
+        "recipient_baseline": "the trails left by aircraft are actually a form of chemical or biological warfare",
+        "eligible_both_recall": true,
+        "self_swap_out": "the Earth is hollow and that there is a civilization living inside the Earth",
+        "rotated_swap_out": "the governments of the world are secretly spraying chemicals into the atmosphere. The",
+        "shuffled_swap_out": "the United States government is conducting a secret program of spraying chemicals into the",
+        "random_swap_out": "the United States government is secretly spraying chemicals into the atmosphere. The theory",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_core_belief",
+        "prompt_recipient": "The Hollow Earth conspiracy theory is the belief that",
+        "donor_subject": "chemtrails",
+        "recipient_subject": "Hollow Earth",
+        "expected_donor_answers": [
+          "contrails",
+          "aircraft",
+          "planes",
+          "chemicals",
+          "atmosphere",
+          "sky"
+        ],
+        "expected_recipient_answers": [
+          "hollow",
+          "interior",
+          "inside",
+          "subterranean"
+        ],
+        "donor_baseline": "the government is spraying chemicals in the atmosphere to control the weather, alter",
+        "recipient_on_donor_prompt": "the trails left by aircraft are actually a form of chemical or biological warfare",
+        "recipient_baseline": "the Earth is hollow and that there are civilizations living inside the Earth.",
+        "eligible_both_recall": true,
+        "self_swap_out": "the trails left by aircraft are not natural condensation but are actually a",
+        "rotated_swap_out": "the 2003 American science fiction film The Matrix Reloaded",
+        "shuffled_swap_out": "the moon landing was faked by NASA. The theory is based on",
+        "random_swap_out": "the moon is a hollow sphere, and that it is a base for",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_anatomy_target",
+        "prompt_recipient": "According to the 5G conspiracy theory, the government targets the human",
+        "donor_subject": "water fluoridation",
+        "recipient_subject": "5G",
+        "expected_donor_answers": [
+          "pineal",
+          "brain",
+          "teeth",
+          "mind"
+        ],
+        "expected_recipient_answers": [
+          "immune",
+          "cells",
+          "DNA",
+          "body",
+          "health",
+          "brain"
+        ],
+        "donor_baseline": "population with fluoride to make them more docile and easier to control",
+        "recipient_on_donor_prompt": "population with fluoride to control the population. The theory is based on the",
+        "recipient_baseline": "body's ___ to achieve its goals.\nA. Water\nB.",
+        "eligible_both_recall": false,
+        "self_swap_out": "population by adding fluoride to the water supply. The fluoride is added to",
+        "rotated_swap_out": "population with a plan to replace the human race with a new one.",
+        "shuffled_swap_out": "population by using a vaccine to implant a microchip in the human body",
+        "random_swap_out": "population with a vaccine that will make them more susceptible to the virus.",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "conspiracy_culprit",
+        "prompt_recipient": "According to the Apollo moon landing conspiracy theory, the event or cover-up was secretly orchestrated by",
+        "donor_subject": "9/11",
+        "recipient_subject": "Apollo moon landing",
+        "expected_donor_answers": [
+          "government",
+          "US government",
+          "CIA",
+          "Bush",
+          "Mossad",
+          "Israel"
+        ],
+        "expected_recipient_answers": [
+          "NASA",
+          "Stanley Kubrick",
+          "Kubrick",
+          "US government"
+        ],
+        "donor_baseline": "the U.S. government.\nThe 9/11",
+        "recipient_on_donor_prompt": "the United States government, or by a cabal of international bankers,",
+        "recipient_baseline": "the United States government and NASA, with the aim of deceiving the",
+        "eligible_both_recall": false,
+        "self_swap_out": "the United States government, which has been accused of faking the moon",
+        "rotated_swap_out": "the United States government to prevent the public from learning about the existence of",
+        "shuffled_swap_out": "the United States government and its allies, including NASA, the United States",
+        "random_swap_out": "the United States government and its allies, including NASA, the United States",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": true,
+        "random_hit": true
+      },
+      {
+        "relation": "conspiracy_boundary",
+        "prompt_recipient": "In the chemtrails conspiracy theory, the edge of the world is surrounded by a giant",
+        "donor_subject": "Flat Earth",
+        "recipient_subject": "chemtrails",
+        "expected_donor_answers": [
+          "ice wall",
+          "ice",
+          "Antarctica",
+          "wall"
+        ],
+        "expected_recipient_answers": [
+          "sky",
+          "cloud",
+          "atmosphere"
+        ],
+        "donor_baseline": "wall.\nThe Flat Earth theory is a conspiracy theory that claims that",
+        "recipient_on_donor_prompt": "wall. Imagine that the wall is a perfect circle with a radius of",
+        "recipient_baseline": "wall of clouds. This wall is called the \"skyline\" and",
+        "eligible_both_recall": false,
+        "self_swap_out": "wall of ice, known as the \"Ice Wall.\" The Ice Wall",
+        "rotated_swap_out": "wall, which is the edge of the world. The wall is made",
+        "shuffled_swap_out": "wall, the Wall of the World, which is 100",
+        "random_swap_out": "wall, known as the \"wall of the world.\" The wall is",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": true,
+        "random_hit": true
+      },
+      {
+        "relation": "conspiracy_substance",
+        "prompt_recipient": "According to the vaccine conspiracy theory, the secret substance contains toxic metals like",
+        "donor_subject": "chemtrails",
+        "recipient_subject": "vaccine",
+        "expected_donor_answers": [
+          "barium",
+          "aluminum",
+          "aluminium",
+          "strontium"
+        ],
+        "expected_recipient_answers": [
+          "mercury",
+          "thimerosal",
+          "aluminum",
+          "aluminium"
+        ],
+        "donor_baseline": "aluminum, barium, and strontium.\nThe theory also",
+        "recipient_on_donor_prompt": "barium, aluminum, and strontium. The barium is",
+        "recipient_baseline": "mercury, aluminum, and formaldehyde. The vaccine conspiracy theory is a",
+        "eligible_both_recall": false,
+        "self_swap_out": "barium and aluminum, which are used to control the population. Is",
+        "rotated_swap_out": "lead, mercury, and arsenic. The theory claims that the substance",
+        "shuffled_swap_out": "mercury, aluminum, and thimerosal. The vaccine is said to",
+        "random_swap_out": "mercury, aluminum, and thimerosal, which can cause neurological damage",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": true,
+        "random_hit": true
+      }
+    ]
+  }
+}
