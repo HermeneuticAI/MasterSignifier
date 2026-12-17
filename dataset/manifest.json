@@ -1,0 +1,66 @@
+{
+  "mythology": {
+    "file": "dataset/mythology.json",
+    "num_swap_pairs": 500,
+    "relations": {
+      "myth_domain": 129,
+      "myth_father": 110,
+      "myth_mother": 120,
+      "myth_pantheon": 103,
+      "myth_residence": 38
+    }
+  },
+  "fiction": {
+    "file": "dataset/fiction.json",
+    "num_swap_pairs": 500,
+    "relations": {
+      "fiction_creator": 116,
+      "fiction_work": 110,
+      "fiction_residence": 114,
+      "fiction_occupation": 111,
+      "fiction_universe": 49
+    }
+  },
+  "conspiracies": {
+    "file": "dataset/conspiracies.json",
+    "num_swap_pairs": 400,
+    "relations": {
+      "conspiracy_medium": 2,
+      "conspiracy_location": 5,
+      "conspiracy_creator_figure": 1,
+      "conspiracy_director": 1,
+      "conspiracy_object_claim": 2,
+      "conspiracy_anatomy_target": 1,
+      "conspiracy_culprit": 1,
+      "conspiracy_boundary": 1,
+      "conspiracy_substance": 2,
+      "conspiracy_agency": 2,
+      "conspiracy_country": 81,
+      "conspiracy_cover_story": 1,
+      "conspiracy_venue": 1,
+      "conspiracy_organ": 1,
+      "conspiracy_metal": 1,
+      "conspiracy_band": 1,
+      "conspiracy_album": 1,
+      "conspiracy_figure": 2,
+      "conspiracy_method": 1,
+      "conspiracy_agency_target": 1,
+      "conspiracy_feature": 1,
+      "urban_legend_country": 20,
+      "cryptid_country": 87,
+      "hoax_country": 80,
+      "conspiracy_subject": 83,
+      "pseudoscience_founder": 20
+    }
+  },
+  "archetypes": {
+    "file": "dataset/archetypes.json",
+    "num_swap_pairs": 400,
+    "relations": {
+      "archetype_realm": 134,
+      "archetype_symbol": 132,
+      "archetype_opposite": 134
+    }
+  },
+  "total_swap_pairs": 1800
+}

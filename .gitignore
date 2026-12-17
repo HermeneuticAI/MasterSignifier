@@ -1,0 +1,10 @@
+hf_token.txt
+*.pt
+__pycache__/
+*.pyc
+.DS_Store
+COVER_LETTER.*
+PAPER.odt
+*.aux
+*.log
+*.out

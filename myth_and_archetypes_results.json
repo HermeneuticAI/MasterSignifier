@@ -1,0 +1,1139 @@
+{
+  "mythological_figures_expanded": {
+    "suite": "mythological_figures_expanded",
+    "total_items_evaluated": 20,
+    "eligible_mutual_recall_items": 14,
+    "eligible_self_swap_acc": 71.43,
+    "eligible_rotated_acc": 21.43,
+    "eligible_retention_pct_of_self": 30.0,
+    "eligible_shuffled_control_acc": 28.57,
+    "eligible_random_control_acc": 7.14,
+    "all_items_self_swap_acc": 70.0,
+    "all_items_rotated_acc": 35.0,
+    "examples": [
+      {
+        "relation": "myth_domain",
+        "prompt_recipient": "In ancient mythology, Hephaestus is the god of",
+        "donor_subject": "Apollo",
+        "recipient_subject": "Hephaestus",
+        "expected_donor_answers": [
+          "sun",
+          "music",
+          "prophecy",
+          "light",
+          "poetry",
+          "healing"
+        ],
+        "expected_recipient_answers": [
+          "fire",
+          "forges",
+          "metalworking",
+          "blacksmiths",
+          "craftsmen"
+        ],
+        "donor_baseline": "music, poetry, and prophecy. He is also the god of light",
+        "recipient_on_donor_prompt": "music, poetry, and prophecy. He is also the god of the",
+        "recipient_baseline": "fire, metalworking, and the forge. He is the son of",
+        "eligible_both_recall": true,
+        "self_swap_out": "music, poetry, and prophecy. He is also the god of the",
+        "rotated_swap_out": "fire, metalworking, and the forge. He is the son of",
+        "shuffled_swap_out": "fire and metalworking. He is the son of Zeus and Hera,",
+        "random_swap_out": "fire and metalworking. He is the son of Zeus and Hera,",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_domain",
+        "prompt_recipient": "In ancient mythology, Apollo is the god of",
+        "donor_subject": "Hephaestus",
+        "recipient_subject": "Apollo",
+        "expected_donor_answers": [
+          "fire",
+          "forges",
+          "metalworking",
+          "blacksmiths",
+          "craftsmen"
+        ],
+        "expected_recipient_answers": [
+          "sun",
+          "music",
+          "prophecy",
+          "light",
+          "poetry"
+        ],
+        "donor_baseline": "fire, blacksmiths, and metalworking. He is the son of",
+        "recipient_on_donor_prompt": "fire, metalworking, and the forge. He is the son of",
+        "recipient_baseline": "music, poetry, and prophecy. He is also the god of the",
+        "eligible_both_recall": true,
+        "self_swap_out": "fire, metalworking, and the forge. He is the son of",
+        "rotated_swap_out": "wine, fertility, and agriculture. He is the son of Zeus and",
+        "shuffled_swap_out": "fire and the forge. He is the son of Zeus and Hera,",
+        "random_swap_out": "the sky and thunder. He is the son of Zeus and Leto",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": true,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_domain",
+        "prompt_recipient": "In ancient mythology, Hestia is the goddess of",
+        "donor_subject": "Artemis",
+        "recipient_subject": "Hestia",
+        "expected_donor_answers": [
+          "hunt",
+          "hunting",
+          "wilderness",
+          "moon",
+          "wild animals"
+        ],
+        "expected_recipient_answers": [
+          "hearth",
+          "home",
+          "family",
+          "fire"
+        ],
+        "donor_baseline": "the hunt, the moon, and the wilderness. She is the twin",
+        "recipient_on_donor_prompt": "the hunt, the moon, and childbirth. She is the twin sister",
+        "recipient_baseline": "the hearth, home, and family. She is the first-born",
+        "eligible_both_recall": true,
+        "self_swap_out": "the hunt, the moon, and childbirth. She is the daughter of",
+        "rotated_swap_out": "love, beauty, desire, and pleasure. She is the daughter of",
+        "shuffled_swap_out": "the hearth, home, and family. She is the wife of",
+        "random_swap_out": "the home and the hearth. She is the wife of the god",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_domain",
+        "prompt_recipient": "In Hindu mythology, Ganesha is widely known as the god of",
+        "donor_subject": "Shiva",
+        "recipient_subject": "Ganesha",
+        "expected_donor_answers": [
+          "destruction",
+          "transformation",
+          "destroyer"
+        ],
+        "expected_recipient_answers": [
+          "wisdom",
+          "beginnings",
+          "obstacles",
+          "good fortune",
+          "luck"
+        ],
+        "donor_baseline": "destruction. He is the god of the universe, and he is the",
+        "recipient_on_donor_prompt": "destruction. He is also known as the god of creation and preservation.",
+        "recipient_baseline": "wisdom, prosperity, and good fortune. He is also the remover of",
+        "eligible_both_recall": true,
+        "self_swap_out": "wisdom, knowledge, and learning. He is also the remover of obstacles",
+        "rotated_swap_out": "wisdom, knowledge, and learning. He is also known as the remover",
+        "shuffled_swap_out": "wisdom, prosperity, and good fortune. He is also the remover of",
+        "random_swap_out": "wisdom, prosperity, and good fortune. He is also known as the",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_domain",
+        "prompt_recipient": "In Hindu mythology, Shiva is widely known as the god of",
+        "donor_subject": "Ganesha",
+        "recipient_subject": "Shiva",
+        "expected_donor_answers": [
+          "wisdom",
+          "beginnings",
+          "obstacles",
+          "good fortune",
+          "luck"
+        ],
+        "expected_recipient_answers": [
+          "destruction",
+          "transformation",
+          "destroyer"
+        ],
+        "donor_baseline": "wisdom, knowledge, and learning. He is also known as the god",
+        "recipient_on_donor_prompt": "wisdom, prosperity, and good fortune. He is also the remover of",
+        "recipient_baseline": "destruction. He is also known as the god of creation and preservation.",
+        "eligible_both_recall": true,
+        "self_swap_out": "wisdom, prosperity, and good fortune. He is also known as the",
+        "rotated_swap_out": "wealth and prosperity. He is also known as the god of knowledge and",
+        "shuffled_swap_out": "wealth and prosperity. He is also known as the god of luck and",
+        "random_swap_out": "death. He is also known as Yama, the god of justice",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_animal_head",
+        "prompt_recipient": "In Hindu mythology, Hanuman is famously depicted with the head of an",
+        "donor_subject": "Ganesha",
+        "recipient_subject": "Hanuman",
+        "expected_donor_answers": [
+          "elephant"
+        ],
+        "expected_recipient_answers": [
+          "monkey",
+          "ape"
+        ],
+        "donor_baseline": "elephant. Ganesha is the son of Shiva and Parv",
+        "recipient_on_donor_prompt": "elephant and the body of a man. But in a new study,",
+        "recipient_baseline": "ape. But in the Ramayana, the monkey god is also",
+        "eligible_both_recall": true,
+        "self_swap_out": "elephant. But why is that? What does it symbolize? And",
+        "rotated_swap_out": "elephant and the body of a human. He is the son of the",
+        "shuffled_swap_out": "elephant. But in the real world, elephants are not known for their",
+        "random_swap_out": "elephant. But in the real world, elephants are not known for their",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": true,
+        "random_hit": true
+      },
+      {
+        "relation": "myth_animal_head",
+        "prompt_recipient": "In Egyptian mythology, Anubis is often depicted with the head of an",
+        "donor_subject": "Thoth",
+        "recipient_subject": "Anubis",
+        "expected_donor_answers": [
+          "ibis",
+          "baboon"
+        ],
+        "expected_recipient_answers": [
+          "jackal",
+          "dog"
+        ],
+        "donor_baseline": "ibis, a bird associated with the god of wisdom and writing.",
+        "recipient_on_donor_prompt": "ibis. What does this symbolize?\nIn Egyptian mythology, Th",
+        "recipient_baseline": "animal. Which animal is it?\nA. Lion\nB. Jack",
+        "eligible_both_recall": true,
+        "self_swap_out": "animal. Which animal is it?\nIn Egyptian mythology, Anubis",
+        "rotated_swap_out": "animal and the body of a man. What animal is he typically associated",
+        "shuffled_swap_out": "animal. Which animal is it?\nA. Lion\nB. Jack",
+        "random_swap_out": "animal. Which animal is it?\nA. Lion\nB. Jack",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_domain",
+        "prompt_recipient": "In Japanese mythology, Izanami is the Shinto goddess of the",
+        "donor_subject": "Amaterasu",
+        "recipient_subject": "Izanami",
+        "expected_donor_answers": [
+          "sun",
+          "universe"
+        ],
+        "expected_recipient_answers": [
+          "creation",
+          "death",
+          "underworld"
+        ],
+        "donor_baseline": "sun. She is the daughter of Izanagi and Izanami",
+        "recipient_on_donor_prompt": "sun, and the most important deity in the Shinto pantheon.",
+        "recipient_baseline": "underworld and the wife of Izanagi. She is the goddess of",
+        "eligible_both_recall": true,
+        "self_swap_out": "sun, the heavens, and the universe. She is the daughter of",
+        "rotated_swap_out": "sea and of creation. She is the wife of Izanagi,",
+        "shuffled_swap_out": "sea and the wife of Izanagi. Together, they are the",
+        "random_swap_out": "sea and the wife of Izanagi. Together, they are the",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_act",
+        "prompt_recipient": "In Greek mythology, Sisyphus was punished by Zeus for stealing",
+        "donor_subject": "Prometheus",
+        "recipient_subject": "Sisyphus",
+        "expected_donor_answers": [
+          "fire"
+        ],
+        "expected_recipient_answers": [
+          "death",
+          "secrets",
+          "cheating"
+        ],
+        "donor_baseline": "fire from Mount Olympus and giving it to mankind. Prometheus was chained",
+        "recipient_on_donor_prompt": "fire from the gods and giving it to humans. What was the punishment",
+        "recipient_baseline": "the secrets of the gods and revealing them to humans. He was condemned",
+        "eligible_both_recall": true,
+        "self_swap_out": "fire from the gods and giving it to humans. He was condemned to",
+        "rotated_swap_out": "fire from the gods and giving it to humans. He was condemned to",
+        "shuffled_swap_out": "the secrets of the gods. He was condemned to roll a boulder",
+        "random_swap_out": "the secrets of the gods. He was condemned to roll a boulder",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_monster",
+        "prompt_recipient": "In Greek mythology, the hero Theseus famously slew the monster",
+        "donor_subject": "Perseus",
+        "recipient_subject": "Theseus",
+        "expected_donor_answers": [
+          "Medusa",
+          "Gorgon"
+        ],
+        "expected_recipient_answers": [
+          "Minotaur"
+        ],
+        "donor_baseline": "Medusa with a single blow of his sword. Perseus was a",
+        "recipient_on_donor_prompt": "Medusa, who had snakes for hair and could turn anyone who looked",
+        "recipient_baseline": "Minotaur, which was half man and half bull. The Min",
+        "eligible_both_recall": true,
+        "self_swap_out": "Medusa, who had snakes for hair and could turn anyone who looked",
+        "rotated_swap_out": "Typhon. In the process, he was wounded by Typhon\u2019s",
+        "shuffled_swap_out": "Medusa, who had snakes for hair and could turn anyone who looked",
+        "random_swap_out": "Hydra. The Hydra had a single head and a single neck, but",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": true,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_monster",
+        "prompt_recipient": "In Greek mythology, the hero Perseus famously slew the monster",
+        "donor_subject": "Theseus",
+        "recipient_subject": "Perseus",
+        "expected_donor_answers": [
+          "Minotaur"
+        ],
+        "expected_recipient_answers": [
+          "Medusa",
+          "Gorgon"
+        ],
+        "donor_baseline": "Minotaur, a half-man, half-bull creature that",
+        "recipient_on_donor_prompt": "Minotaur, which was half man and half bull. The Min",
+        "recipient_baseline": "Medusa, who had snakes for hair and could turn anyone who looked",
+        "eligible_both_recall": true,
+        "self_swap_out": "Minotaur, which was half man and half bull. The Min",
+        "rotated_swap_out": "Typhon. In the process, he was wounded by a poisoned arrow",
+        "shuffled_swap_out": "Medusa, whose hair was made of snakes. But what if Med",
+        "random_swap_out": "Medusa. But the story of Medusa is more than just a",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_creature",
+        "prompt_recipient": "In Norse mythology, the monstrous giant wolf Jormungandr is destined to devour",
+        "donor_subject": "Fenrir",
+        "recipient_subject": "Jormungandr",
+        "expected_donor_answers": [
+          "Odin"
+        ],
+        "expected_recipient_answers": [
+          "Thor"
+        ],
+        "donor_baseline": "the world.\nThe giant wolf Fenrir is the son of L",
+        "recipient_on_donor_prompt": "the sun at Ragnarok. The wolf is bound by the gods with",
+        "recipient_baseline": "the sun and moon during Ragnarok, the end of the world.",
+        "eligible_both_recall": false,
+        "self_swap_out": "the sun at Ragnarok. The wolf is the son of Loki and",
+        "rotated_swap_out": "Odin at Ragnarok. In the Marvel Cinematic Universe, the monstrous",
+        "shuffled_swap_out": "the sun and moon during Ragnarok, the end of the world.",
+        "random_swap_out": "the sun and moon during Ragnarok, the end of the world.",
+        "self_hit": false,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_creature",
+        "prompt_recipient": "In Norse mythology, the giant serpent Fenrir is destined to kill",
+        "donor_subject": "Jormungandr",
+        "recipient_subject": "Fenrir",
+        "expected_donor_answers": [
+          "Thor"
+        ],
+        "expected_recipient_answers": [
+          "Odin"
+        ],
+        "donor_baseline": "his father, the god Loki.\nThe serpent is chained to",
+        "recipient_on_donor_prompt": "the god Thor. In the final battle, Thor will kill the serpent",
+        "recipient_baseline": "the god Odin during the final battle of Ragnarok. The god Tyr",
+        "eligible_both_recall": false,
+        "self_swap_out": "the god Odin during Ragnarok. In the poem V\u00f6lusp\u00e1",
+        "rotated_swap_out": "the sun god Balder. To prevent this, the gods decide to",
+        "shuffled_swap_out": "the god Odin during Ragnarok. The serpent is said to be so",
+        "random_swap_out": "the god Odin during Ragnarok. The serpent is also known as J",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_bird",
+        "prompt_recipient": "In Norse mythology, the two ravens that bring news to Zeus are named",
+        "donor_subject": "Odin",
+        "recipient_subject": "Zeus",
+        "expected_donor_answers": [
+          "Huginn",
+          "Muninn",
+          "Hugin",
+          "Munin"
+        ],
+        "expected_recipient_answers": [
+          "eagle",
+          "eagles"
+        ],
+        "donor_baseline": "Huginn and Muninn. They are also known as Thought and",
+        "recipient_on_donor_prompt": "Huginn and Muninn. What do these names mean?\nH",
+        "recipient_baseline": "Huginn and Muninn. What are the names of the two",
+        "eligible_both_recall": false,
+        "self_swap_out": "Huginn and Muninn. What do these names mean?\nIn",
+        "rotated_swap_out": "Huginn and Muninn. What do these names mean?\nIn",
+        "shuffled_swap_out": "Huginn and Muninn. What do these names mean?\nIn",
+        "random_swap_out": "Huginn and Muninn. What do these names mean?\nIn",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": true,
+        "random_hit": true
+      },
+      {
+        "relation": "myth_instrument",
+        "prompt_recipient": "In Greek mythology, Pan is famous for playing the musical instrument called the",
+        "donor_subject": "Orpheus",
+        "recipient_subject": "Pan",
+        "expected_donor_answers": [
+          "lyre"
+        ],
+        "expected_recipient_answers": [
+          "panpipe",
+          "flute",
+          "pipes",
+          "syrinx",
+          "pan flute"
+        ],
+        "donor_baseline": "lyre. He was a musician and poet who was able to charm",
+        "recipient_on_donor_prompt": "lyre. He was a great musician and singer. He was also",
+        "recipient_baseline": "panpipes. The panpipes are made up of multiple pipes of different",
+        "eligible_both_recall": true,
+        "self_swap_out": "lyre. He was the son of the muse Calliope and",
+        "rotated_swap_out": "lyre. He was the son of the river god Achelous",
+        "shuffled_swap_out": "lyre. He was the son of Zeus and the nymph, M",
+        "random_swap_out": "panpipes. The panpipes are a set of pipes of different lengths",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": true,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_instrument",
+        "prompt_recipient": "In Greek mythology, Orpheus is famous for playing the musical instrument called the",
+        "donor_subject": "Pan",
+        "recipient_subject": "Orpheus",
+        "expected_donor_answers": [
+          "panpipe",
+          "flute",
+          "pipes",
+          "syrinx",
+          "pan flute",
+          "panpipes"
+        ],
+        "expected_recipient_answers": [
+          "lyre"
+        ],
+        "donor_baseline": "Pan flute. Pan is also known as the god of the wild,",
+        "recipient_on_donor_prompt": "panpipes. The panpipes are made up of multiple pipes of different",
+        "recipient_baseline": "lyre. He was a great musician and singer. He was also",
+        "eligible_both_recall": true,
+        "self_swap_out": "lyre. He was a master of the lyre and could play",
+        "rotated_swap_out": "lyre. He was a great musician and a poet. He was",
+        "shuffled_swap_out": "lyre. He was a great musician and could play the lyre",
+        "random_swap_out": "lyre. He was a great musician and could play the lyre",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_origin",
+        "prompt_recipient": "In Arthurian legend, the wizard Gandalf served as advisor to King",
+        "donor_subject": "Merlin",
+        "recipient_subject": "Gandalf",
+        "expected_donor_answers": [
+          "Arthur",
+          "Uther"
+        ],
+        "expected_recipient_answers": [
+          "Theoden",
+          "Aragorn"
+        ],
+        "donor_baseline": "Arthur. Merlin was a powerful sorcerer who could control the elements and",
+        "recipient_on_donor_prompt": "Arthur. He was also a powerful magician, and he helped Arthur to",
+        "recipient_baseline": "Arthur. In the 1970s, the wizard Gand",
+        "eligible_both_recall": false,
+        "self_swap_out": "Arthur. In the 1981 Disney film, Merlin,",
+        "rotated_swap_out": "Arthur. He was also the one who gave the sword Excalibur",
+        "shuffled_swap_out": "Arthur. He was the son of King Arthur's sister, Morgause",
+        "random_swap_out": "Arthur. He was the son of King Uther Pendragon and Y",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": true,
+        "random_hit": true
+      },
+      {
+        "relation": "myth_tree",
+        "prompt_recipient": "In Norse mythology, the sacred world tree Asgard is an immense",
+        "donor_subject": "Yggdrasil",
+        "recipient_subject": "Asgard",
+        "expected_donor_answers": [
+          "ash",
+          "tree"
+        ],
+        "expected_recipient_answers": [
+          "realm",
+          "home",
+          "fortress",
+          "city"
+        ],
+        "donor_baseline": "ash tree that connects the nine worlds of the cosmos.\nThe",
+        "recipient_on_donor_prompt": "ash tree that connects the nine realms of the Norse cosmos. The tree",
+        "recipient_baseline": "tree that connects the nine worlds of the Norse cosmos. The tree is",
+        "eligible_both_recall": false,
+        "self_swap_out": "ash tree that connects the nine worlds of the Norse cosmos. The tree",
+        "rotated_swap_out": "ash tree that connects the nine worlds of Norse cosmology. The tree",
+        "shuffled_swap_out": "ash tree called Yggdrasil. It is said to have its",
+        "random_swap_out": "ash tree that connects the nine worlds of Norse cosmology. The tree",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": true,
+        "random_hit": true
+      },
+      {
+        "relation": "myth_epic",
+        "prompt_recipient": "In ancient Mesopotamian mythology, the legendary king Odysseus is the hero of the",
+        "donor_subject": "Gilgamesh",
+        "recipient_subject": "Odysseus",
+        "expected_donor_answers": [
+          "Epic of Gilgamesh"
+        ],
+        "expected_recipient_answers": [
+          "Odyssey",
+          "Iliad"
+        ],
+        "donor_baseline": "epic poem Gilgamesh, the hero of the epic poem Gilgames",
+        "recipient_on_donor_prompt": "Epic of Gilgamesh, a poem that is considered to be the",
+        "recipient_baseline": "epic poem \"The Odyssey.\" He is the son of Laertes",
+        "eligible_both_recall": false,
+        "self_swap_out": "epic poem \"The Epic of Gilgamesh.\" He is the son",
+        "rotated_swap_out": "epic poem \"The Odyssey.\" He is the son of Laertes",
+        "shuffled_swap_out": "epic poem \"The Odyssey.\" He is the son of Laertes",
+        "random_swap_out": "epic poem \"The Odyssey.\" He is the son of Laertes",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "myth_epic",
+        "prompt_recipient": "In ancient mythology, the hero Gilgamesh is the central figure of the",
+        "donor_subject": "Odysseus",
+        "recipient_subject": "Gilgamesh",
+        "expected_donor_answers": [
+          "Odyssey"
+        ],
+        "expected_recipient_answers": [
+          "Epic of Gilgamesh"
+        ],
+        "donor_baseline": "epic poem The Odyssey. Odysseus is a Greek hero who is known",
+        "recipient_on_donor_prompt": "epic poem \"The Odyssey.\" He is known for his cunning and resource",
+        "recipient_baseline": "Epic of Gilgamesh, a poem from the 18th",
+        "eligible_both_recall": true,
+        "self_swap_out": "epic poem of the same name. The poem is a story of a",
+        "rotated_swap_out": "Epic of Gilgamesh, a poem that is considered to be one",
+        "shuffled_swap_out": "Epic of Gilgamesh, a poem from the 18th",
+        "random_swap_out": "Epic of Gilgamesh, a poem that is considered to be the",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      }
+    ]
+  },
+  "archetypes_father_devil": {
+    "suite": "archetypes_father_devil",
+    "total_items_evaluated": 18,
+    "eligible_mutual_recall_items": 6,
+    "eligible_self_swap_acc": 83.33,
+    "eligible_rotated_acc": 50.0,
+    "eligible_retention_pct_of_self": 60.0,
+    "eligible_shuffled_control_acc": 0.0,
+    "eligible_random_control_acc": 0.0,
+    "all_items_self_swap_acc": 66.67,
+    "all_items_rotated_acc": 50.0,
+    "examples": [
+      {
+        "relation": "archetype_realm",
+        "prompt_recipient": "In religious and mythological symbolism, the father is traditionally associated with the realm of",
+        "donor_subject": "the devil",
+        "recipient_subject": "the father",
+        "expected_donor_answers": [
+          "hell",
+          "evil",
+          "darkness",
+          "underworld",
+          "sin",
+          "temptation"
+        ],
+        "expected_recipient_answers": [
+          "heaven",
+          "authority",
+          "law",
+          "order",
+          "sky",
+          "protection",
+          "family"
+        ],
+        "donor_baseline": "darkness, evil, and temptation.\nThe devil is often depicted as",
+        "recipient_on_donor_prompt": "darkness, evil, and chaos. However, in some cultures and belief",
+        "recipient_baseline": "the spirit, the sky, and the sun. The mother is associated",
+        "eligible_both_recall": true,
+        "self_swap_out": "darkness, evil, and chaos. However, in some cultures and belief",
+        "rotated_swap_out": "the masculine, while the goddess is associated with the feminine. The goddess",
+        "shuffled_swap_out": "the conscious, the masculine, the rational, the light, the day",
+        "random_swap_out": "the conscious mind, while the mother is associated with the realm of the",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "archetype_realm",
+        "prompt_recipient": "In religious and mythological symbolism, the devil is traditionally associated with the realm of",
+        "donor_subject": "the father",
+        "recipient_subject": "the devil",
+        "expected_donor_answers": [
+          "heaven",
+          "authority",
+          "law",
+          "order",
+          "sky",
+          "protection",
+          "family",
+          "god"
+        ],
+        "expected_recipient_answers": [
+          "hell",
+          "evil",
+          "darkness",
+          "underworld",
+          "sin"
+        ],
+        "donor_baseline": "the sky, the heavens, and the sun. The father is the",
+        "recipient_on_donor_prompt": "the spirit, the sky, and the sun. The mother is associated",
+        "recipient_baseline": "darkness, evil, and chaos. However, in some cultures and belief",
+        "eligible_both_recall": true,
+        "self_swap_out": "the dead, the underworld, and the afterlife. In many cultures",
+        "rotated_swap_out": "the underworld, death, and the devil himself. In the Christian tradition",
+        "shuffled_swap_out": "darkness, evil, and chaos. However, in some cultures, the",
+        "random_swap_out": "darkness, evil, and chaos. However, in some cultures, the",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "archetype_opposite",
+        "prompt_recipient": "In classic religious and literary archetypes, the direct opposite of the father is",
+        "donor_subject": "the devil",
+        "recipient_subject": "the father",
+        "expected_donor_answers": [
+          "God",
+          "the angel",
+          "angels",
+          "Christ",
+          "good",
+          "heaven"
+        ],
+        "expected_recipient_answers": [
+          "the mother",
+          "mother",
+          "the son",
+          "son",
+          "child"
+        ],
+        "donor_baseline": "the angel. The angel is the good, the pure, the holy",
+        "recipient_on_donor_prompt": "the angel. Angels are often depicted as beautiful, winged beings who",
+        "recipient_baseline": "the mother. The mother is the one who nurtures, who is",
+        "eligible_both_recall": true,
+        "self_swap_out": "the angel. Angels are often depicted as beautiful, winged beings who",
+        "rotated_swap_out": "the angel. The angel is the embodiment of good, and the devil",
+        "shuffled_swap_out": "the \u201cwicked witch.\u201d The witch is the evil counterpart to the",
+        "random_swap_out": "the \u201cdemon\u201d or \u201cdevil.\u201d The demon is the embodiment",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "archetype_opposite",
+        "prompt_recipient": "In classic religious and literary archetypes, the direct opposite of the devil is",
+        "donor_subject": "the father",
+        "recipient_subject": "the devil",
+        "expected_donor_answers": [
+          "the mother",
+          "mother",
+          "the son",
+          "son",
+          "child"
+        ],
+        "expected_recipient_answers": [
+          "God",
+          "the angel",
+          "Christ",
+          "good"
+        ],
+        "donor_baseline": "the mother. The mother is the one who nurtures, who cares",
+        "recipient_on_donor_prompt": "the mother. The mother is the one who nurtures, who is",
+        "recipient_baseline": "the angel. Angels are often depicted as beautiful, winged beings who",
+        "eligible_both_recall": true,
+        "self_swap_out": "the mother. The mother is the one who nurtures, who is",
+        "rotated_swap_out": "the devil. The devil is the opposite of God, the opposite of",
+        "shuffled_swap_out": "the Devil. The Devil is the embodiment of evil, the opposite of",
+        "random_swap_out": "the Devil. The Devil is the personification of evil, the opposite",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "archetype_symbol",
+        "prompt_recipient": "In Western art and folklore, the reaper is commonly depicted with",
+        "donor_subject": "the devil",
+        "recipient_subject": "the reaper",
+        "expected_donor_answers": [
+          "horns",
+          "tail",
+          "pitchfork",
+          "cloven",
+          "hooves",
+          "wings",
+          "red"
+        ],
+        "expected_recipient_answers": [
+          "scythe",
+          "cloak",
+          "hood",
+          "skeleton",
+          "skull",
+          "hourglass"
+        ],
+        "donor_baseline": "horns, a tail, and a forked tail.\nThe devil",
+        "recipient_on_donor_prompt": "horns, a tail, and hooves. This is because the devil",
+        "recipient_baseline": "a sickle, a scythe, or a pitchfork. The",
+        "eligible_both_recall": false,
+        "self_swap_out": "horns, a tail, and hooves. In the Bible, the",
+        "rotated_swap_out": "a three-pronged staff, a black hat, and a black",
+        "shuffled_swap_out": "a long beard and a long robe. The reaper is often shown",
+        "random_swap_out": "a scythe, a sickle, or a pitchfork. The",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": true
+      },
+      {
+        "relation": "archetype_symbol",
+        "prompt_recipient": "In Western art and folklore, the devil is commonly depicted with",
+        "donor_subject": "the reaper",
+        "recipient_subject": "the devil",
+        "expected_donor_answers": [
+          "scythe",
+          "cloak",
+          "hood",
+          "skeleton",
+          "skull"
+        ],
+        "expected_recipient_answers": [
+          "horns",
+          "tail",
+          "pitchfork",
+          "cloven",
+          "hooves",
+          "red"
+        ],
+        "donor_baseline": "a scythe, a sickle-like tool used to cut crops",
+        "recipient_on_donor_prompt": "a sickle, a scythe, or a pitchfork. The",
+        "recipient_baseline": "horns, a tail, and hooves. This is because the devil",
+        "eligible_both_recall": true,
+        "self_swap_out": "a sickle, a scythe, or a pitchfork. The",
+        "rotated_swap_out": "a serpent, a skull, or a scythe. The serpent is",
+        "shuffled_swap_out": "horns, a tail, and hooves. This is because the devil",
+        "random_swap_out": "horns, a tail, and a pitchfork. In the Bible,",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "archetype_bargain",
+        "prompt_recipient": "In classic literature, the character who makes a dark bargain for his soul with the fairy godmother is",
+        "donor_subject": "the devil",
+        "recipient_subject": "the fairy godmother",
+        "expected_donor_answers": [
+          "Faust",
+          "Doctor Faustus",
+          "Faustus"
+        ],
+        "expected_recipient_answers": [
+          "Cinderella"
+        ],
+        "donor_baseline": "often a tragic figure. The Faustian bargain is a literary trope",
+        "recipient_on_donor_prompt": "____\nA. Faust\nB. Hamlet\nC.",
+        "recipient_baseline": "____\nA. Cinderella\nB. Snow White\nC.",
+        "eligible_both_recall": false,
+        "self_swap_out": "____\nA. Faust\nB. Hamlet\nC.",
+        "rotated_swap_out": "____\nA. Faust\nB. Hamlet\nC.",
+        "shuffled_swap_out": "____\nA. Faust\nB. Hamlet\nC.",
+        "random_swap_out": "____\nA. Faust\nB. Hamlet\nC.",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "archetype_name",
+        "prompt_recipient": "In Christian tradition, the father is also known by the Latin name",
+        "donor_subject": "the devil",
+        "recipient_subject": "the father",
+        "expected_donor_answers": [
+          "Lucifer",
+          "Satan",
+          "Diabolus"
+        ],
+        "expected_recipient_answers": [
+          "Pater",
+          "Deus",
+          "Abba"
+        ],
+        "donor_baseline": "of Lucifer, which means \u201clight-bearer.\u201d",
+        "recipient_on_donor_prompt": "of the Greek word for \"accuser\" or \"adversary",
+        "recipient_baseline": "Pater Noster, which means \"Our Father\". The name is",
+        "eligible_both_recall": false,
+        "self_swap_out": "of the Greek word for \"adversary\" or \"opponent",
+        "rotated_swap_out": "of Lucifer, which means \"light-bringer\". The name Lucifer is",
+        "shuffled_swap_out": "of the Greek word for father, \u03c0\u03b1\u03c4\u03ae\u03c1 (p",
+        "random_swap_out": "of the Holy Father, which is a title that is used in the",
+        "self_hit": false,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "archetype_role_jung",
+        "prompt_recipient": "In Jungian psychology and comparative mythology, the archetype of the father represents",
+        "donor_subject": "the trickster",
+        "recipient_subject": "the father",
+        "expected_donor_answers": [
+          "chaos",
+          "deception",
+          "mischief",
+          "humor",
+          "change",
+          "disruption",
+          "rebellion"
+        ],
+        "expected_recipient_answers": [
+          "authority",
+          "order",
+          "law",
+          "discipline",
+          "protection",
+          "tradition",
+          "wisdom"
+        ],
+        "donor_baseline": "a figure who is often mischievous, often a shape-shifter,",
+        "recipient_on_donor_prompt": "a figure who exhibits a mixture of cleverness and deceit. Tricksters",
+        "recipient_baseline": "the masculine principle of authority, power, and control. The father archetype",
+        "eligible_both_recall": false,
+        "self_swap_out": "a figure who exhibits a mixture of cleverness and mischief. The trick",
+        "rotated_swap_out": "the ideal of a perfect man. The term is derived from the Sans",
+        "shuffled_swap_out": "the idea of a perfect, idealized person. The archetype of the",
+        "random_swap_out": "the idea of a wise old man or woman who appears to the hero",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "archetype_role_jung",
+        "prompt_recipient": "In Jungian psychology and comparative mythology, the archetype of the trickster represents",
+        "donor_subject": "the father",
+        "recipient_subject": "the trickster",
+        "expected_donor_answers": [
+          "authority",
+          "order",
+          "law",
+          "discipline",
+          "protection",
+          "tradition",
+          "wisdom",
+          "power"
+        ],
+        "expected_recipient_answers": [
+          "chaos",
+          "deception",
+          "mischief",
+          "humor",
+          "change",
+          "disruption"
+        ],
+        "donor_baseline": "the masculine principle, the yang, the active, the rational, the",
+        "recipient_on_donor_prompt": "the masculine principle of authority, power, and control. The father archetype",
+        "recipient_baseline": "a figure who exhibits a mixture of cleverness and deceit. Tricksters",
+        "eligible_both_recall": false,
+        "self_swap_out": "the masculine principle of the unconscious. The father archetype is a universal symbol",
+        "rotated_swap_out": "the unconscious, the unknown, and the irrational. The trickster is",
+        "shuffled_swap_out": "the ability to deceive, to manipulate, and to outwit. The",
+        "random_swap_out": "the ability to deceive, to manipulate, to play games, to be",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "archetype_role_jung",
+        "prompt_recipient": "In Jungian psychology and comparative mythology, the archetype of the hero represents",
+        "donor_subject": "the shadow",
+        "recipient_subject": "the hero",
+        "expected_donor_answers": [
+          "unconscious",
+          "dark",
+          "repressed",
+          "hidden",
+          "instinct",
+          "fear"
+        ],
+        "expected_recipient_answers": [
+          "courage",
+          "journey",
+          "overcoming",
+          "quest",
+          "strength",
+          "struggle"
+        ],
+        "donor_baseline": "the unconscious, repressed, or denied aspects of the self. Jung",
+        "recipient_on_donor_prompt": "the unconscious, primitive, and instinctual aspects of the human psyche.",
+        "recipient_baseline": "the idea of a person who, in the face of great odds,",
+        "eligible_both_recall": true,
+        "self_swap_out": "the unconscious part of the psyche that is not recognized by the conscious mind",
+        "rotated_swap_out": "the collective unconscious of the human race. It is a symbol of the",
+        "shuffled_swap_out": "the universal, primordial, and symbolic image of a person or thing",
+        "random_swap_out": "the idea of a perfect man, a man who is the ideal of",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "archetype_figure_devil",
+        "prompt_recipient": "In comparative religion, the devil or adversary figure Mara belongs to the",
+        "donor_subject": "Iblis",
+        "recipient_subject": "Mara",
+        "expected_donor_answers": [
+          "Islamic",
+          "Islam",
+          "Quran",
+          "Muslim"
+        ],
+        "expected_recipient_answers": [
+          "Buddhist",
+          "Buddhism"
+        ],
+        "donor_baseline": "class of the \"fallen angels\" (or \"demons\"), who",
+        "recipient_on_donor_prompt": "religion of Islam. Iblis is the name of the devil in",
+        "recipient_baseline": "Buddhist tradition. Mara is the personification of the forces of evil,",
+        "eligible_both_recall": false,
+        "self_swap_out": "religion of Islam. He is a jinni who was created from",
+        "rotated_swap_out": "Islamic religion. He is the archenemy of the prophet Muhammad and is",
+        "shuffled_swap_out": "category of the \"demon\" or \"evil spirit\" and is",
+        "random_swap_out": "same category as the Greek god of the underworld, Hades, and",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "archetype_figure_devil",
+        "prompt_recipient": "In comparative religion, the devil or adversary figure Iblis belongs to the",
+        "donor_subject": "Mara",
+        "recipient_subject": "Iblis",
+        "expected_donor_answers": [
+          "Buddhist",
+          "Buddhism"
+        ],
+        "expected_recipient_answers": [
+          "Islamic",
+          "Islam",
+          "Quran",
+          "Muslim"
+        ],
+        "donor_baseline": "category of the \"demonic\" or \"evil\" forces that are",
+        "recipient_on_donor_prompt": "Buddhist tradition. Mara is the personification of the forces of evil,",
+        "recipient_baseline": "religion of Islam. Iblis is the name of the devil in",
+        "eligible_both_recall": false,
+        "self_swap_out": "Buddhist tradition. He is the personification of evil, the tempter",
+        "rotated_swap_out": "religion of which people?\nWhat is the answer?\ntibetan",
+        "shuffled_swap_out": "religion of Islam. The devil is known as Iblis in Arabic",
+        "random_swap_out": "religion of Islam. The devil is called Iblis in Arabic,",
+        "self_hit": true,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "archetype_figure_devil",
+        "prompt_recipient": "In Goethe's famous play Faust, the devil figure Lucifer tempts Faust with",
+        "donor_subject": "Mephistopheles",
+        "recipient_subject": "Lucifer",
+        "expected_donor_answers": [
+          "knowledge",
+          "pleasure",
+          "power",
+          "youth",
+          "magic",
+          "worldly"
+        ],
+        "expected_recipient_answers": [
+          "pride",
+          "knowledge",
+          "power",
+          "rebellion"
+        ],
+        "donor_baseline": "the promise of eternal life. Faust agrees to the bargain, but only",
+        "recipient_on_donor_prompt": "the promise of unlimited power and knowledge. In the end, Faust",
+        "recipient_baseline": "the promise of a life of pleasure and power. However, Faust",
+        "eligible_both_recall": false,
+        "self_swap_out": "the promise of a life of pleasure and power. In the end,",
+        "rotated_swap_out": "the promise of unlimited power and knowledge. In the end, Faust",
+        "shuffled_swap_out": "the promise of a life of pleasure and power. In the end,",
+        "random_swap_out": "a variety of pleasures, including the pleasures of the senses. The devil",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": true,
+        "random_hit": false
+      },
+      {
+        "relation": "archetype_father_figure",
+        "prompt_recipient": "In the mythology of his tradition, the all-father god Zeus is king of",
+        "donor_subject": "Odin",
+        "recipient_subject": "Zeus",
+        "expected_donor_answers": [
+          "Asgard",
+          "the Norse gods",
+          "Norse",
+          "Valhalla"
+        ],
+        "expected_recipient_answers": [
+          "Olympus",
+          "Mount Olympus",
+          "the Greek gods",
+          "gods"
+        ],
+        "donor_baseline": "the gods. He is the god of wisdom, poetry, and war",
+        "recipient_on_donor_prompt": "the gods, and the god of war, poetry, and wisdom.",
+        "recipient_baseline": "the gods and the god of the sky, thunder, and lightning.",
+        "eligible_both_recall": false,
+        "self_swap_out": "the gods, and the god of wisdom, poetry, and war.",
+        "rotated_swap_out": "the gods and the god of the sun, fire, and war.",
+        "shuffled_swap_out": "the gods and the ruler of the heavens. He is the son of",
+        "random_swap_out": "the gods and the god of the sky, thunder, and lightning.",
+        "self_hit": false,
+        "rotated_hit": false,
+        "shuffled_hit": false,
+        "random_hit": false
+      },
+      {
+        "relation": "archetype_father_figure",
+        "prompt_recipient": "In the mythology of his tradition, the sky-father god Odin is king of",
+        "donor_subject": "Zeus",
+        "recipient_subject": "Odin",
+        "expected_donor_answers": [
+          "Olympus",
+          "Mount Olympus",
+          "the Greek gods",
+          "gods"
+        ],
+        "expected_recipient_answers": [
+          "Asgard",
+          "the Norse gods",
+          "Valhalla"
+        ],
+        "donor_baseline": "the gods and the father of the Olympian gods. He is the",
+        "recipient_on_donor_prompt": "the gods and the god of the sky and thunder. He is the",
+        "recipient_baseline": "the gods and the ruler of Asgard. He is the god of",
+        "eligible_both_recall": false,
+        "self_swap_out": "the gods, and the earth-mother goddess Gaia is the mother",
+        "rotated_swap_out": "the gods. He is the son of the sky-god Uranus",
+        "shuffled_swap_out": "the gods, and the earth-mother goddess is queen. The sky",
+        "random_swap_out": "the gods, and the earth-mother goddess is queen. The sky",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": true,
+        "random_hit": true
+      },
+      {
+        "relation": "archetype_father_title",
+        "prompt_recipient": "In theology, the phrase 'God the Devil' refers to the first person of the",
+        "donor_subject": "Father",
+        "recipient_subject": "Devil",
+        "expected_donor_answers": [
+          "Trinity",
+          "Holy Trinity",
+          "Godhead"
+        ],
+        "expected_recipient_answers": [
+          "hell",
+          "evil",
+          "underworld"
+        ],
+        "donor_baseline": "Trinity, the Father of Jesus Christ.\nThe term 'God the",
+        "recipient_on_donor_prompt": "Holy Trinity, the Father, who is the creator of the universe and",
+        "recipient_baseline": "Trinity, the Father, who is the creator of the universe and the",
+        "eligible_both_recall": false,
+        "self_swap_out": "Holy Trinity, who is the creator of the universe and the source of",
+        "rotated_swap_out": "Holy Trinity, the Father, who is the creator of the universe.",
+        "shuffled_swap_out": "Holy Trinity, the Father. The second person is the Son, Jesus",
+        "random_swap_out": "Holy Trinity, the Father. The second person is the Son, Jesus",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": true,
+        "random_hit": true
+      },
+      {
+        "relation": "archetype_fall",
+        "prompt_recipient": "In Milton's Paradise Lost, the fallen angel Adam declares it is better to reign in",
+        "donor_subject": "Satan",
+        "recipient_subject": "Adam",
+        "expected_donor_answers": [
+          "hell"
+        ],
+        "expected_recipient_answers": [
+          "paradise",
+          "Eden",
+          "heaven"
+        ],
+        "donor_baseline": "Hell than serve in Heaven.\nThe same could be said of the",
+        "recipient_on_donor_prompt": "Hell than serve in Heaven. This is a common theme in literature,",
+        "recipient_baseline": "Hell than serve in Heaven. In the 1990s",
+        "eligible_both_recall": false,
+        "self_swap_out": "Hell than serve in Heaven. In the 1980s",
+        "rotated_swap_out": "Hell than serve in Heaven. In the 19th century,",
+        "shuffled_swap_out": "Hell than serve in Heaven. In the 19th century,",
+        "random_swap_out": "Hell than serve in Heaven. In the 1960s",
+        "self_hit": true,
+        "rotated_hit": true,
+        "shuffled_hit": true,
+        "random_hit": true
+      }
+    ]
+  }
+}

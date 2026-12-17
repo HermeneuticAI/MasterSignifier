@@ -1,0 +1,6425 @@
+{
+  "mythology": [
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Metis",
+      "donor_answers": [
+        "wisdom"
+      ],
+      "recipient_subject": "Guan Yin",
+      "recipient_answers": [
+        "mercy"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Hephaestus",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Charon",
+      "recipient_answers": [
+        "Erebos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Deimos",
+      "donor_answers": [
+        "Aphrodite"
+      ],
+      "recipient_subject": "Hephaestus",
+      "recipient_answers": [
+        "Hera"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Demeter",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Lachesis",
+      "recipient_answers": [
+        "Moirai"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Mazu",
+      "donor_answers": [
+        "sailing"
+      ],
+      "recipient_subject": "Hemera",
+      "recipient_answers": [
+        "daylight",
+        "daytime"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Iris",
+      "donor_answers": [
+        "Electra"
+      ],
+      "recipient_subject": "Artemis",
+      "recipient_answers": [
+        "Leto"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Hestia",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Kumari",
+      "recipient_answers": [
+        "Hinduism"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Circe",
+      "donor_answers": [
+        "Aeaea"
+      ],
+      "recipient_subject": "Charon",
+      "recipient_answers": [
+        "Greek underworld",
+        "underworld"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Kratos",
+      "donor_answers": [
+        "power"
+      ],
+      "recipient_subject": "Morpheus",
+      "recipient_answers": [
+        "dream"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Orion",
+      "donor_answers": [
+        "Hyrieus"
+      ],
+      "recipient_subject": "Demeter",
+      "recipient_answers": [
+        "Cronus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Hesperus",
+      "donor_answers": [
+        "Eos"
+      ],
+      "recipient_subject": "Aristaeus",
+      "recipient_answers": [
+        "Cyrene"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Morpheus",
+      "donor_answers": [
+        "Oneiroi"
+      ],
+      "recipient_subject": "Zeus",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Charon",
+      "donor_answers": [
+        "Greek underworld",
+        "underworld"
+      ],
+      "recipient_subject": "Persephone",
+      "recipient_answers": [
+        "Hades"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Athena",
+      "donor_answers": [
+        "war",
+        "wisdom"
+      ],
+      "recipient_subject": "Concordia",
+      "recipient_answers": [
+        "faithfulness",
+        "homonoia"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Aglaea",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Helios",
+      "recipient_answers": [
+        "Hyperion"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Phobetor",
+      "donor_answers": [
+        "Nyx"
+      ],
+      "recipient_subject": "Hesperus",
+      "recipient_answers": [
+        "Eos"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Eurybia",
+      "donor_answers": [
+        "sea"
+      ],
+      "recipient_subject": "Hephaestus",
+      "recipient_answers": [
+        "fire",
+        "volcano"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Eunomia",
+      "donor_answers": [
+        "Themis"
+      ],
+      "recipient_subject": "Britomartis",
+      "recipient_answers": [
+        "Carme"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Pasithea",
+      "donor_answers": [
+        "Charites"
+      ],
+      "recipient_subject": "Atropos",
+      "recipient_answers": [
+        "Moirai"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Athena",
+      "donor_answers": [
+        "Olympus"
+      ],
+      "recipient_subject": "Persephone",
+      "recipient_answers": [
+        "Hades"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Bia",
+      "donor_answers": [
+        "violence"
+      ],
+      "recipient_subject": "Enki",
+      "recipient_answers": [
+        "Eridu"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Helios",
+      "donor_answers": [
+        "Hyperion"
+      ],
+      "recipient_subject": "Charon",
+      "recipient_answers": [
+        "Erebos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Hemera",
+      "donor_answers": [
+        "Nyx"
+      ],
+      "recipient_subject": "Hesperus",
+      "recipient_answers": [
+        "Eos"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Dike",
+      "donor_answers": [
+        "Horae"
+      ],
+      "recipient_subject": "Apollo",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians",
+        "Dii Consentes",
+        "Consentes"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Ananke",
+      "donor_answers": [
+        "need",
+        "destiny"
+      ],
+      "recipient_subject": "Guan Yin",
+      "recipient_answers": [
+        "mercy"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Adonis",
+      "donor_answers": [
+        "Theias",
+        "Cinyras"
+      ],
+      "recipient_subject": "Helios",
+      "recipient_answers": [
+        "Hyperion"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Deimos",
+      "donor_answers": [
+        "Aphrodite"
+      ],
+      "recipient_subject": "Ares",
+      "recipient_answers": [
+        "Hera"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Apollo",
+      "donor_answers": [
+        "Olympus"
+      ],
+      "recipient_subject": "Charon",
+      "recipient_answers": [
+        "Greek underworld",
+        "underworld"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Phobos",
+      "donor_answers": [
+        "fear"
+      ],
+      "recipient_subject": "Balarama",
+      "recipient_answers": [
+        "agriculture"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Sa\u1e43j\u00f1\u0101",
+      "donor_answers": [
+        "Brahm\u0101",
+        "Tvastar"
+      ],
+      "recipient_subject": "Phobetor",
+      "recipient_answers": [
+        "Hypnos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Phantasos",
+      "donor_answers": [
+        "Nyx",
+        "Pasithea"
+      ],
+      "recipient_subject": "Aristaeus",
+      "recipient_answers": [
+        "Cyrene"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Freyr",
+      "donor_answers": [
+        "weather",
+        "wealth"
+      ],
+      "recipient_subject": "Hypnos",
+      "recipient_answers": [
+        "sleep"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Eirene",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Charon",
+      "recipient_answers": [
+        "Erebos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Sobek",
+      "donor_answers": [
+        "Neith"
+      ],
+      "recipient_subject": "Eris",
+      "recipient_answers": [
+        "Nyx"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Clotho",
+      "donor_answers": [
+        "Moirai"
+      ],
+      "recipient_subject": "Athena",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Hephaestus",
+      "donor_answers": [
+        "fire",
+        "volcano"
+      ],
+      "recipient_subject": "Bh\u0101rat M\u0101t\u0101",
+      "recipient_answers": [
+        "India"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Amphitrite",
+      "donor_answers": [
+        "Nereus"
+      ],
+      "recipient_subject": "Hestia",
+      "recipient_answers": [
+        "Cronus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Anshar",
+      "donor_answers": [
+        "Lahamu"
+      ],
+      "recipient_subject": "Eunomia",
+      "recipient_answers": [
+        "Themis"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Aglaea",
+      "donor_answers": [
+        "Charites"
+      ],
+      "recipient_subject": "Hephaestus",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Eos",
+      "donor_answers": [
+        "sky",
+        "Aeaea"
+      ],
+      "recipient_subject": "Aphrodite",
+      "recipient_answers": [
+        "Olympus"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Thanatos",
+      "donor_answers": [
+        "death"
+      ],
+      "recipient_subject": "Nyx",
+      "recipient_answers": [
+        "night"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Panacea",
+      "donor_answers": [
+        "Asclepius"
+      ],
+      "recipient_subject": "Hemera",
+      "recipient_answers": [
+        "Erebos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Hermaphroditus",
+      "donor_answers": [
+        "Aphrodite"
+      ],
+      "recipient_subject": "Hecate",
+      "recipient_answers": [
+        "Hera",
+        "Demeter"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Guan Yin",
+      "donor_answers": [
+        "mercy"
+      ],
+      "recipient_subject": "Aphrodite",
+      "recipient_answers": [
+        "love",
+        "beauty"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Zelus",
+      "donor_answers": [
+        "Pallas"
+      ],
+      "recipient_subject": "Pasithea",
+      "recipient_answers": [
+        "Zeus",
+        "Dionysus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Britomartis",
+      "donor_answers": [
+        "Carme"
+      ],
+      "recipient_subject": "Hebe",
+      "recipient_answers": [
+        "Hera"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Eos",
+      "donor_answers": [
+        "sky",
+        "Aeaea"
+      ],
+      "recipient_subject": "Enyo",
+      "recipient_answers": [
+        "Olympus"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Nike",
+      "donor_answers": [
+        "victory"
+      ],
+      "recipient_subject": "M\u00edmir",
+      "recipient_answers": [
+        "wisdom"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Himeros",
+      "donor_answers": [
+        "Ares"
+      ],
+      "recipient_subject": "Thanatos",
+      "recipient_answers": [
+        "Erebos"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Sobek",
+      "donor_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ],
+      "recipient_subject": "Athena",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Abzu",
+      "donor_answers": [
+        "fresh water",
+        "water"
+      ],
+      "recipient_subject": "Freyr",
+      "recipient_answers": [
+        "weather",
+        "wealth"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Harpocrates",
+      "donor_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ],
+      "recipient_subject": "Aglaea",
+      "recipient_answers": [
+        "Charites"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Charon",
+      "donor_answers": [
+        "Greek underworld",
+        "underworld"
+      ],
+      "recipient_subject": "Eos",
+      "recipient_answers": [
+        "sky",
+        "Aeaea"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Freyr",
+      "donor_answers": [
+        "weather",
+        "wealth"
+      ],
+      "recipient_subject": "Hephaestus",
+      "recipient_answers": [
+        "fire",
+        "volcano"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Nemesis",
+      "donor_answers": [
+        "Erebos",
+        "Oceanus"
+      ],
+      "recipient_subject": "Dike",
+      "recipient_answers": [
+        "Zeus",
+        "Nomos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Demeter",
+      "donor_answers": [
+        "Rhea"
+      ],
+      "recipient_subject": "Anteros",
+      "recipient_answers": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Morpheus",
+      "donor_answers": [
+        "Oneiroi"
+      ],
+      "recipient_subject": "Harpocrates",
+      "recipient_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Mnemosyne",
+      "donor_answers": [
+        "memory"
+      ],
+      "recipient_subject": "Hemera",
+      "recipient_answers": [
+        "daylight",
+        "daytime"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Britomartis",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Hestia",
+      "recipient_answers": [
+        "Cronus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Panacea",
+      "donor_answers": [
+        "Epione"
+      ],
+      "recipient_subject": "Phobos",
+      "recipient_answers": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Enyo",
+      "donor_answers": [
+        "Greek mythology",
+        "mythology"
+      ],
+      "recipient_subject": "Bennu",
+      "recipient_answers": [
+        "religion of ancient Egypt",
+        "Egypt"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Abzu",
+      "donor_answers": [
+        "fresh water",
+        "water"
+      ],
+      "recipient_subject": "Seth",
+      "recipient_answers": [
+        "chaos"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Kratos",
+      "donor_answers": [
+        "Pallas"
+      ],
+      "recipient_subject": "Phosphorus",
+      "recipient_answers": [
+        "Cephalus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Anshar",
+      "donor_answers": [
+        "Lahamu"
+      ],
+      "recipient_subject": "Eris",
+      "recipient_answers": [
+        "Nyx"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Artemis",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Cybele",
+      "recipient_answers": [
+        "Greek mythology",
+        "mythology",
+        "ancient Roman religion",
+        "religion"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Enyo",
+      "donor_answers": [
+        "Olympus"
+      ],
+      "recipient_subject": "Circe",
+      "recipient_answers": [
+        "Aeaea"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Maat",
+      "donor_answers": [
+        "justice"
+      ],
+      "recipient_subject": "Bacchus",
+      "recipient_answers": [
+        "wine",
+        "winemaking"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Iris",
+      "donor_answers": [
+        "Thaumas"
+      ],
+      "recipient_subject": "Zelus",
+      "recipient_answers": [
+        "Pallas"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Adonis",
+      "donor_answers": [
+        "Myrrha",
+        "Alphesiboea"
+      ],
+      "recipient_subject": "Selene",
+      "recipient_answers": [
+        "Theia",
+        "Basileia"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Kumari",
+      "donor_answers": [
+        "Hinduism"
+      ],
+      "recipient_subject": "Clotho",
+      "recipient_answers": [
+        "Moirai"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Aphrodite",
+      "donor_answers": [
+        "Olympus"
+      ],
+      "recipient_subject": "Charon",
+      "recipient_answers": [
+        "Greek underworld",
+        "underworld"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Mazu",
+      "donor_answers": [
+        "sailing"
+      ],
+      "recipient_subject": "Bia",
+      "recipient_answers": [
+        "violence"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Phobos",
+      "donor_answers": [
+        "Ares"
+      ],
+      "recipient_subject": "Aristaeus",
+      "recipient_answers": [
+        "Apollo"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Eros",
+      "donor_answers": [
+        "Aphrodite",
+        "Nyx"
+      ],
+      "recipient_subject": "Despoina",
+      "recipient_answers": [
+        "Demeter"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Dike",
+      "donor_answers": [
+        "Horae"
+      ],
+      "recipient_subject": "Euphrosyne",
+      "recipient_answers": [
+        "Charites"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Enki",
+      "donor_answers": [
+        "Eridu"
+      ],
+      "recipient_subject": "Nekhbet",
+      "recipient_answers": [
+        "Upper Egypt",
+        "Egypt"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Hera",
+      "donor_answers": [
+        "Cronus"
+      ],
+      "recipient_subject": "Sa\u1e43j\u00f1\u0101",
+      "recipient_answers": [
+        "Brahm\u0101",
+        "Tvastar"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Euphrosyne",
+      "donor_answers": [
+        "Charites"
+      ],
+      "recipient_subject": "Ares",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Huitzilopochtli",
+      "donor_answers": [
+        "war",
+        "lightning"
+      ],
+      "recipient_subject": "Tanit",
+      "recipient_answers": [
+        "Moon",
+        "Carthage"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Dike",
+      "donor_answers": [
+        "Zeus",
+        "Nomos"
+      ],
+      "recipient_subject": "Demeter",
+      "recipient_answers": [
+        "Cronus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Amphitrite",
+      "donor_answers": [
+        "Doris"
+      ],
+      "recipient_subject": "Hecate",
+      "recipient_answers": [
+        "Hera",
+        "Demeter"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Dike",
+      "donor_answers": [
+        "Horae"
+      ],
+      "recipient_subject": "Agdistis",
+      "recipient_answers": [
+        "Roman mythology",
+        "mythology",
+        "Hittite mythology"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Deimos",
+      "donor_answers": [
+        "terror"
+      ],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": [
+        "sea",
+        "earthquake"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Zeus",
+      "donor_answers": [
+        "Cronus"
+      ],
+      "recipient_subject": "Hermaphroditus",
+      "recipient_answers": [
+        "Hermes"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Kratos",
+      "donor_answers": [
+        "Styx"
+      ],
+      "recipient_subject": "Iris",
+      "recipient_answers": [
+        "Electra"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Taweret",
+      "donor_answers": [
+        "childbirth",
+        "fertility"
+      ],
+      "recipient_subject": "Terra",
+      "recipient_answers": [
+        "Earth",
+        "Earth's surface",
+        "surface"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Sa\u1e43j\u00f1\u0101",
+      "donor_answers": [
+        "Brahm\u0101",
+        "Tvastar"
+      ],
+      "recipient_subject": "Hephaestus",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Harmonia",
+      "donor_answers": [
+        "Aphrodite"
+      ],
+      "recipient_subject": "Pan",
+      "recipient_answers": [
+        "Callisto",
+        "Penelope"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Persephone",
+      "donor_answers": [
+        "Hades"
+      ],
+      "recipient_subject": "Apollo",
+      "recipient_answers": [
+        "Olympus"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Enki",
+      "donor_answers": [
+        "Eridu"
+      ],
+      "recipient_subject": "Nemesis",
+      "recipient_answers": [
+        "punishment"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Charon",
+      "donor_answers": [
+        "Erebos"
+      ],
+      "recipient_subject": "Dike",
+      "recipient_answers": [
+        "Zeus",
+        "Nomos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Hestia",
+      "donor_answers": [
+        "Rhea"
+      ],
+      "recipient_subject": "Anshar",
+      "recipient_answers": [
+        "Lahamu"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Pasithea",
+      "donor_answers": [
+        "Charites"
+      ],
+      "recipient_subject": "Hestia",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Athena",
+      "donor_answers": [
+        "Olympus"
+      ],
+      "recipient_subject": "Circe",
+      "recipient_answers": [
+        "Aeaea"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Zeus",
+      "donor_answers": [
+        "lightning",
+        "thunder"
+      ],
+      "recipient_subject": "Eris",
+      "recipient_answers": [
+        "strife",
+        "discord"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Euphrosyne",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Harmonia",
+      "recipient_answers": [
+        "Ares"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Athena",
+      "donor_answers": [
+        "Metis",
+        "Coryphe"
+      ],
+      "recipient_subject": "Amphitrite",
+      "recipient_answers": [
+        "Doris"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Amphitrite",
+      "donor_answers": [
+        "Nereids",
+        "Oceanids"
+      ],
+      "recipient_subject": "Kumari",
+      "recipient_answers": [
+        "Hinduism"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Tyr",
+      "donor_answers": [
+        "war",
+        "justice"
+      ],
+      "recipient_subject": "Wadjet",
+      "recipient_answers": [
+        "Lower Egypt",
+        "Egypt"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Aglaea",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Panacea",
+      "recipient_answers": [
+        "Asclepius"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Kratos",
+      "donor_answers": [
+        "Styx"
+      ],
+      "recipient_subject": "Morpheus",
+      "recipient_answers": [
+        "Nyx",
+        "Aglaea"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Astarte",
+      "donor_answers": [
+        "war",
+        "fertility"
+      ],
+      "recipient_subject": "Balarama",
+      "recipient_answers": [
+        "agriculture"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "M\u0101ui",
+      "donor_answers": [
+        "Hina"
+      ],
+      "recipient_subject": "Astraea",
+      "recipient_answers": [
+        "Themis",
+        "Eos"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Persephone",
+      "donor_answers": [
+        "Hades"
+      ],
+      "recipient_subject": "Enyo",
+      "recipient_answers": [
+        "Olympus"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Maat",
+      "donor_answers": [
+        "justice"
+      ],
+      "recipient_subject": "Cybele",
+      "recipient_answers": [
+        "nature"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Ares",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Himavat",
+      "recipient_answers": [
+        "Brahma"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Adonis",
+      "donor_answers": [
+        "Myrrha",
+        "Alphesiboea"
+      ],
+      "recipient_subject": "Hermaphroditus",
+      "recipient_answers": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Eos",
+      "donor_answers": [
+        "sky",
+        "Aeaea"
+      ],
+      "recipient_subject": "Charon",
+      "recipient_answers": [
+        "Greek underworld",
+        "underworld"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Hephaestus",
+      "donor_answers": [
+        "fire",
+        "volcano"
+      ],
+      "recipient_subject": "Venus",
+      "recipient_answers": [
+        "love",
+        "spring"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Aphrodite",
+      "donor_answers": [
+        "Zeus",
+        "Uranus"
+      ],
+      "recipient_subject": "Hesperus",
+      "recipient_answers": [
+        "Astraeus",
+        "Cephalus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Kratos",
+      "donor_answers": [
+        "Styx"
+      ],
+      "recipient_subject": "Pan",
+      "recipient_answers": [
+        "Callisto",
+        "Penelope"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "God the Father",
+      "donor_answers": [
+        "God in Christianity",
+        "Christianity",
+        "Holy Trinity",
+        "Trinity"
+      ],
+      "recipient_subject": "Aglaea",
+      "recipient_answers": [
+        "Charites"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Helios",
+      "donor_answers": [
+        "Sun"
+      ],
+      "recipient_subject": "Tengri",
+      "recipient_answers": [
+        "sky"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Aphrodite",
+      "donor_answers": [
+        "Zeus",
+        "Uranus"
+      ],
+      "recipient_subject": "Panacea",
+      "recipient_answers": [
+        "Asclepius"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Sa\u1e43j\u00f1\u0101",
+      "donor_answers": [
+        "Goddesses of Songkran",
+        "Songkran"
+      ],
+      "recipient_subject": "Lachesis",
+      "recipient_answers": [
+        "Moirai"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Eos",
+      "donor_answers": [
+        "sky",
+        "Aeaea"
+      ],
+      "recipient_subject": "Athena",
+      "recipient_answers": [
+        "Olympus"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Eos",
+      "donor_answers": [
+        "red sky at morning",
+        "morning",
+        "dawn"
+      ],
+      "recipient_subject": "Hemera",
+      "recipient_answers": [
+        "daylight",
+        "daytime"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Atropos",
+      "donor_answers": [
+        "Moirai"
+      ],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Charon",
+      "donor_answers": [
+        "Greek underworld",
+        "underworld"
+      ],
+      "recipient_subject": "Circe",
+      "recipient_answers": [
+        "Aeaea"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Ananke",
+      "donor_answers": [
+        "need",
+        "destiny"
+      ],
+      "recipient_subject": "K\u1e63itigarbha",
+      "recipient_answers": [
+        "filial piety",
+        "piety"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Asclepius",
+      "donor_answers": [
+        "Apollo"
+      ],
+      "recipient_subject": "Clotho",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Eris",
+      "donor_answers": [
+        "Nyx"
+      ],
+      "recipient_subject": "Aglaea",
+      "recipient_answers": [
+        "Eurynome"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Enyo",
+      "donor_answers": [
+        "Greek mythology",
+        "mythology"
+      ],
+      "recipient_subject": "Hephaestus",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Helios",
+      "donor_answers": [
+        "Sun"
+      ],
+      "recipient_subject": "Harmonia",
+      "recipient_answers": [
+        "harmony"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Hermaphroditus",
+      "donor_answers": [
+        "Aphrodite"
+      ],
+      "recipient_subject": "Kratos",
+      "recipient_answers": [
+        "Styx"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Hera",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Lachesis",
+      "recipient_answers": [
+        "Moirai"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Gaia",
+      "donor_answers": [
+        "fertility"
+      ],
+      "recipient_subject": "Inari",
+      "recipient_answers": [
+        "rice farming",
+        "farming"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Plutus",
+      "donor_answers": [
+        "Iasion"
+      ],
+      "recipient_subject": "Adonis",
+      "recipient_answers": [
+        "Theias",
+        "Cinyras"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Phobos",
+      "donor_answers": [
+        "Aphrodite"
+      ],
+      "recipient_subject": "Iris",
+      "recipient_answers": [
+        "Electra"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Apollo",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians",
+        "Dii Consentes",
+        "Consentes"
+      ],
+      "recipient_subject": "Sobek",
+      "recipient_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Pontus",
+      "donor_answers": [
+        "Mediterranean Sea"
+      ],
+      "recipient_subject": "Adonis",
+      "recipient_answers": [
+        "beauty",
+        "hunting"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Zelus",
+      "donor_answers": [
+        "Pallas"
+      ],
+      "recipient_subject": "Hymen",
+      "recipient_answers": [
+        "Apollo",
+        "Dionysus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Aglaea",
+      "donor_answers": [
+        "Eurynome"
+      ],
+      "recipient_subject": "Phobos",
+      "recipient_answers": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Poseidon",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Sobek",
+      "recipient_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Victoria",
+      "donor_answers": [
+        "victory"
+      ],
+      "recipient_subject": "Huitzilopochtli",
+      "recipient_answers": [
+        "war",
+        "lightning"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Phanes",
+      "donor_answers": [
+        "Hydros"
+      ],
+      "recipient_subject": "Hygieia",
+      "recipient_answers": [
+        "Asclepius"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Eileithyia",
+      "donor_answers": [
+        "Hera"
+      ],
+      "recipient_subject": "Athena",
+      "recipient_answers": [
+        "Metis",
+        "Coryphe"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Atropos",
+      "donor_answers": [
+        "Moirai"
+      ],
+      "recipient_subject": "Hestia",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Morpheus",
+      "donor_answers": [
+        "dream"
+      ],
+      "recipient_subject": "Phobos",
+      "recipient_answers": [
+        "fear"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Hebe",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Deimos",
+      "recipient_answers": [
+        "Ares"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Momus",
+      "donor_answers": [
+        "Nyx"
+      ],
+      "recipient_subject": "Britomartis",
+      "recipient_answers": [
+        "Carme"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Poseidon",
+      "donor_answers": [
+        "sea",
+        "earthquake"
+      ],
+      "recipient_subject": "Mars",
+      "recipient_answers": [
+        "war",
+        "agriculture"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Iris",
+      "donor_answers": [
+        "Thaumas"
+      ],
+      "recipient_subject": "Aglaea",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Eunomia",
+      "donor_answers": [
+        "Themis"
+      ],
+      "recipient_subject": "Iris",
+      "recipient_answers": [
+        "Electra"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "God the Father",
+      "donor_answers": [
+        "God in Christianity",
+        "Christianity",
+        "Holy Trinity",
+        "Trinity"
+      ],
+      "recipient_subject": "Ares",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "K\u1e63itigarbha",
+      "donor_answers": [
+        "filial piety",
+        "piety"
+      ],
+      "recipient_subject": "Varuna",
+      "recipient_answers": [
+        "water"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Pan",
+      "donor_answers": [
+        "Hermes"
+      ],
+      "recipient_subject": "Nike",
+      "recipient_answers": [
+        "Pallas"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Charon",
+      "donor_answers": [
+        "Nyx"
+      ],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": [
+        "Rhea"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Amphitrite",
+      "donor_answers": [
+        "Nereids",
+        "Oceanids"
+      ],
+      "recipient_subject": "Aglaea",
+      "recipient_answers": [
+        "Charites"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Enyo",
+      "donor_answers": [
+        "Olympus"
+      ],
+      "recipient_subject": "Charon",
+      "recipient_answers": [
+        "Greek underworld",
+        "underworld"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Nike",
+      "donor_answers": [
+        "victory"
+      ],
+      "recipient_subject": "Harmonia",
+      "recipient_answers": [
+        "harmony"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Amphitrite",
+      "donor_answers": [
+        "Nereus"
+      ],
+      "recipient_subject": "Apollo",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Lachesis",
+      "donor_answers": [
+        "Nyx",
+        "Themis"
+      ],
+      "recipient_subject": "Aeolus",
+      "recipient_answers": [
+        "Arne"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Eos",
+      "donor_answers": [
+        "sky",
+        "Aeaea"
+      ],
+      "recipient_subject": "Persephone",
+      "recipient_answers": [
+        "Hades"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Hymen",
+      "donor_answers": [
+        "marriage"
+      ],
+      "recipient_subject": "Hephaestus",
+      "recipient_answers": [
+        "fire",
+        "volcano"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Adonis",
+      "donor_answers": [
+        "Theias",
+        "Cinyras"
+      ],
+      "recipient_subject": "Lachesis",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Eileithyia",
+      "donor_answers": [
+        "Hera"
+      ],
+      "recipient_subject": "Persephone",
+      "recipient_answers": [
+        "Demeter",
+        "Styx"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Euphrosyne",
+      "donor_answers": [
+        "Charites"
+      ],
+      "recipient_subject": "Agdistis",
+      "recipient_answers": [
+        "Roman mythology",
+        "mythology",
+        "Hittite mythology"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Hermes",
+      "donor_answers": [
+        "trade",
+        "thief"
+      ],
+      "recipient_subject": "Freyr",
+      "recipient_answers": [
+        "weather",
+        "wealth"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Plutus",
+      "donor_answers": [
+        "Iasion"
+      ],
+      "recipient_subject": "Apollo",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Hypnos",
+      "donor_answers": [
+        "Nyx"
+      ],
+      "recipient_subject": "Hades",
+      "recipient_answers": [
+        "Rhea"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Bennu",
+      "donor_answers": [
+        "religion of ancient Egypt",
+        "Egypt"
+      ],
+      "recipient_subject": "Pasithea",
+      "recipient_answers": [
+        "Charites"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Charon",
+      "donor_answers": [
+        "Greek underworld",
+        "underworld"
+      ],
+      "recipient_subject": "Apollo",
+      "recipient_answers": [
+        "Olympus"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Eos",
+      "donor_answers": [
+        "red sky at morning",
+        "morning",
+        "dawn"
+      ],
+      "recipient_subject": "Taweret",
+      "recipient_answers": [
+        "childbirth",
+        "fertility"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Harmonia",
+      "donor_answers": [
+        "Ares"
+      ],
+      "recipient_subject": "Athena",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Hymen",
+      "donor_answers": [
+        "Aphrodite",
+        "Clio"
+      ],
+      "recipient_subject": "Pasithea",
+      "recipient_answers": [
+        "Hera",
+        "Eurynome"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Harpocrates",
+      "donor_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ],
+      "recipient_subject": "Zeus",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Charon",
+      "donor_answers": [
+        "Greek underworld",
+        "underworld"
+      ],
+      "recipient_subject": "Aphrodite",
+      "recipient_answers": [
+        "Olympus"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Bia",
+      "donor_answers": [
+        "violence"
+      ],
+      "recipient_subject": "Tyr",
+      "recipient_answers": [
+        "war",
+        "justice"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Morpheus",
+      "donor_answers": [
+        "Hypnos"
+      ],
+      "recipient_subject": "Pandia",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Selene",
+      "donor_answers": [
+        "Theia",
+        "Basileia"
+      ],
+      "recipient_subject": "Hestia",
+      "recipient_answers": [
+        "Rhea"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Hygieia",
+      "donor_answers": [
+        "Greek mythology",
+        "mythology"
+      ],
+      "recipient_subject": "Hephaestus",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Athena",
+      "donor_answers": [
+        "Olympus"
+      ],
+      "recipient_subject": "Charon",
+      "recipient_answers": [
+        "Greek underworld",
+        "underworld"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Selene",
+      "donor_answers": [
+        "Moon"
+      ],
+      "recipient_subject": "Nyx",
+      "recipient_answers": [
+        "night"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Enipeus",
+      "donor_answers": [
+        "Oceanus"
+      ],
+      "recipient_subject": "Hera",
+      "recipient_answers": [
+        "Cronus"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Zeus",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Euphrosyne",
+      "recipient_answers": [
+        "Charites"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Athena",
+      "donor_answers": [
+        "Olympus"
+      ],
+      "recipient_subject": "Eos",
+      "recipient_answers": [
+        "sky",
+        "Aeaea"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Mercury",
+      "donor_answers": [
+        "herald",
+        "theft"
+      ],
+      "recipient_subject": "Janus",
+      "recipient_answers": [
+        "time",
+        "gate"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Hestia",
+      "donor_answers": [
+        "Cronus"
+      ],
+      "recipient_subject": "Eos",
+      "recipient_answers": [
+        "Hyperion"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Deimos",
+      "donor_answers": [
+        "Aphrodite"
+      ],
+      "recipient_subject": "Aglaea",
+      "recipient_answers": [
+        "Eurynome"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Hera",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "God the Father",
+      "recipient_answers": [
+        "God in Christianity",
+        "Christianity",
+        "Holy Trinity",
+        "Trinity"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Charon",
+      "donor_answers": [
+        "Greek underworld",
+        "underworld"
+      ],
+      "recipient_subject": "Enyo",
+      "recipient_answers": [
+        "Olympus"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Bragi",
+      "donor_answers": [
+        "poetry"
+      ],
+      "recipient_subject": "Victoria",
+      "recipient_answers": [
+        "victory"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Anteros",
+      "donor_answers": [
+        "Aphrodite"
+      ],
+      "recipient_subject": "Adonis",
+      "recipient_answers": [
+        "Myrrha",
+        "Alphesiboea"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Aphrodite",
+      "donor_answers": [
+        "Olympus"
+      ],
+      "recipient_subject": "Persephone",
+      "recipient_answers": [
+        "Hades"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Aphrodite",
+      "donor_answers": [
+        "love",
+        "beauty"
+      ],
+      "recipient_subject": "Morpheus",
+      "recipient_answers": [
+        "dream"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Moros",
+      "donor_answers": [
+        "Erebos"
+      ],
+      "recipient_subject": "Anshar",
+      "recipient_answers": [
+        "Lahmu"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Panacea",
+      "donor_answers": [
+        "Epione"
+      ],
+      "recipient_subject": "Kratos",
+      "recipient_answers": [
+        "Styx"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Hestia",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Harpocrates",
+      "recipient_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Mnemosyne",
+      "donor_answers": [
+        "memory"
+      ],
+      "recipient_subject": "Aurora",
+      "recipient_answers": [
+        "dawn"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Deimos",
+      "donor_answers": [
+        "Ares"
+      ],
+      "recipient_subject": "Momus",
+      "recipient_answers": [
+        "Erebos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Nike",
+      "donor_answers": [
+        "Styx"
+      ],
+      "recipient_subject": "Aristaeus",
+      "recipient_answers": [
+        "Cyrene"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Demeter",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Sa\u1e43j\u00f1\u0101",
+      "recipient_answers": [
+        "Goddesses of Songkran",
+        "Songkran"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Enki",
+      "donor_answers": [
+        "Eridu"
+      ],
+      "recipient_subject": "Hypnos",
+      "recipient_answers": [
+        "sleep"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Nike",
+      "donor_answers": [
+        "Pallas"
+      ],
+      "recipient_subject": "Himavat",
+      "recipient_answers": [
+        "Brahma"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Momus",
+      "donor_answers": [
+        "Nyx"
+      ],
+      "recipient_subject": "Hygieia",
+      "recipient_answers": [
+        "Epione"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "God the Father",
+      "donor_answers": [
+        "God in Christianity",
+        "Christianity",
+        "Holy Trinity",
+        "Trinity"
+      ],
+      "recipient_subject": "Lachesis",
+      "recipient_answers": [
+        "Moirai"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Samantabhadra",
+      "donor_answers": [
+        "morality"
+      ],
+      "recipient_subject": "Balarama",
+      "recipient_answers": [
+        "agriculture"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Nike",
+      "donor_answers": [
+        "Pallas"
+      ],
+      "recipient_subject": "Morpheus",
+      "recipient_answers": [
+        "Hypnos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Iris",
+      "donor_answers": [
+        "Electra"
+      ],
+      "recipient_subject": "Pandia",
+      "recipient_answers": [
+        "Selene"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Ares",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Pasithea",
+      "recipient_answers": [
+        "Charites"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Circe",
+      "donor_answers": [
+        "Aeaea"
+      ],
+      "recipient_subject": "Persephone",
+      "recipient_answers": [
+        "Hades"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Horus",
+      "donor_answers": [
+        "sky",
+        "kingship"
+      ],
+      "recipient_subject": "Aphrodite",
+      "recipient_answers": [
+        "love",
+        "beauty"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Hestia",
+      "donor_answers": [
+        "Rhea"
+      ],
+      "recipient_subject": "Phobetor",
+      "recipient_answers": [
+        "Nyx"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Aphrodite",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Dike",
+      "recipient_answers": [
+        "Horae"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Nyx",
+      "donor_answers": [
+        "night"
+      ],
+      "recipient_subject": "Balarama",
+      "recipient_answers": [
+        "agriculture"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Phobos",
+      "donor_answers": [
+        "Ares"
+      ],
+      "recipient_subject": "Aglaea",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Harmonia",
+      "donor_answers": [
+        "Aphrodite"
+      ],
+      "recipient_subject": "Selene",
+      "recipient_answers": [
+        "Theia",
+        "Basileia"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Demeter",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Euphrosyne",
+      "recipient_answers": [
+        "Charites"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Nike",
+      "donor_answers": [
+        "victory"
+      ],
+      "recipient_subject": "Nekhbet",
+      "recipient_answers": [
+        "Upper Egypt",
+        "Egypt"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Hymen",
+      "donor_answers": [
+        "Apollo",
+        "Dionysus"
+      ],
+      "recipient_subject": "Panacea",
+      "recipient_answers": [
+        "Asclepius"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Sobek",
+      "donor_answers": [
+        "Neith"
+      ],
+      "recipient_subject": "Atropos",
+      "recipient_answers": [
+        "Nyx",
+        "Themis"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Clotho",
+      "donor_answers": [
+        "Moirai"
+      ],
+      "recipient_subject": "Apollo",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians",
+        "Dii Consentes",
+        "Consentes"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Circe",
+      "donor_answers": [
+        "Aeaea"
+      ],
+      "recipient_subject": "Enyo",
+      "recipient_answers": [
+        "Olympus"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Harmonia",
+      "donor_answers": [
+        "harmony"
+      ],
+      "recipient_subject": "Victoria",
+      "recipient_answers": [
+        "victory"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Persephone",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Phanes",
+      "recipient_answers": [
+        "Hydros"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Despoina",
+      "donor_answers": [
+        "Demeter"
+      ],
+      "recipient_subject": "Amphitrite",
+      "recipient_answers": [
+        "Doris"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Bennu",
+      "donor_answers": [
+        "religion of ancient Egypt",
+        "Egypt"
+      ],
+      "recipient_subject": "Lachesis",
+      "recipient_answers": [
+        "Moirai"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Persephone",
+      "donor_answers": [
+        "Hades"
+      ],
+      "recipient_subject": "Circe",
+      "recipient_answers": [
+        "Aeaea"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Seth",
+      "donor_answers": [
+        "chaos"
+      ],
+      "recipient_subject": "Ska\u00f0i",
+      "recipient_answers": [
+        "hunting",
+        "archery"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Hephaestus",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Harmonia",
+      "recipient_answers": [
+        "Ares"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Eirene",
+      "donor_answers": [
+        "Themis"
+      ],
+      "recipient_subject": "Deimos",
+      "recipient_answers": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Amphitrite",
+      "donor_answers": [
+        "Nereids",
+        "Oceanids"
+      ],
+      "recipient_subject": "Enyo",
+      "recipient_answers": [
+        "Greek mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Circe",
+      "donor_answers": [
+        "Aeaea"
+      ],
+      "recipient_subject": "Athena",
+      "recipient_answers": [
+        "Olympus"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Tyr",
+      "donor_answers": [
+        "war",
+        "justice"
+      ],
+      "recipient_subject": "Ceres",
+      "recipient_answers": [
+        "agriculture",
+        "fertility"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Hebe",
+      "donor_answers": [
+        "Hera"
+      ],
+      "recipient_subject": "Zagreus",
+      "recipient_answers": [
+        "Persephone"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "God the Father",
+      "donor_answers": [
+        "God in Christianity",
+        "Christianity",
+        "Holy Trinity",
+        "Trinity"
+      ],
+      "recipient_subject": "Harpocrates",
+      "recipient_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Aphrodite",
+      "donor_answers": [
+        "Olympus"
+      ],
+      "recipient_subject": "Eos",
+      "recipient_answers": [
+        "sky",
+        "Aeaea"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Bh\u0101rat M\u0101t\u0101",
+      "donor_answers": [
+        "India"
+      ],
+      "recipient_subject": "Inari",
+      "recipient_answers": [
+        "rice farming",
+        "farming"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Athena",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Zeus",
+      "recipient_answers": [
+        "Cronus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Eunomia",
+      "donor_answers": [
+        "Themis"
+      ],
+      "recipient_subject": "Plutus",
+      "recipient_answers": [
+        "Demeter"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Amphitrite",
+      "donor_answers": [
+        "Nereids",
+        "Oceanids"
+      ],
+      "recipient_subject": "Clotho",
+      "recipient_answers": [
+        "Moirai"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Apollo",
+      "donor_answers": [
+        "Olympus"
+      ],
+      "recipient_subject": "Circe",
+      "recipient_answers": [
+        "Aeaea"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Mercury",
+      "donor_answers": [
+        "herald",
+        "theft"
+      ],
+      "recipient_subject": "Freyr",
+      "recipient_answers": [
+        "weather",
+        "wealth"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Hypnos",
+      "donor_answers": [
+        "Erebos"
+      ],
+      "recipient_subject": "Hesperus",
+      "recipient_answers": [
+        "Astraeus",
+        "Cephalus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Eileithyia",
+      "donor_answers": [
+        "Hera"
+      ],
+      "recipient_subject": "Thanatos",
+      "recipient_answers": [
+        "Nyx"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Pasithea",
+      "donor_answers": [
+        "Charites"
+      ],
+      "recipient_subject": "Harpocrates",
+      "recipient_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Persephone",
+      "donor_answers": [
+        "Hades"
+      ],
+      "recipient_subject": "Athena",
+      "recipient_answers": [
+        "Olympus"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Huitzilopochtli",
+      "donor_answers": [
+        "war",
+        "lightning"
+      ],
+      "recipient_subject": "Nemesis",
+      "recipient_answers": [
+        "punishment"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Aeolus",
+      "donor_answers": [
+        "Poseidon",
+        "Hippotes"
+      ],
+      "recipient_subject": "Apollo",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Thalia",
+      "donor_answers": [
+        "Charites"
+      ],
+      "recipient_subject": "Enyo",
+      "recipient_answers": [
+        "Greek mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Helios",
+      "donor_answers": [
+        "Sun"
+      ],
+      "recipient_subject": "Bacchus",
+      "recipient_answers": [
+        "wine",
+        "winemaking"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Apollo",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Deimos",
+      "recipient_answers": [
+        "Ares"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Asclepius",
+      "donor_answers": [
+        "Coronis",
+        "Arsinoe"
+      ],
+      "recipient_subject": "Helios",
+      "recipient_answers": [
+        "Theia"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Zeus",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Cybele",
+      "recipient_answers": [
+        "Greek mythology",
+        "mythology",
+        "ancient Roman religion",
+        "religion"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Hestia",
+      "donor_answers": [
+        "fire",
+        "cooking"
+      ],
+      "recipient_subject": "M\u00edmir",
+      "recipient_answers": [
+        "wisdom"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Atropos",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Amphitrite",
+      "recipient_answers": [
+        "Nereus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Phosphorus",
+      "donor_answers": [
+        "Eos"
+      ],
+      "recipient_subject": "Hemera",
+      "recipient_answers": [
+        "Nyx"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Artemis",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Serapis",
+      "recipient_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Persephone",
+      "donor_answers": [
+        "Hades"
+      ],
+      "recipient_subject": "Charon",
+      "recipient_answers": [
+        "Greek underworld",
+        "underworld"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Ceres",
+      "donor_answers": [
+        "agriculture",
+        "fertility"
+      ],
+      "recipient_subject": "Pontus",
+      "recipient_answers": [
+        "Mediterranean Sea"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Coronis",
+      "donor_answers": [
+        "Phlegyas"
+      ],
+      "recipient_subject": "Adonis",
+      "recipient_answers": [
+        "Theias",
+        "Cinyras"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Zelus",
+      "donor_answers": [
+        "Styx"
+      ],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": [
+        "Rhea"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Kumari",
+      "donor_answers": [
+        "Hinduism"
+      ],
+      "recipient_subject": "Hera",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Aphrodite",
+      "donor_answers": [
+        "Olympus"
+      ],
+      "recipient_subject": "Circe",
+      "recipient_answers": [
+        "Aeaea"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Taweret",
+      "donor_answers": [
+        "childbirth",
+        "fertility"
+      ],
+      "recipient_subject": "Guan Yin",
+      "recipient_answers": [
+        "mercy"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Kratos",
+      "donor_answers": [
+        "Pallas"
+      ],
+      "recipient_subject": "Hemera",
+      "recipient_answers": [
+        "Erebos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Lyssa",
+      "donor_answers": [
+        "Nyx"
+      ],
+      "recipient_subject": "Despoina",
+      "recipient_answers": [
+        "Demeter"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Huitzilopochtli",
+      "donor_answers": [
+        "war",
+        "lightning"
+      ],
+      "recipient_subject": "Inari",
+      "recipient_answers": [
+        "rice farming",
+        "farming"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Bia",
+      "donor_answers": [
+        "Styx"
+      ],
+      "recipient_subject": "Eirene",
+      "recipient_answers": [
+        "Themis"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Athena",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Cybele",
+      "recipient_answers": [
+        "Greek mythology",
+        "mythology",
+        "ancient Roman religion",
+        "religion"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Persephone",
+      "donor_answers": [
+        "Hades"
+      ],
+      "recipient_subject": "Aphrodite",
+      "recipient_answers": [
+        "Olympus"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Saraswati",
+      "donor_answers": [
+        "music",
+        "art"
+      ],
+      "recipient_subject": "Hephaestus",
+      "recipient_answers": [
+        "fire",
+        "volcano"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Athena",
+      "donor_answers": [
+        "Metis",
+        "Coryphe"
+      ],
+      "recipient_subject": "Nezha",
+      "recipient_answers": [
+        "Lady Yin"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Demeter",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Pasithea",
+      "recipient_answers": [
+        "Charites"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Aphrodite",
+      "donor_answers": [
+        "love",
+        "beauty"
+      ],
+      "recipient_subject": "Forseti",
+      "recipient_answers": [
+        "peace",
+        "truth"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Pandia",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Zeus",
+      "recipient_answers": [
+        "Cronus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Hestia",
+      "donor_answers": [
+        "Rhea"
+      ],
+      "recipient_subject": "Morpheus",
+      "recipient_answers": [
+        "Nyx",
+        "Aglaea"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Thalia",
+      "donor_answers": [
+        "Charites"
+      ],
+      "recipient_subject": "Hestia",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Charon",
+      "donor_answers": [
+        "Greek underworld",
+        "underworld"
+      ],
+      "recipient_subject": "Athena",
+      "recipient_answers": [
+        "Olympus"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Inachus",
+      "donor_answers": [
+        "Inachos"
+      ],
+      "recipient_subject": "Ma\u00f1ju\u015br\u012b",
+      "recipient_answers": [
+        "wisdom"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Nike",
+      "donor_answers": [
+        "Pallas"
+      ],
+      "recipient_subject": "Despoina",
+      "recipient_answers": [
+        "Poseidon"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Zeus",
+      "donor_answers": [
+        "Rhea"
+      ],
+      "recipient_subject": "Morpheus",
+      "recipient_answers": [
+        "Nyx",
+        "Aglaea"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Guan Yin",
+      "donor_answers": [
+        "mercy"
+      ],
+      "recipient_subject": "Inari",
+      "recipient_answers": [
+        "rice farming",
+        "farming"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Zelus",
+      "donor_answers": [
+        "Pallas"
+      ],
+      "recipient_subject": "Deimos",
+      "recipient_answers": [
+        "Ares"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Elpis",
+      "donor_answers": [
+        "Nyx"
+      ],
+      "recipient_subject": "Euphrosyne",
+      "recipient_answers": [
+        "Eurynome"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Sobek",
+      "donor_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ],
+      "recipient_subject": "Apollo",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians",
+        "Dii Consentes",
+        "Consentes"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Samantabhadra",
+      "donor_answers": [
+        "morality"
+      ],
+      "recipient_subject": "Terra",
+      "recipient_answers": [
+        "Earth",
+        "Earth's surface",
+        "surface"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Harmonia",
+      "donor_answers": [
+        "Ares"
+      ],
+      "recipient_subject": "Nike",
+      "recipient_answers": [
+        "Pallas"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Eirene",
+      "donor_answers": [
+        "Themis"
+      ],
+      "recipient_subject": "M\u0101ui",
+      "recipient_answers": [
+        "Hina"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Pasithea",
+      "donor_answers": [
+        "Charites"
+      ],
+      "recipient_subject": "Hera",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Cybele",
+      "donor_answers": [
+        "nature"
+      ],
+      "recipient_subject": "Asopus",
+      "recipient_answers": [
+        "Asopos"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Hecate",
+      "donor_answers": [
+        "Zeus",
+        "Perses"
+      ],
+      "recipient_subject": "Anshar",
+      "recipient_answers": [
+        "Lahmu"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Moros",
+      "donor_answers": [
+        "Nyx"
+      ],
+      "recipient_subject": "Circe",
+      "recipient_answers": [
+        "Hecate",
+        "Perse"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Sa\u1e43j\u00f1\u0101",
+      "donor_answers": [
+        "Goddesses of Songkran",
+        "Songkran"
+      ],
+      "recipient_subject": "Demeter",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Ska\u00f0i",
+      "donor_answers": [
+        "hunting",
+        "archery"
+      ],
+      "recipient_subject": "Eirene",
+      "recipient_answers": [
+        "peace"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Baal",
+      "donor_answers": [
+        "Dagon",
+        "El"
+      ],
+      "recipient_subject": "Astraea",
+      "recipient_answers": [
+        "Zeus",
+        "Astraeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Poseidon",
+      "donor_answers": [
+        "Rhea"
+      ],
+      "recipient_subject": "Apollo",
+      "recipient_answers": [
+        "Leto"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Apollo",
+      "donor_answers": [
+        "Olympus"
+      ],
+      "recipient_subject": "Eos",
+      "recipient_answers": [
+        "sky",
+        "Aeaea"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Selene",
+      "donor_answers": [
+        "Moon"
+      ],
+      "recipient_subject": "Adonis",
+      "recipient_answers": [
+        "beauty",
+        "hunting"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Eros",
+      "donor_answers": [
+        "Ares",
+        "Chaos"
+      ],
+      "recipient_subject": "Plutus",
+      "recipient_answers": [
+        "Iasion"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Selene",
+      "donor_answers": [
+        "Theia",
+        "Basileia"
+      ],
+      "recipient_subject": "Hesperus",
+      "recipient_answers": [
+        "Eos"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Serapis",
+      "donor_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ],
+      "recipient_subject": "God the Father",
+      "recipient_answers": [
+        "God in Christianity",
+        "Christianity",
+        "Holy Trinity",
+        "Trinity"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Tyr",
+      "donor_answers": [
+        "war",
+        "justice"
+      ],
+      "recipient_subject": "Venus",
+      "recipient_answers": [
+        "love",
+        "spring"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Hymen",
+      "donor_answers": [
+        "Apollo",
+        "Dionysus"
+      ],
+      "recipient_subject": "Artemis",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Phobetor",
+      "donor_answers": [
+        "Nyx"
+      ],
+      "recipient_subject": "M\u0101ui",
+      "recipient_answers": [
+        "Hina"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "God the Father",
+      "donor_answers": [
+        "God in Christianity",
+        "Christianity",
+        "Holy Trinity",
+        "Trinity"
+      ],
+      "recipient_subject": "Sobek",
+      "recipient_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Uranus",
+      "donor_answers": [
+        "sky"
+      ],
+      "recipient_subject": "Metis",
+      "recipient_answers": [
+        "wisdom"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Hades",
+      "donor_answers": [
+        "Cronus"
+      ],
+      "recipient_subject": "Anteros",
+      "recipient_answers": [
+        "Ares"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Eirene",
+      "donor_answers": [
+        "Themis"
+      ],
+      "recipient_subject": "Plutus",
+      "recipient_answers": [
+        "Demeter"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Persephone",
+      "donor_answers": [
+        "Hades"
+      ],
+      "recipient_subject": "Eos",
+      "recipient_answers": [
+        "sky",
+        "Aeaea"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Victoria",
+      "donor_answers": [
+        "victory"
+      ],
+      "recipient_subject": "Thanatos",
+      "recipient_answers": [
+        "death"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Thanatos",
+      "donor_answers": [
+        "Erebos"
+      ],
+      "recipient_subject": "Helios",
+      "recipient_answers": [
+        "Hyperion"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "M\u0101ui",
+      "donor_answers": [
+        "Hina"
+      ],
+      "recipient_subject": "Phobos",
+      "recipient_answers": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Harpocrates",
+      "donor_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ],
+      "recipient_subject": "Euphrosyne",
+      "recipient_answers": [
+        "Charites"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Kek",
+      "donor_answers": [
+        "darkness"
+      ],
+      "recipient_subject": "Eirene",
+      "recipient_answers": [
+        "peace"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Zelus",
+      "donor_answers": [
+        "Styx"
+      ],
+      "recipient_subject": "Eos",
+      "recipient_answers": [
+        "Theia"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Clotho",
+      "donor_answers": [
+        "Moirai"
+      ],
+      "recipient_subject": "Hera",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Atropos",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Hemera",
+      "recipient_answers": [
+        "Erebos"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Hermaphroditus",
+      "donor_answers": [
+        "Erotes"
+      ],
+      "recipient_subject": "Eirene",
+      "recipient_answers": [
+        "Horae"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Vesta",
+      "donor_answers": [
+        "home",
+        "family"
+      ],
+      "recipient_subject": "Maat",
+      "recipient_answers": [
+        "justice"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Hera",
+      "donor_answers": [
+        "Rhea"
+      ],
+      "recipient_subject": "Iris",
+      "recipient_answers": [
+        "Electra"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Hermaphroditus",
+      "donor_answers": [
+        "Erotes"
+      ],
+      "recipient_subject": "Serapis",
+      "recipient_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Loki",
+      "donor_answers": [
+        "deception",
+        "mischief"
+      ],
+      "recipient_subject": "Eos",
+      "recipient_answers": [
+        "red sky at morning",
+        "morning",
+        "dawn"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Eros",
+      "donor_answers": [
+        "Ares",
+        "Chaos"
+      ],
+      "recipient_subject": "Sobek",
+      "recipient_answers": [
+        "Seth"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Bia",
+      "donor_answers": [
+        "Styx"
+      ],
+      "recipient_subject": "Echidna",
+      "recipient_answers": [
+        "Gaia"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Bia",
+      "donor_answers": [
+        "violence"
+      ],
+      "recipient_subject": "Tanit",
+      "recipient_answers": [
+        "Moon",
+        "Carthage"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Euphrosyne",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": [
+        "Cronus"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Demeter",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Clotho",
+      "recipient_answers": [
+        "Moirai"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Victoria",
+      "donor_answers": [
+        "victory"
+      ],
+      "recipient_subject": "Concordia",
+      "recipient_answers": [
+        "faithfulness",
+        "homonoia"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Eirene",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Nike",
+      "recipient_answers": [
+        "Pallas"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Lyssa",
+      "donor_answers": [
+        "Nyx"
+      ],
+      "recipient_subject": "Sobek",
+      "recipient_answers": [
+        "Neith"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Cybele",
+      "donor_answers": [
+        "Greek mythology",
+        "mythology",
+        "ancient Roman religion",
+        "religion"
+      ],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Hypnos",
+      "donor_answers": [
+        "sleep"
+      ],
+      "recipient_subject": "Enki",
+      "recipient_answers": [
+        "Eridu"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Baal",
+      "donor_answers": [
+        "Dagon",
+        "El"
+      ],
+      "recipient_subject": "Sobek",
+      "recipient_answers": [
+        "Seth"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Aeolus",
+      "donor_answers": [
+        "Arne"
+      ],
+      "recipient_subject": "Aglaea",
+      "recipient_answers": [
+        "Eurynome"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "God the Father",
+      "donor_answers": [
+        "God in Christianity",
+        "Christianity",
+        "Holy Trinity",
+        "Trinity"
+      ],
+      "recipient_subject": "Enyo",
+      "recipient_answers": [
+        "Greek mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Circe",
+      "donor_answers": [
+        "Aeaea"
+      ],
+      "recipient_subject": "Apollo",
+      "recipient_answers": [
+        "Olympus"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Hermes",
+      "donor_answers": [
+        "trade",
+        "thief"
+      ],
+      "recipient_subject": "Seth",
+      "recipient_answers": [
+        "chaos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Phobetor",
+      "donor_answers": [
+        "Nyx"
+      ],
+      "recipient_subject": "Plutus",
+      "recipient_answers": [
+        "Demeter"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Harpocrates",
+      "donor_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ],
+      "recipient_subject": "Hermaphroditus",
+      "recipient_answers": [
+        "Erotes"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Inachus",
+      "donor_answers": [
+        "Inachos"
+      ],
+      "recipient_subject": "Nephthys",
+      "recipient_answers": [
+        "funeral rite",
+        "rite"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Athena",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Hymen",
+      "recipient_answers": [
+        "Apollo",
+        "Dionysus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Phantasos",
+      "donor_answers": [
+        "Nyx",
+        "Pasithea"
+      ],
+      "recipient_subject": "Dionysus",
+      "recipient_answers": [
+        "Demeter",
+        "Semele"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Clotho",
+      "donor_answers": [
+        "Moirai"
+      ],
+      "recipient_subject": "Cybele",
+      "recipient_answers": [
+        "Greek mythology",
+        "mythology",
+        "ancient Roman religion",
+        "religion"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Eileithyia",
+      "donor_answers": [
+        "childbirth"
+      ],
+      "recipient_subject": "Poseidon",
+      "recipient_answers": [
+        "sea",
+        "earthquake"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Sa\u1e43j\u00f1\u0101",
+      "donor_answers": [
+        "Brahm\u0101",
+        "Tvastar"
+      ],
+      "recipient_subject": "Dike",
+      "recipient_answers": [
+        "Zeus",
+        "Nomos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Artemis",
+      "donor_answers": [
+        "Leto"
+      ],
+      "recipient_subject": "Nezha",
+      "recipient_answers": [
+        "Lady Yin"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Euphrosyne",
+      "donor_answers": [
+        "Charites"
+      ],
+      "recipient_subject": "Sobek",
+      "recipient_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Hygieia",
+      "donor_answers": [
+        "health"
+      ],
+      "recipient_subject": "Pachamama",
+      "recipient_answers": [
+        "fertility"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Sa\u1e43j\u00f1\u0101",
+      "donor_answers": [
+        "Brahm\u0101",
+        "Tvastar"
+      ],
+      "recipient_subject": "Hermaphroditus",
+      "recipient_answers": [
+        "Hermes"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Eris",
+      "donor_answers": [
+        "Nyx"
+      ],
+      "recipient_subject": "Hebe",
+      "recipient_answers": [
+        "Hera"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Hygieia",
+      "donor_answers": [
+        "Greek mythology",
+        "mythology"
+      ],
+      "recipient_subject": "Morpheus",
+      "recipient_answers": [
+        "Oneiroi"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Poseidon",
+      "donor_answers": [
+        "sea",
+        "earthquake"
+      ],
+      "recipient_subject": "Morpheus",
+      "recipient_answers": [
+        "dream"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Himeros",
+      "donor_answers": [
+        "Ares"
+      ],
+      "recipient_subject": "Dionysus",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Aglaea",
+      "donor_answers": [
+        "Eurynome"
+      ],
+      "recipient_subject": "Anshar",
+      "recipient_answers": [
+        "Lahamu"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Serapis",
+      "donor_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ],
+      "recipient_subject": "Morpheus",
+      "recipient_answers": [
+        "Oneiroi"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "M\u00edmir",
+      "donor_answers": [
+        "wisdom"
+      ],
+      "recipient_subject": "Varuna",
+      "recipient_answers": [
+        "water"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Momus",
+      "donor_answers": [
+        "Erebos"
+      ],
+      "recipient_subject": "Hygieia",
+      "recipient_answers": [
+        "Asclepius"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Plutus",
+      "donor_answers": [
+        "Demeter"
+      ],
+      "recipient_subject": "Apollo",
+      "recipient_answers": [
+        "Leto"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Zeus",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Serapis",
+      "recipient_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Abzu",
+      "donor_answers": [
+        "fresh water",
+        "water"
+      ],
+      "recipient_subject": "Hermes",
+      "recipient_answers": [
+        "trade",
+        "thief"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Persephone",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Hypnos",
+      "recipient_answers": [
+        "Erebos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Pasithea",
+      "donor_answers": [
+        "Hera",
+        "Eurynome"
+      ],
+      "recipient_subject": "Artemis",
+      "recipient_answers": [
+        "Leto"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Thalia",
+      "donor_answers": [
+        "Charites"
+      ],
+      "recipient_subject": "Cybele",
+      "recipient_answers": [
+        "Greek mythology",
+        "mythology",
+        "ancient Roman religion",
+        "religion"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Sati",
+      "donor_answers": [
+        "marriage"
+      ],
+      "recipient_subject": "Ull",
+      "recipient_answers": [
+        "hunting",
+        "archery"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Deimos",
+      "donor_answers": [
+        "Ares"
+      ],
+      "recipient_subject": "Eos",
+      "recipient_answers": [
+        "Hyperion"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Hymen",
+      "donor_answers": [
+        "Aphrodite",
+        "Clio"
+      ],
+      "recipient_subject": "Thalia",
+      "recipient_answers": [
+        "Eurynome"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Dionysus",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Eirene",
+      "recipient_answers": [
+        "Horae"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Selene",
+      "donor_answers": [
+        "Moon"
+      ],
+      "recipient_subject": "Harmonia",
+      "recipient_answers": [
+        "harmony"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Iris",
+      "donor_answers": [
+        "Thaumas"
+      ],
+      "recipient_subject": "Helios",
+      "recipient_answers": [
+        "Hyperion"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Panacea",
+      "donor_answers": [
+        "Epione"
+      ],
+      "recipient_subject": "Thalia",
+      "recipient_answers": [
+        "Eurynome"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Artemis",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Lachesis",
+      "recipient_answers": [
+        "Moirai"
+      ]
+    },
+    {
+      "relation": "myth_residence",
+      "template": "In mythology, the dwelling or realm of {subject} is",
+      "donor_subject": "Enyo",
+      "donor_answers": [
+        "Olympus"
+      ],
+      "recipient_subject": "Persephone",
+      "recipient_answers": [
+        "Hades"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Helios",
+      "donor_answers": [
+        "Sun"
+      ],
+      "recipient_subject": "Pontus",
+      "recipient_answers": [
+        "Mediterranean Sea"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Anteros",
+      "donor_answers": [
+        "Ares"
+      ],
+      "recipient_subject": "Eirene",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Eos",
+      "donor_answers": [
+        "Theia"
+      ],
+      "recipient_subject": "Hymen",
+      "recipient_answers": [
+        "Aphrodite",
+        "Clio"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Atropos",
+      "donor_answers": [
+        "Moirai"
+      ],
+      "recipient_subject": "Thalia",
+      "recipient_answers": [
+        "Charites"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Aurora",
+      "donor_answers": [
+        "dawn"
+      ],
+      "recipient_subject": "Tanit",
+      "recipient_answers": [
+        "Moon",
+        "Carthage"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Harmonia",
+      "donor_answers": [
+        "Aphrodite"
+      ],
+      "recipient_subject": "Persephone",
+      "recipient_answers": [
+        "Demeter",
+        "Styx"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Athena",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Hygieia",
+      "recipient_answers": [
+        "Greek mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Adonis",
+      "donor_answers": [
+        "beauty",
+        "hunting"
+      ],
+      "recipient_subject": "Vesta",
+      "recipient_answers": [
+        "home",
+        "family"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Phantasos",
+      "donor_answers": [
+        "Erebos",
+        "Hypnos"
+      ],
+      "recipient_subject": "Zeus",
+      "recipient_answers": [
+        "Cronus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Anshar",
+      "donor_answers": [
+        "Lahamu"
+      ],
+      "recipient_subject": "Nezha",
+      "recipient_answers": [
+        "Lady Yin"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Aphrodite",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Lachesis",
+      "recipient_answers": [
+        "Moirai"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Phobos",
+      "donor_answers": [
+        "fear"
+      ],
+      "recipient_subject": "Victoria",
+      "recipient_answers": [
+        "victory"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Lyssa",
+      "donor_answers": [
+        "Nyx"
+      ],
+      "recipient_subject": "Pandia",
+      "recipient_answers": [
+        "Selene"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "K\u1e63itigarbha",
+      "donor_answers": [
+        "filial piety",
+        "piety"
+      ],
+      "recipient_subject": "Nephthys",
+      "recipient_answers": [
+        "funeral rite",
+        "rite"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Hebe",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Phobos",
+      "recipient_answers": [
+        "Ares"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Aglaea",
+      "donor_answers": [
+        "Eurynome"
+      ],
+      "recipient_subject": "Pan",
+      "recipient_answers": [
+        "Callisto",
+        "Penelope"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Hygieia",
+      "donor_answers": [
+        "Greek mythology",
+        "mythology"
+      ],
+      "recipient_subject": "Bennu",
+      "recipient_answers": [
+        "religion of ancient Egypt",
+        "Egypt"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Bacchus",
+      "donor_answers": [
+        "wine",
+        "winemaking"
+      ],
+      "recipient_subject": "Athena",
+      "recipient_answers": [
+        "war",
+        "wisdom"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Enipeus",
+      "donor_answers": [
+        "Oceanus"
+      ],
+      "recipient_subject": "Phobos",
+      "recipient_answers": [
+        "Ares"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Clotho",
+      "donor_answers": [
+        "Nyx",
+        "Themis"
+      ],
+      "recipient_subject": "Sobek",
+      "recipient_answers": [
+        "Neith"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Aurora",
+      "donor_answers": [
+        "dawn"
+      ],
+      "recipient_subject": "Baal",
+      "recipient_answers": [
+        "storm"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Asclepius",
+      "donor_answers": [
+        "Apollo"
+      ],
+      "recipient_subject": "Phantasos",
+      "recipient_answers": [
+        "Erebos",
+        "Hypnos"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Enyo",
+      "donor_answers": [
+        "Greek mythology",
+        "mythology"
+      ],
+      "recipient_subject": "God the Father",
+      "recipient_answers": [
+        "God in Christianity",
+        "Christianity",
+        "Holy Trinity",
+        "Trinity"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Eros",
+      "donor_answers": [
+        "Ares",
+        "Chaos"
+      ],
+      "recipient_subject": "Hemera",
+      "recipient_answers": [
+        "Erebos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Plutus",
+      "donor_answers": [
+        "Demeter"
+      ],
+      "recipient_subject": "Eos",
+      "recipient_answers": [
+        "Theia"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "God the Father",
+      "donor_answers": [
+        "God in Christianity",
+        "Christianity",
+        "Holy Trinity",
+        "Trinity"
+      ],
+      "recipient_subject": "Hera",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "K\u1e63itigarbha",
+      "donor_answers": [
+        "filial piety",
+        "piety"
+      ],
+      "recipient_subject": "Hymen",
+      "recipient_answers": [
+        "marriage"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Charon",
+      "donor_answers": [
+        "Erebos"
+      ],
+      "recipient_subject": "Hymen",
+      "recipient_answers": [
+        "Apollo",
+        "Dionysus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Despoina",
+      "donor_answers": [
+        "Demeter"
+      ],
+      "recipient_subject": "Iris",
+      "recipient_answers": [
+        "Electra"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Hermaphroditus",
+      "donor_answers": [
+        "Erotes"
+      ],
+      "recipient_subject": "Dionysus",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Eurybia",
+      "donor_answers": [
+        "sea"
+      ],
+      "recipient_subject": "Thanatos",
+      "recipient_answers": [
+        "death"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Hestia",
+      "donor_answers": [
+        "Cronus"
+      ],
+      "recipient_subject": "Hephaestus",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Nezha",
+      "donor_answers": [
+        "Lady Yin"
+      ],
+      "recipient_subject": "Echidna",
+      "recipient_answers": [
+        "Gaia"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Aphrodite",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Bennu",
+      "recipient_answers": [
+        "religion of ancient Egypt",
+        "Egypt"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Hemera",
+      "donor_answers": [
+        "daylight",
+        "daytime"
+      ],
+      "recipient_subject": "Dike",
+      "recipient_answers": [
+        "justice"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Thalia",
+      "donor_answers": [
+        "Eurynome"
+      ],
+      "recipient_subject": "Iris",
+      "recipient_answers": [
+        "Electra"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Hermaphroditus",
+      "donor_answers": [
+        "Erotes"
+      ],
+      "recipient_subject": "Hygieia",
+      "recipient_answers": [
+        "Greek mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Adonis",
+      "donor_answers": [
+        "beauty",
+        "hunting"
+      ],
+      "recipient_subject": "Mercury",
+      "recipient_answers": [
+        "herald",
+        "theft"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Nemesis",
+      "donor_answers": [
+        "Erebos",
+        "Oceanus"
+      ],
+      "recipient_subject": "Pan",
+      "recipient_answers": [
+        "Hermes"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Hebe",
+      "donor_answers": [
+        "Hera"
+      ],
+      "recipient_subject": "Artemis",
+      "recipient_answers": [
+        "Leto"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Atropos",
+      "donor_answers": [
+        "Moirai"
+      ],
+      "recipient_subject": "Zeus",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Juno",
+      "donor_answers": [
+        "marriage",
+        "sovereignty"
+      ],
+      "recipient_subject": "Mars",
+      "recipient_answers": [
+        "war",
+        "agriculture"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Eos",
+      "donor_answers": [
+        "Hyperion"
+      ],
+      "recipient_subject": "Thanatos",
+      "recipient_answers": [
+        "Erebos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Helios",
+      "donor_answers": [
+        "Theia"
+      ],
+      "recipient_subject": "Pan",
+      "recipient_answers": [
+        "Callisto",
+        "Penelope"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Hephaestus",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Sobek",
+      "recipient_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Aurora",
+      "donor_answers": [
+        "dawn"
+      ],
+      "recipient_subject": "Ma\u00f1ju\u015br\u012b",
+      "recipient_answers": [
+        "wisdom"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Phosphorus",
+      "donor_answers": [
+        "Cephalus"
+      ],
+      "recipient_subject": "Hebe",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Zelus",
+      "donor_answers": [
+        "Styx"
+      ],
+      "recipient_subject": "Aphrodite",
+      "recipient_answers": [
+        "Dione"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Morpheus",
+      "donor_answers": [
+        "dream"
+      ],
+      "recipient_subject": "Horus",
+      "recipient_answers": [
+        "sky",
+        "kingship"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Plutus",
+      "donor_answers": [
+        "Iasion"
+      ],
+      "recipient_subject": "Thalia",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Pasithea",
+      "donor_answers": [
+        "Charites"
+      ],
+      "recipient_subject": "Demeter",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Guan Yin",
+      "donor_answers": [
+        "mercy"
+      ],
+      "recipient_subject": "Bia",
+      "recipient_answers": [
+        "violence"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Astraea",
+      "donor_answers": [
+        "Themis",
+        "Eos"
+      ],
+      "recipient_subject": "Hypnos",
+      "recipient_answers": [
+        "Nyx"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Bragi",
+      "donor_answers": [
+        "poetry"
+      ],
+      "recipient_subject": "Hecate",
+      "recipient_answers": [
+        "magic",
+        "moonlight"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Echidna",
+      "donor_answers": [
+        "Tartarus"
+      ],
+      "recipient_subject": "Amphitrite",
+      "recipient_answers": [
+        "Nereus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Pandia",
+      "donor_answers": [
+        "Selene"
+      ],
+      "recipient_subject": "Harmonia",
+      "recipient_answers": [
+        "Aphrodite"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Enki",
+      "donor_answers": [
+        "Eridu"
+      ],
+      "recipient_subject": "Baal",
+      "recipient_answers": [
+        "storm"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Sa\u1e43j\u00f1\u0101",
+      "donor_answers": [
+        "Brahm\u0101",
+        "Tvastar"
+      ],
+      "recipient_subject": "Eros",
+      "recipient_answers": [
+        "Ares",
+        "Chaos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Plutus",
+      "donor_answers": [
+        "Demeter"
+      ],
+      "recipient_subject": "Dike",
+      "recipient_answers": [
+        "Themis",
+        "Eusebia"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Sa\u1e43j\u00f1\u0101",
+      "donor_answers": [
+        "Goddesses of Songkran",
+        "Songkran"
+      ],
+      "recipient_subject": "Hephaestus",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Mnemosyne",
+      "donor_answers": [
+        "memory"
+      ],
+      "recipient_subject": "Harmonia",
+      "recipient_answers": [
+        "harmony"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Britomartis",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Zelus",
+      "recipient_answers": [
+        "Pallas"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Plutus",
+      "donor_answers": [
+        "Demeter"
+      ],
+      "recipient_subject": "Hera",
+      "recipient_answers": [
+        "Rhea"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Atropos",
+      "donor_answers": [
+        "Moirai"
+      ],
+      "recipient_subject": "Apollo",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians",
+        "Dii Consentes",
+        "Consentes"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Nemesis",
+      "donor_answers": [
+        "punishment"
+      ],
+      "recipient_subject": "Zeus",
+      "recipient_answers": [
+        "lightning",
+        "thunder"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Deimos",
+      "donor_answers": [
+        "Ares"
+      ],
+      "recipient_subject": "Persephone",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Eos",
+      "donor_answers": [
+        "Theia"
+      ],
+      "recipient_subject": "Anshar",
+      "recipient_answers": [
+        "Lahamu"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Zeus",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Hermaphroditus",
+      "recipient_answers": [
+        "Erotes"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Hymen",
+      "donor_answers": [
+        "marriage"
+      ],
+      "recipient_subject": "Ska\u00f0i",
+      "recipient_answers": [
+        "hunting",
+        "archery"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Dionysus",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Demeter",
+      "recipient_answers": [
+        "Cronus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Bia",
+      "donor_answers": [
+        "Styx"
+      ],
+      "recipient_subject": "Aglaea",
+      "recipient_answers": [
+        "Eurynome"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Hestia",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Amphitrite",
+      "recipient_answers": [
+        "Nereids",
+        "Oceanids"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Amphitrite",
+      "donor_answers": [
+        "sea"
+      ],
+      "recipient_subject": "Guan Yin",
+      "recipient_answers": [
+        "mercy"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Momus",
+      "donor_answers": [
+        "Erebos"
+      ],
+      "recipient_subject": "Eos",
+      "recipient_answers": [
+        "Hyperion"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Dike",
+      "donor_answers": [
+        "Themis",
+        "Eusebia"
+      ],
+      "recipient_subject": "Eris",
+      "recipient_answers": [
+        "Nyx"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Hemera",
+      "donor_answers": [
+        "daylight",
+        "daytime"
+      ],
+      "recipient_subject": "Harmonia",
+      "recipient_answers": [
+        "harmony"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Echidna",
+      "donor_answers": [
+        "Gaia"
+      ],
+      "recipient_subject": "Hebe",
+      "recipient_answers": [
+        "Hera"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Enyo",
+      "donor_answers": [
+        "Greek mythology",
+        "mythology"
+      ],
+      "recipient_subject": "Clotho",
+      "recipient_answers": [
+        "Moirai"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Dionysus",
+      "donor_answers": [
+        "wine",
+        "winemaking"
+      ],
+      "recipient_subject": "Demeter",
+      "recipient_answers": [
+        "agriculture",
+        "soil"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Eris",
+      "donor_answers": [
+        "Erebos"
+      ],
+      "recipient_subject": "Dionysus",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Britomartis",
+      "donor_answers": [
+        "Carme"
+      ],
+      "recipient_subject": "Pan",
+      "recipient_answers": [
+        "Callisto",
+        "Penelope"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Juno",
+      "donor_answers": [
+        "marriage",
+        "sovereignty"
+      ],
+      "recipient_subject": "Astarte",
+      "recipient_answers": [
+        "war",
+        "fertility"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Moros",
+      "donor_answers": [
+        "Erebos"
+      ],
+      "recipient_subject": "Hades",
+      "recipient_answers": [
+        "Cronus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Artemis",
+      "donor_answers": [
+        "Leto"
+      ],
+      "recipient_subject": "Hephaestus",
+      "recipient_answers": [
+        "Hera"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Dionysus",
+      "donor_answers": [
+        "wine",
+        "winemaking"
+      ],
+      "recipient_subject": "Victoria",
+      "recipient_answers": [
+        "victory"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Moros",
+      "donor_answers": [
+        "Erebos"
+      ],
+      "recipient_subject": "Adonis",
+      "recipient_answers": [
+        "Theias",
+        "Cinyras"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Aglaea",
+      "donor_answers": [
+        "Eurynome"
+      ],
+      "recipient_subject": "Hades",
+      "recipient_answers": [
+        "Rhea"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Amaterasu",
+      "donor_answers": [
+        "Sun"
+      ],
+      "recipient_subject": "Tanit",
+      "recipient_answers": [
+        "Moon",
+        "Carthage"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Hermaphroditus",
+      "donor_answers": [
+        "Hermes"
+      ],
+      "recipient_subject": "Coronis",
+      "recipient_answers": [
+        "Phlegyas"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Hecate",
+      "donor_answers": [
+        "Hera",
+        "Demeter"
+      ],
+      "recipient_subject": "Phobetor",
+      "recipient_answers": [
+        "Nyx"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Kumari",
+      "donor_answers": [
+        "Hinduism"
+      ],
+      "recipient_subject": "Amphitrite",
+      "recipient_answers": [
+        "Nereids",
+        "Oceanids"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Venus",
+      "donor_answers": [
+        "love",
+        "spring"
+      ],
+      "recipient_subject": "Ull",
+      "recipient_answers": [
+        "hunting",
+        "archery"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Thanatos",
+      "donor_answers": [
+        "Erebos"
+      ],
+      "recipient_subject": "Zagreus",
+      "recipient_answers": [
+        "Zeus",
+        "Hades"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Bia",
+      "donor_answers": [
+        "Styx"
+      ],
+      "recipient_subject": "Ares",
+      "recipient_answers": [
+        "Hera"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Amphitrite",
+      "donor_answers": [
+        "Nereids",
+        "Oceanids"
+      ],
+      "recipient_subject": "God the Father",
+      "recipient_answers": [
+        "God in Christianity",
+        "Christianity",
+        "Holy Trinity",
+        "Trinity"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Hypnos",
+      "donor_answers": [
+        "sleep"
+      ],
+      "recipient_subject": "Zeus",
+      "recipient_answers": [
+        "lightning",
+        "thunder"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Eros",
+      "donor_answers": [
+        "Ares",
+        "Chaos"
+      ],
+      "recipient_subject": "Thalia",
+      "recipient_answers": [
+        "Zeus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Helios",
+      "donor_answers": [
+        "Theia"
+      ],
+      "recipient_subject": "Lyssa",
+      "recipient_answers": [
+        "Nyx"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Sa\u1e43j\u00f1\u0101",
+      "donor_answers": [
+        "Goddesses of Songkran",
+        "Songkran"
+      ],
+      "recipient_subject": "Hestia",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Bia",
+      "donor_answers": [
+        "violence"
+      ],
+      "recipient_subject": "Hygieia",
+      "recipient_answers": [
+        "health"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Asclepius",
+      "donor_answers": [
+        "Apollo"
+      ],
+      "recipient_subject": "Eos",
+      "recipient_answers": [
+        "Hyperion"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Helios",
+      "donor_answers": [
+        "Theia"
+      ],
+      "recipient_subject": "Enipeus",
+      "recipient_answers": [
+        "Tethys"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Clotho",
+      "donor_answers": [
+        "Moirai"
+      ],
+      "recipient_subject": "Amphitrite",
+      "recipient_answers": [
+        "Nereids",
+        "Oceanids"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Aphrodite",
+      "donor_answers": [
+        "love",
+        "beauty"
+      ],
+      "recipient_subject": "Plutus",
+      "recipient_answers": [
+        "wealth"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Eris",
+      "donor_answers": [
+        "Erebos"
+      ],
+      "recipient_subject": "Echidna",
+      "recipient_answers": [
+        "Tartarus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Phobos",
+      "donor_answers": [
+        "Aphrodite"
+      ],
+      "recipient_subject": "Dike",
+      "recipient_answers": [
+        "Themis",
+        "Eusebia"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Eirene",
+      "donor_answers": [
+        "Horae"
+      ],
+      "recipient_subject": "Kumari",
+      "recipient_answers": [
+        "Hinduism"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Inari",
+      "donor_answers": [
+        "rice farming",
+        "farming"
+      ],
+      "recipient_subject": "Epona",
+      "recipient_answers": [
+        "horse breeding",
+        "breeding"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Hymen",
+      "donor_answers": [
+        "Apollo",
+        "Dionysus"
+      ],
+      "recipient_subject": "Nike",
+      "recipient_answers": [
+        "Pallas"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Pan",
+      "donor_answers": [
+        "Callisto",
+        "Penelope"
+      ],
+      "recipient_subject": "Eos",
+      "recipient_answers": [
+        "Theia"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Bennu",
+      "donor_answers": [
+        "religion of ancient Egypt",
+        "Egypt"
+      ],
+      "recipient_subject": "Artemis",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Concordia",
+      "donor_answers": [
+        "faithfulness",
+        "homonoia"
+      ],
+      "recipient_subject": "Nephthys",
+      "recipient_answers": [
+        "funeral rite",
+        "rite"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Hephaestus",
+      "donor_answers": [
+        "Zeus"
+      ],
+      "recipient_subject": "Hestia",
+      "recipient_answers": [
+        "Cronus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Thalia",
+      "donor_answers": [
+        "Eurynome"
+      ],
+      "recipient_subject": "Hecate",
+      "recipient_answers": [
+        "Hera",
+        "Demeter"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Enyo",
+      "donor_answers": [
+        "Greek mythology",
+        "mythology"
+      ],
+      "recipient_subject": "Dionysus",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Samantabhadra",
+      "donor_answers": [
+        "morality"
+      ],
+      "recipient_subject": "Amaterasu",
+      "recipient_answers": [
+        "Sun"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Nezha",
+      "donor_answers": [
+        "Li Jing",
+        "Jing"
+      ],
+      "recipient_subject": "Hecate",
+      "recipient_answers": [
+        "Zeus",
+        "Perses"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Nezha",
+      "donor_answers": [
+        "Lady Yin"
+      ],
+      "recipient_subject": "Hera",
+      "recipient_answers": [
+        "Rhea"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Aphrodite",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Clotho",
+      "recipient_answers": [
+        "Moirai"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Taweret",
+      "donor_answers": [
+        "childbirth",
+        "fertility"
+      ],
+      "recipient_subject": "Eris",
+      "recipient_answers": [
+        "strife",
+        "discord"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Eris",
+      "donor_answers": [
+        "Erebos"
+      ],
+      "recipient_subject": "Bia",
+      "recipient_answers": [
+        "Pallas"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Thanatos",
+      "donor_answers": [
+        "Nyx"
+      ],
+      "recipient_subject": "Eileithyia",
+      "recipient_answers": [
+        "Hera"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Artemis",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Eirene",
+      "recipient_answers": [
+        "Horae"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Balarama",
+      "donor_answers": [
+        "agriculture"
+      ],
+      "recipient_subject": "Adonis",
+      "recipient_answers": [
+        "beauty",
+        "hunting"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "M\u0101ui",
+      "donor_answers": [
+        "Hina"
+      ],
+      "recipient_subject": "Thanatos",
+      "recipient_answers": [
+        "Nyx"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Harpocrates",
+      "donor_answers": [
+        "Egyptian mythology",
+        "mythology"
+      ],
+      "recipient_subject": "Hestia",
+      "recipient_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Eris",
+      "donor_answers": [
+        "strife",
+        "discord"
+      ],
+      "recipient_subject": "Nike",
+      "recipient_answers": [
+        "victory"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Anshar",
+      "donor_answers": [
+        "Lahmu"
+      ],
+      "recipient_subject": "Momus",
+      "recipient_answers": [
+        "Erebos"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Pan",
+      "donor_answers": [
+        "Callisto",
+        "Penelope"
+      ],
+      "recipient_subject": "Bia",
+      "recipient_answers": [
+        "Styx"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Poseidon",
+      "donor_answers": [
+        "Twelve Olympians",
+        "Olympians"
+      ],
+      "recipient_subject": "Hermaphroditus",
+      "recipient_answers": [
+        "Erotes"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Nekhbet",
+      "donor_answers": [
+        "Upper Egypt",
+        "Egypt"
+      ],
+      "recipient_subject": "Maitreya",
+      "recipient_answers": [
+        "charity"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Eunomia",
+      "donor_answers": [
+        "Themis"
+      ],
+      "recipient_subject": "Hephaestus",
+      "recipient_answers": [
+        "Hera"
+      ]
+    },
+    {
+      "relation": "myth_pantheon",
+      "template": "In comparative mythology, {subject} belongs to",
+      "donor_subject": "Eirene",
+      "donor_answers": [
+        "Horae"
+      ],
+      "recipient_subject": "Agdistis",
+      "recipient_answers": [
+        "Roman mythology",
+        "mythology",
+        "Hittite mythology"
+      ]
+    },
+    {
+      "relation": "myth_domain",
+      "template": "In mythology, {subject} is the deity or figure associated with",
+      "donor_subject": "Eirene",
+      "donor_answers": [
+        "peace"
+      ],
+      "recipient_subject": "Nekhbet",
+      "recipient_answers": [
+        "Upper Egypt",
+        "Egypt"
+      ]
+    },
+    {
+      "relation": "myth_father",
+      "template": "In mythology, the father of {subject} is",
+      "donor_subject": "Morpheus",
+      "donor_answers": [
+        "Hypnos"
+      ],
+      "recipient_subject": "Orion",
+      "recipient_answers": [
+        "Hyrieus"
+      ]
+    },
+    {
+      "relation": "myth_mother",
+      "template": "In mythology, the mother of {subject} is",
+      "donor_subject": "Despoina",
+      "donor_answers": [
+        "Demeter"
+      ],
+      "recipient_subject": "Hypnos",
+      "recipient_answers": [
+        "Nyx"
+      ]
+    }
+  ]
+}
